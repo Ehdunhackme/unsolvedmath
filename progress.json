@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-11-27T20:03:41.003939+00:00",
+  "updated_utc": "2026-11-27T20:14:12.769757+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
-  "agents_created": 14,
+  "agents_created": 16,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
@@ -73,9 +73,9 @@
     },
     {
       "agent": "problem12",
-      "target": "elementary finite algebra/number theory selection",
-      "status": "finite_certificate_development",
-      "note": "Erdos1182 small_values eight-vertex bound: structural invariance passes Lean; finite certificates under test."
+      "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
+      "status": "exact_candidate_pending_hosted_audit",
+      "note": "Structural proof and exact wrapper validated with finite certificates as parameters. Two numerical kernel certificates await complete official audit."
     },
     {
       "agent": "problem13",
@@ -87,7 +87,19 @@
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
       "status": "finite_certificate_development",
-      "note": "Separate nine-vertex bound; seeking a compact separating graph invariant."
+      "note": "Nine-vertex bound: separating degree and triangle invariants found; structural Lean proof and finite certificate construction underway."
+    },
+    {
+      "agent": "problem15",
+      "target": "candidate eligibility and analytic-source screening",
+      "status": "no_result",
+      "note": "Erdos186 H1 excluded due to prior exact PR11085; other screened targets had prior proofs or substantial unresolved arguments."
+    },
+    {
+      "agent": "problem16",
+      "target": "new published component selection",
+      "status": "active_research",
+      "note": "697 exact target has upstream forbidden-axiom dependency;60 two-copies appears open despite known label. Selecting another valid target."
     }
   ],
   "target_verified_results": 10,

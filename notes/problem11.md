@@ -50,3 +50,17 @@ No files were committed or pushed by this agent. No new runtime, Lean installati
 The exact Erdős1 H1 API succeeded on this turn: `solved:false`, `solution:null`. The saved brief reports zero active agents and contains no team notes. Receipts: `erdos1-status.json` and `erdos1-brief.txt` in work/problem11. No lease was acquired.
 
 PR9920 author is `physbuzz`; downloaded source head is `7f72b5343be39f7cdacfeda6548dc2fe0a8b0666`. Preserve this attribution if reusing the interval-growth tables or original signed-difference correctness proof.
+
+## Handoff status
+
+The coordinator requested stopping after the current native enumeration and no further Lean compilation. `MomentVerified.lean` is a source-only extraction of the successfully compiled `CertificateBench.lean`, removing diagnostic commands and the benchmark example. It has not been separately recompiled; use the original exact checked file and log as evidence. Original checked-file SHA256: `e860c1cd95f9db1c2775b999c76112c826dbf7ee64f678579c1148501a516b73`.
+
+The strongest new proven lemma is `MomentSearch.solver_sound`: any hypothetical sum-distinct set satisfying the residual square-sum requirement generates an accepting branch of the pruned finite search. This theorem does not assert that the search rejects every candidate. The only directly checked finite subtree is the148/100 prefix in `CertificateBench.lean`.
+
+Best next route: use a much smaller combinatorial or SAT certificate, with a proved sound checker, for the remaining bounded obstruction. The raw signed-difference DFS now has strong eligibility evidence and a correctness proof, but its hundreds of millions of low-rank states exceed the practical direct Lean evaluation budget. Simply splitting the current search into many files will not resolve the total work problem. The shrinking-list and top-r capacity drafts may help an improved verified evaluator, but have not been checked and should not be presented as proved.
+
+## Completed native enumeration
+
+The bounded native process (exec session22362) completed with exit0. `search-fast.log` contains all286 branches with largest value148–151 and second value78 through one less than the largest; every branch reports `found=0`. Final cumulative counts:114,649,694 rank3 calls,1,145,363,953 rank2 calls,224,534,834 rank1 calls. Per-maximum elapsed times total about265.209seconds. The final row is `m=151 second=150 found=0 nodes3=114649694 nodes2=1145363953 nodes1=224534834 seconds=76.065`.
+
+This is exploratory native evidence only, not a kernel-checked certificate or an exact-target proof. Code and output are preserved in `search-fast.cpp`, `search-fast.exe`, and `search-fast.log`. No native or Lean process remains running from this agent. The exact published component remains unproved and uncounted.

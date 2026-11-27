@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T19:11:54.8209208Z",
+  "updated_utc": "2026-11-27T19:28:39.5359316Z",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 0,
   "agents_created": 10,
@@ -32,8 +32,8 @@
     {
       "agent": "problem05",
       "target": "opg-forcing-a-2-regular-minor.R1.H1",
-      "status": "compiler_repair",
-      "note": "Full long-cycle draft reached final theorem; three local formalization errors remain after second pass. No exact H1 proof PR found. Desk404; no lease."
+      "status": "core_verified_official_check_running",
+      "note": "Exact mathematical H1 passes Lean and permitted-axiom audit; official target wrapper check running under task-only memory cap. No prior proof found; desk404/no lease."
     },
     {
       "agent": "problem06",

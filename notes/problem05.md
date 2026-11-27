@@ -1,6 +1,6 @@
 # Agent 05: screened reduction steps
 
-No new unresolved problem has been solved by this agent.
+One exact published component has passed a standalone Lean kernel check. Its site-format wrapper is awaiting the coordinator's final check; no full parent conjecture or site acceptance is claimed.
 
 ## Havel–Hakimi residue length bound
 
@@ -60,6 +60,20 @@ The qualitative helper has been extended to every prime power q^k for prime q≥
 
 ## Active graph component
 
-Committed to `opg-forcing-a-2-regular-minor.R1.H1`, the Erdős–Gallai long-cycle component in the merged reduction at upstream commit `7030dae25b6c9f2db6050843bcd565062b4f0824`. A fresh exact PR search returned no matches, and no exact local or internal proof was found. The desk API returns 404, so this is local work without a confirmed lease. The mathematical construction and source attribution are recorded in ignored `work/problem05/LongCyclePlan.md`; auxiliary Lean work is in `LongCycle.lean`. The shared compiler remains coordinated by the parent agent. This target is not yet proved or counted.
+Proved the exact mathematical statement of `opg-forcing-a-2-regular-minor.R1.H1`, the Erdős–Gallai long-cycle component in the merged reduction at upstream commit `7030dae25b6c9f2db6050843bcd565062b4f0824`. A nonempty finite graph with `(k−1)|V| ≤ 2|E|` and `k≥3` contains a cycle with at least `k` edges. This formalizes a classical result used by the reduction; it does not settle the full 2-regular-minor conjecture.
+
+The standalone file `work/problem05/LongCycle.lean` passed Lean 4.33.1 with exit code 0 on its fourth check. The final theorem's axiom audit contains exactly `propext`, `Classical.choice`, and `Quot.sound`, with no `sorryAx` or native-evaluation axiom. The proof uses a longest path with a maximal terminal cycle, endpoint reconnections, a bound on the edges incident to an attached vertex set, and induction on the number of vertices. The source attribution is [Erdős and Gallai (1959)](https://www.renyi.hu/~p_erdos/1959-10.pdf). Full mathematical notes are in ignored `work/problem05/LongCyclePlan.md`.
+
+A fresh exact PR search returned no matches, and no exact local or internal proof was found. Broad PR screening confirmed PR 6780 contains only the original statement, PR 8920 contains only the reduction, and PR 10480 addresses H2. The desk API returns 404, so there is no confirmed lease or site acceptance. The self-contained site-format wrapper `work/problem05/opg-forcing-a-2-regular-minor.R1.H1.lean` has been prepared for the coordinator's exact-target check but has not itself been compiled yet. Keep the ten-result submission tally unchanged until that final check passes.
+
+The clean standalone log is `work/problem05/LongCycle-check4.log`. SHA-256 of the verified standalone source: `4e3067289f9f92d655d0a14e73c8842cace1f4d22f9a2521fd502336db0a4b19`. Wrapper SHA-256: `0cf5684b4962d0d9e47246c6109e1cd5eaeb299956b39cc9a5a072ee85d3bba0`. The sources are about 30 KB each; no additional environment or dependency copy was created for this component.
 
 The related finite derangement component `oeis-a000166.R1.H1` and cycle-minor component `opg-forcing-a-2-regular-minor.R1.H2` were excluded because PRs 10500 and 10480 respectively already report successful local kernel checks. The compact PR-title index has 10,421 entries covering PR numbers 1 through 10464, collected in two non-atomic batches; later PRs require fresh searches. The index is a screening aid, not proof of novelty.
+
+## New attempt: Hofstadter counting-to-growth transfer
+
+Selected exact published component `Erdos423.erdos_423.variants.upper_bound.R1.H2` in merged reduction PR 9171. The fresh full Erdős 423 PR search found this reduction and unrelated lower-bound/unboundedness/complement proofs; no existing exact or equivalent transfer proof was found. The current component API and agent brief return 404, so no lease or prior desk notes are available.
+
+A complete first Lean draft is saved as `work/problem05/HofstadterTransfer.lean`, with the mathematical plan in `HofstadterTransferPlan.md`. It uses the greedy sequence's minimality to show all consecutive block sums occur, finite counting to get `a(n) ≤ m*a(m)`, and strong induction with `m=floor(n^(p/(p+1)))` to transfer the assumed counting exponent to the requested growth bound. The underlying result is Tang's known transfer argument, arXiv:2603.09939; this is a formalization attempt, not a new proof of the open Erdős 423 conjecture.
+
+Status: not yet compiled; waiting for the coordinator's shared compiler slot. No completed-result count has been added.

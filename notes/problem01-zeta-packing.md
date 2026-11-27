@@ -1,0 +1,20 @@
+# Zeta finite-packing component
+
+Exact target: `riemannZeta.distinct_prop_lt.R1.H2`, namespace `OMA.R_riemannZeta_distinct_prop_lt_R1.H2`, imported from `OMAReductions.R_riemannZeta_distinct_prop_lt_R1`.
+
+Status: a complete static Lean draft is saved at `work/problem01/ZetaPackingCandidate.lean`. It has not yet been compiled and is not a verified result. The draft contains no proof placeholders. The parent is coordinating a single compiler queue under the shared memory limit. The desk registration request returned HTTP 500, so there is no confirmed lease or official acceptance.
+
+The target was published in [merged reduction PR 9109](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/9109). That reduction explicitly leaves the finite-packing assertion H2 as one of three unproved inputs. Inspection of the reduction body found no internal proof of H2. Broad and exact prior-PR searches found the reduction but no separate proof of this component. These checks must be refreshed before submission or a result claim.
+
+This is a proposed formalization of a known mathematical argument, not a new theorem about zeta zeros. The zero-set and compactness argument is described in [the primary proof exposition, Section 3](https://github.com/ainta/zeta-simple-zeros/blob/main/docs/proof.md). The [Oliver D'Souza Lean project](https://github.com/Oliverds321/simple-zeros/tree/v1.0) has a stronger number-theoretic result via a different weighted spectral packing theorem; inspection of its `ZetaS/KSide/K2_Packing.lean` did not find this exact disjoint-triple assertion. None of that project's source or its large compiled certificate has been copied or installed.
+
+The proof draft follows these steps:
+
+1. Put `c=1/sqrt(2)` and `beta=c*tan(c)>0`. If the stated shifted-sinc kernel vanishes at `x`, multiplying out the sinc denominators gives `t*sin(t)=beta*cos(t)`, where `t=pi*x`. This forces both `t` and `cos(t)` to be nonzero and therefore `tan(t)=beta/t`.
+2. If the kernel vanished at `x`, `y`, and `x+y`, the tangent addition identity would force `t^2+t*s+s^2+beta^2=0`. This is impossible: twice this expression is `(t+s)^2+t^2+s^2+2*beta^2>0`.
+3. Consequently the sum of the three squared kernel values is everywhere positive. Continuity and compactness on `[-100,100]^2` give a uniform positive lower bound `eta` for the relevant triples.
+4. Assign each point `y` in the given interval to the bucket `floor((y-a)/100)`. There are at most `|Y|/25+1` buckets, and points in a single bucket are at distance at most 100.
+5. Group each bucket's points into triples by a finite-type equivalence, leaving at most two unused points per bucket. For `|Y|>=100`, the total number `n` of disjoint triples satisfies `|Y|<=4*n`.
+6. Every triple contributes at least `eta` to the energy. Taking `M=100` and `b=eta/16` gives exactly the inequality in H2, including its division by four.
+
+The draft includes a reusable elementary grouping lemma for finite fibers. All constructed triples are injective jointly over `Fin n × Fin 3`, so different triples cannot reuse points.

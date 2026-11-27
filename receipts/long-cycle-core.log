@@ -1,0 +1,2 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+'UnsolvedMath.LongCycle.long_cycle_of_edge_density' depends on axioms: [propext, Classical.choice, Quot.sound]

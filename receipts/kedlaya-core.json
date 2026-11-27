@@ -18,5 +18,5 @@
   "competing_proof": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10606",
   "verified_utc": "2026-11-27T19:11:54.7880246Z",
   "checked_input_sha256": "49cdde8f0a26f613174b161a2d96be043de8b8fa2c60c8e3a5ad3f08129b0179",
-  "newline_note": "Git stores LF; the checked Windows input used CRLF. Both hashes are provided; source text is otherwise identical."
+  "newline_note": "The checked source and the Git LF source have identical SHA256 hashes."
 }

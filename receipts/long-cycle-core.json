@@ -1,0 +1,22 @@
+{
+  "target": "opg-forcing-a-2-regular-minor.R1.H1",
+  "checked_declaration": "UnsolvedMath.LongCycle.long_cycle_of_edge_density",
+  "scope": "Complete exact mathematical statement under narrow imports; official wrapper and imported reduction check in progress",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source": "drafts/Erdos-Gallai-long-cycle.lean",
+  "sha256": "721d8eed6ffcc6ac8e55528540845fc89b7045ddfaed287afe8499dcfe139f08",
+  "checked_input_sha256": "4e3067289f9f92d655d0a14e73c8842cace1f4d22f9a2521fd502336db0a4b19",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "counted_for_ten": false,
+  "counting_note": "Pending official exact-target check; no prior complete proof found in eligibility screening",
+  "registration": "Desk404; no confirmed lease",
+  "site_accepted": false,
+  "receipt_utc": "2026-11-27T19:28:39.4683404Z"
+}

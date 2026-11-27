@@ -6,15 +6,16 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 ## Current status
 
-**1/10 exact published component targets is Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately; it is currently zero because registration/submission endpoints are unavailable.
+**2/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately; it is currently zero because registration/submission endpoints are unavailable.
 
 | Verified component | What was proved | Evidence |
 |---|---|---|
 | Long-cycle bound, `opg-forcing-a-2-regular-minor.R1.H1` | A finite nonempty graph with `2 * |E| >= (k - 1) * |V|`, `k >= 3`, contains a cycle of length at least `k`. This formalizes the classical Erdős–Gallai theorem. | [Exact proof](proofs/opg-forcing-a-2-regular-minor.R1.H1.lean), [official checker verdict](receipts/long-cycle-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743) |
+| Polynomial-time padding, `DisjointNPPairs...R2.H2` | A complete finite Turing machine computes the published encoding with any two natural-coefficient polynomial unary paddings. | [Exact proof](proofs/DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2.lean), [official verdict](receipts/padding-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203) |
 
-The polynomial-time padding machine now passes its standalone Lean and axiom check; its exact-target audit is queued. The zeta triple-packing and Erdős423 transfer components are in development. An independent Kedlaya proof core also passes Lean but is excluded because a prior exact proof submission predates its verification.
+The zeta triple-packing core passes Lean and its exact-target audit is running. The independent Erdős423 transfer core also passes, but an earlier exact proof submission (PR10785) was found, so it is excluded from the ten. An independent Kedlaya proof core also passes Lean but is excluded because a prior exact proof submission predates its verification.
 
-Ten distinct subagents were created and are reused in batches, with up to three subagents active at once. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
+Eleven distinct subagents have been created so far. The owner requested twenty; this session permits three active subagents at once, so further assignments run in batches. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
 
 ## What counts as a result
 

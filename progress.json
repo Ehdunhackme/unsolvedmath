@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-11-27T19:42:10.009606+00:00",
+  "updated_utc": "2026-11-27T19:49:16.634042+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 1,
-  "agents_created": 10,
+  "verified_component_steps": 2,
+  "agents_created": 11,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
       "agent": "problem01",
       "target": "riemannZeta.distinct_prop_lt.R1.H2",
-      "status": "draft_awaiting_first_compiler_pass",
-      "note": "Complete finite triple-packing draft; exact formal target eligibility screened. Earlier Kedlaya independent core verified but excluded because a prior proof submission predates verification."
+      "status": "core_verified_hosted_exact_audit_running",
+      "note": "Zeta finite-packing core passes Lean; exact hosted audit run46059099068 pending. Prior exact proof not found in scoped refreshed search."
     },
     {
       "agent": "problem02",
@@ -33,7 +33,7 @@
       "agent": "problem05",
       "target": "opg-forcing-a-2-regular-minor.R1.H1",
       "status": "exact_component_verified",
-      "note": "Long-cycle H1 accepted by unmodified pinned checker on hosted runner46058051743; only permitted axioms. Counts1 component. Separate Erdos423 draft awaits first check."
+      "note": "Long-cycle exact H1 is verified and counted. Independent423 transfer core also passes, but earlier PR10785 excludes it from the count; hosted audit still pending."
     },
     {
       "agent": "problem06",
@@ -44,8 +44,8 @@
     {
       "agent": "problem07",
       "target": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
-      "status": "core_verified_exact_audit_queued",
-      "note": "Padding machine core passes Lean with only permitted axioms; exact upstream wrapper queued for hosted check."
+      "status": "exact_component_verified",
+      "note": "Padding H2 accepted by pinned official checker, run46058550203; only permitted axioms. Counts second component. Screening next target."
     },
     {
       "agent": "problem08",
@@ -64,10 +64,17 @@
       "target": "oeis-a227864.R1.H1",
       "status": "competing_draft_unchecked",
       "note": "Compact independent finite certificate; prior PR9656 claims local success but checker queued. Not counted."
+    },
+    {
+      "agent": "problem11",
+      "target": "candidate selection: finite combinatorics/additive algebra",
+      "status": "screening",
+      "note": "Additional user-requested agent; batches constrained to three concurrent subagents."
     }
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 1,
-  "site_accepted_results": 0
+  "eligible_lean_verified_results": 2,
+  "site_accepted_results": 0,
+  "requested_subagents": 20
 }

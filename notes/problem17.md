@@ -106,3 +106,9 @@ The earlier dynamically rebuilt factoradic/list-action implementation exceeded k
 ### Disk-space cleanup
 
 Removed eight generated CNF/LRAT files from the superseded SAT approaches, freeing30,668,042 bytes. Their SHA256 hashes, names and sizes are retained in `superseded-sat-cleanup-receipt.json`; generation scripts and the small mathematical/checker sources remain. Current orbit data, verified proofs, logs and receipts were preserved.
+
+### Decoder bounds and graph transport verified
+
+`GraphTransportStructural.lean` now passes Lean with exit0 (receipt/log beside it). Its added `DecoderBounds.lean` proves all decoded edge indices are below the table length, and `DeletionGraphTransport.lean` proves a rejecting host for a representative also rejects the original graph under the actual vertex permutation. The printed bounds theorem uses propext/Quot.sound; graph transport uses only the standard three allowed axioms. These remain uncounted helpers.
+
+The smaller direct-factoradic evaluator also exceeded kernel memory with `rfl`; changing the proof tactic alone did not resolve it. The verified literal-image `SmallFastPilot.lean` remains the baseline. A compact CPS-forced packed-word evaluator is prepared for the next slot.

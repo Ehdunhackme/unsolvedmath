@@ -1,0 +1,12 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/LowerLargeIndependent.lean:32:0: warning: automatically included section variable(s) unused in theorem `Problem14.LowerLargeIndependent.card_predicate_on_finset`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/LowerLargeIndependent.lean:85:25: warning: Try `simp at hij` instead of `simpa using hij`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'Problem14.LowerLargeIndependent.exact_large_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+ELAPSED 3.05

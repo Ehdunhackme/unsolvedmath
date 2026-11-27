@@ -66,3 +66,13 @@ Additional native-only neighborhood-capacity pruning reduces the same case to350
 `VerifiedHostOneK6.lean` passed with exit0 in326.66seconds. The kernel checked a218-mask covering family of all6-cliques in the23-vertex host, then28groups of pair checks proving: two6-cliques intersecting in2vertices have at most10edges between their exclusive4-vertex parts. This is the cross-edge form of the39-edge bound on the10-vertex union. The file also gives closed no-injective-hom proofs for the genuine source examples1891and989, each with11such crossedges. All printed axioms are among `propext`, `Classical.choice`, and `Quot.sound`.
 
 Together with `VerifiedHostOneCommon.lean`, allthree original genuine nonembedding pilots are now verified by structural obstructions. The full published H3 theorem is still incomplete and uncounted. Native category checks show all283union-bound exclusions across the8order12allocations use this overlap-two condition, and all4420clique-count exclusions have an8-clique witness; individual final representative witnesses still require kernel checking. Receipts: `obstruction-verification-receipt.json` and `all-n12-obstruction-witness-categories.json`.
+
+
+### Fresh search beyond the structural filters
+
+The original three search examples are now handled by the closed common-neighbor and K6 certificates above. A new native screen selected representative6305 against host2 after all eight hosts' existing simple invariants and the refined4×4 cross-pattern filters; this example is genuinely outside those cheap exclusions. Its fixed-order search has666nodes after neighborhood-capacity pruning, and all23 root-image branches reject, with16–63nodes each. These native facts are recorded separately from Lean verification.
+
+`EmbeddingNeighbor.lean` verifies the neighborhood-capacity rule and the CPS domain materializer in2.63seconds with only the three permitted axioms. The fresh unsplit numerical check exceeded the kernel memory limit in34.33seconds; a direct `rfl` version reached a45-second cap without a verdict. Neither is a proof. Serial root-branch checks are drafted to reset the kernel cache between small computations. The current receipt is `embedding-verification-receipt.json`.
+
+
+The largest root-image branch for that fresh example (image4,63native states) subsequently passed as a complete Lean file in13.93seconds. Its numerical proof uses only `propext`, and the generic23-way assembly lemma uses only `propext` and `Quot.sound`. The other22branches and the full fresh nonembedding theorem are still pending. An independent native order search reduces the total from666to440states without changing the source, target, or pruning rules; this reordered computation has not yet been kernel checked.

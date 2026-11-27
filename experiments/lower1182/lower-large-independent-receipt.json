@@ -1,0 +1,28 @@
+{
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\LowerLargeIndependent.lean",
+  "sha256": "841b7ced1b7d4b63fecf285866b4931334c9cd90b914ba16e5caac5d64b31a70",
+  "bytes": 8516,
+  "checked_utc": "2026-11-27T22:52:14.877806+00:00",
+  "exit_code": 0,
+  "elapsed_seconds": 3.05,
+  "log": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\lower-large-independent.log",
+  "declaration": "Problem14.LowerLargeIndependent.exact_large_independent",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Reusable helper: exact n7/n8 complement embedding under an independent (n\u22121)-set hypothesis; not a complete published component or new solve claim",
+  "proof_outline": "Finite equivalence aligns at most three neighbors to the missing-edge star; otherwise all outside vertices have at least four neighbors in a set of size at most seven, forcing common neighbors and hence an independent outside n-set by triangle-freeness.",
+  "other_declarations": [
+    "equiv_maps_predicate",
+    "card_predicate_on_finset",
+    "place_star",
+    "outside_independent_of_large_neighbors",
+    "large_independent_embedding",
+    "star_mask_facts"
+  ],
+  "lean": "4.33.1",
+  "mathlib": "0df444a",
+  "formal_conjectures": "9097e2f9"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "Lean verified decoder-bound and graph-transport helpers; uncounted",
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\GraphTransportStructural.lean",
+  "source_sha256": "7544cb830562f4a4f4755d19b7f7149f5abef9901319b0773b87132990650058",
+  "source_bytes": 42362,
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "wall_seconds": 4.7474244,
+  "exit_code": 0,
+  "successful_tool_chunk": "07a371",
+  "output_file": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\GraphTransportStructural.log",
+  "axioms": {
+    "NumericPermutations.decoded_edge_bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "NumericPermutations.no_embedding_of_permuted": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "new_sources": {
+    "DecoderBounds.lean": "33ddb55bfae7468e2a924495a95f73b3cbdd062d7aa0aba4d9e24e582ee67003",
+    "DeletionGraphTransport.lean": "52f2c68cc6ca9ccc550d54a80a8bc95ab348e5d6a9e9352c88b6a5526a45fc06"
+  }
+}

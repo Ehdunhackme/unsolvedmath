@@ -1,0 +1,32 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:79:35: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:177:59: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:239:58: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:251:35: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:252:33: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:395:61: warning: This simp argument is unused:
+  List.length_singleton
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.length_append, List.length_cons, List.length_nil] at hlen ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:409:20: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/LowerCanonicalPilot.lean:415:35: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'LowerProfiles.checkTree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowerProfiles.exists_maximal_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LowerProfiles.Maximal.reindex' depends on axioms: [propext, Classical.choice, Quot.sound]

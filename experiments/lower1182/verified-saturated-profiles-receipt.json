@@ -1,0 +1,22 @@
+{
+  "scope": "Generic saturated-profile canonicalization and certificate soundness only; no complete published target and no counted result",
+  "source": "VerifiedSaturatedProfiles.lean",
+  "sha256": "78550f4b2aae09ab0d12a182390a9399e252b9f138cf3f982b8b12f2da434fab",
+  "bytes": 21481,
+  "checked_utc": "2026-11-27T23:05:14.370841+00:00",
+  "exit_code": 0,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "audited_declarations": [
+    "LowerProfiles.checkTree_sound",
+    "LowerProfiles.exists_maximal_left",
+    "LowerProfiles.Maximal.reindex"
+  ],
+  "attribution": "Initial graph saturation and embedding helpers adapted from justusklocke-cloud PR13203, commit4efefe47d6a434961b6bc1d8a80e4138eb49598b. New score canonicalization and certificate soundness proved here."
+}

@@ -45,6 +45,7 @@ lemma uniform_fiber (x y : X) :
     (f := fun g => g • x) (fun _ _ => mem_univ _)
   simpa only [card_univ, same, sum_const, smul_eq_mul] using total.symm
 
+omit [Fintype G] [MulAction.IsPretransitive G X] in
 lemma preimage_card (g : G) (S : Finset X) :
     (univ.filter fun x : X => g • x ∈ S).card = S.card := by
   classical
@@ -68,7 +69,7 @@ lemma action_bound [Nonempty X] (S : Finset X)
   have hcomp : Eᶜ ⊆ bad := by
     intro g hg
     have hn : ¬ ∀ s ∈ S, g • s ∉ S := by simpa [E] using hg
-    push_neg at hn
+    push Not at hn
     obtain ⟨s, hs, hgs⟩ := hn
     exact mem_biUnion.mpr ⟨(s, g • s), mem_product.mpr ⟨hs, hgs⟩,
       mem_filter.mpr ⟨mem_univ _, rfl⟩⟩
@@ -89,16 +90,20 @@ lemma action_bound [Nonempty X] (S : Finset X)
     apply le_of_mul_le_mul_left (a := m) (show m * Fintype.card G ≤ m * (2 * E.card) from by nlinarith) hm
   let T (x : X) : Finset G := E.filter fun g => g • x ∈ S
   have hsum : ∑ x : X, (T x).card = E.card * S.card := by
-    simp only [T, Finset.card_eq_sum_ones, Finset.sum_filter]
-    rw [Finset.sum_comm]
     calc
-      (∑ g ∈ E, ∑ x : X, if g • x ∈ S then 1 else 0) =
+      (∑ x : X, (T x).card) =
+          ∑ x : X, ∑ g ∈ E, if g • x ∈ S then 1 else 0 := by
+        simp only [T, Finset.card_eq_sum_ones, Finset.sum_filter]
+      _ = ∑ g ∈ E, ∑ x : X, if g • x ∈ S then 1 else 0 := Finset.sum_comm
+      _ =
           ∑ g ∈ E, (univ.filter fun x : X => g • x ∈ S).card := by
         simp only [Finset.card_eq_sum_ones, Finset.sum_filter]
       _ = E.card * S.card := by simp only [preimage_card, sum_const, smul_eq_mul]
   obtain ⟨x, _, hx⟩ := Finset.exists_le_of_sum_le (s := (univ : Finset X))
     (f := fun _ => E.card * S.card) (g := fun x => m * (T x).card)
-    univ_nonempty (by simp only [sum_const, card_univ, smul_eq_mul, ← mul_sum, hsum, m])
+    univ_nonempty (by
+      simp only [sum_const, card_univ, smul_eq_mul, ← mul_sum, hsum, m]
+      exact le_rfl)
   refine ⟨T x, ?_, ?_⟩
   · rw [isProductFree_iff]
     intro a ha b hb hab
@@ -120,10 +125,11 @@ lemma choose_size (m : ℕ) (hm : 2 ≤ m) :
   have hs' : m < (s + 1) ^ 2 := Nat.lt_succ_sqrt' m
   have hk : s / 2 ≤ k := le_max_right _ _
   have hs2 : s ≤ 2 * k + 1 := by omega
+  have hkk : k ≤ k ^ 2 := by
+    have hk1 : 1 ≤ k := by omega
+    simpa only [pow_two, mul_one] using Nat.mul_le_mul_left k hk1
   have hbound : m ≤ 16 * k ^ 2 := by
     have := Nat.pow_le_pow_left hs2 2
-    have hkk : k ≤ k ^ 2 := by
-      simpa only [pow_two, mul_one] using Nat.mul_le_mul_left k (Nat.succ_le_of_lt hkp)
     nlinarith
   have hsq : 2 * k ^ 2 ≤ m := by
     by_cases h : s / 2 ≤ 1
@@ -161,8 +167,9 @@ theorem transitive_bound [Nonempty X] (hm : 2 ≤ Fintype.card X) :
     calc
       _ ≤ (4 * k : ℝ) * Fintype.card G := mul_le_mul_of_nonneg_right hroot_le hn
       _ ≤ 8 * (Fintype.card X : ℝ) * T.card := by nlinarith
-      _ = _ := by rw [← hroot_sq]; ring
-  have hfinal := (mul_le_mul_left hroot).mp hmult
+      _ = 8 * Real.sqrt (Fintype.card X : ℝ) ^ 2 * T.card := by rw [hroot_sq]
+      _ = _ := by ring
+  have hfinal := le_of_mul_le_mul_left hmult hroot
   nlinarith
 
 theorem subgroup_bound (Q : Type*) [Group Q] [Fintype Q] (H : Subgroup Q)
@@ -170,11 +177,15 @@ theorem subgroup_bound (Q : Type*) [Group Q] [Fintype Q] (H : Subgroup Q)
     ∃ T : Finset Q, IsProductFree (T : Set Q) ∧
       (1 / 8 : ℝ) * Fintype.card Q / (H.index : ℝ) ^ ((1 : ℝ) / 2) ≤ T.card := by
   classical
-  letI : Fintype (Q ⧸ H) := Fintype.ofFinite _
+  let : Fintype (Q ⧸ H) := Fintype.ofFinite _
   have hm : 2 ≤ Fintype.card (Q ⧸ H) := by
-    simpa only [H.index_eq_card, Nat.card_eq_fintype_card] using H.one_lt_index_of_ne_top hH
+    have hi := H.one_lt_index_of_ne_top hH
+    rw [H.index_eq_card, Nat.card_eq_fintype_card] at hi
+    omega
   obtain ⟨T, hT, hcard⟩ := transitive_bound (G := Q) (X := Q ⧸ H) hm
   refine ⟨T, hT, ?_⟩
   simpa only [Real.sqrt_eq_rpow, H.index_eq_card, Nat.card_eq_fintype_card] using hcard
 
 end OMA.Kedlaya
+
+#print axioms OMA.Kedlaya.subgroup_bound

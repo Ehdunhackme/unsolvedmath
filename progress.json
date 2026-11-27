@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T18:59:35.8827574Z",
+  "updated_utc": "2026-11-27T19:11:54.8209208Z",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 0,
   "agents_created": 10,
@@ -8,14 +8,14 @@
     {
       "agent": "problem01",
       "target": "Green5.green_5.variants.kedlaya.R1.H2",
-      "status": "proof_in_progress",
-      "note": "Unresolved published product-free-subset component, with finite-counting proof plan. Site desk returns404; no lease. Earlier Erdos332 density draft excluded as known."
+      "status": "independent_core_verified_excluded",
+      "note": "Complete mathematical core passes Lean with only permitted axioms; exact official wrapper pending. Competing PR10606 predates this check, so excluded from the unclaimed-target count."
     },
     {
       "agent": "problem02",
       "target": "OeisA196697.conjecture_1",
-      "status": "exploratory_search",
-      "note": "No proof/disproof; bounded probabilistic screening continues."
+      "status": "no_result",
+      "note": "Bounded probabilistic screening found no proof or disproof; no verified result."
     },
     {
       "agent": "problem03",
@@ -32,8 +32,8 @@
     {
       "agent": "problem05",
       "target": "opg-forcing-a-2-regular-minor.R1.H1",
-      "status": "proof_in_progress",
-      "note": "Published Erdos-Gallai long-cycle component: finite path argument drafted, not compiled. Desk404; no confirmed lease."
+      "status": "compiler_repair",
+      "note": "Full long-cycle draft reached final theorem; three local formalization errors remain after second pass. No exact H1 proof PR found. Desk404; no lease."
     },
     {
       "agent": "problem06",
@@ -45,7 +45,7 @@
       "agent": "problem07",
       "target": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
       "status": "compiler_repair",
-      "note": "Initial helper compilation reported one namespace error, now edited. Exact full target and axiom audit pending."
+      "note": "Official lint passes. Full padding draft reduced to ten local formalization errors under narrow actual-definition imports. Exact official audit pending."
     },
     {
       "agent": "problem08",

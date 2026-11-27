@@ -1,0 +1,20 @@
+{
+  "target": "Green5.green_5.variants.kedlaya.R1.H2",
+  "checked_declaration": "OMA.Kedlaya.subgroup_bound",
+  "scope": "Complete mathematical core under narrow imports; exact official target wrapper still pending",
+  "lean": "4.33.1",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "source": "drafts/Green5-Kedlaya.lean",
+  "sha256": "49cdde8f0a26f613174b161a2d96be043de8b8fa2c60c8e3a5ad3f08129b0179",
+  "exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "eligible_for_ten": false,
+  "excluded_because": "Competing exact proof PR10606 was posted before this core verification; no first-solve claim",
+  "competing_proof": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10606",
+  "verified_utc": "2026-11-27T19:11:54.7880246Z"
+}

@@ -8,6 +8,8 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 Ten distinct subagents have been created in batches. Proof drafts, finite searches, and shared environment setup are in progress; see [progress.json](progress.json) and [notes](notes). **No new problem has yet been verified as solved by this project.**
 
+The independent Kedlaya product-free-set core now passes Lean with the permitted axioms ([receipt](receipts/kedlaya-core.json)). Its exact official wrapper is still pending, and a competing proof was posted before our successful check, so it does not count toward the ten. The graph and padding components remain in compiler repair.
+
 Three proof agents can run concurrently in this session. Ten agent assignments will be processed in batches. Candidate selection excludes problems reported solved by the site's live status, and checks prior attempts before committing substantial work.
 
 ## What counts as a result

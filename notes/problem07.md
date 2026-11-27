@@ -68,3 +68,11 @@ The parent confirmed an active lead lease for the exact padding target; its rece
 After the shared Mathlib cache completed, a helper-only Lean 4.33.1 check (`-M 2500`) reached elaboration. It reported one error: `TM2Program.Run.zero` was out of scope in the extracted Horner proof. Restored the original `open MetaMathlibExt` in that namespace. The helper file still needs a successful rerun; an erroring pass is not a verified proof.
 
 The exact-target build remains pending. The shared `FormalConjecturesUtil` build encountered an operating-system allocation failure while launching Lean, and the helper process has exited to release its memory. The parent coordinates a serial retry. No candidate proof has yet passed a complete kernel check or axiom audit.
+
+## Full-import diagnostics and static gate
+
+The first complete check against the exact compiled reduction reached the new machine definitions and reported an automatic `Fintype` enumeration failure for `Counter`, a reserved-word collision on `stacks`, and consequent parsing/type-instance errors. The independent official static gate also rejected the label name `prefix`.
+
+The canonical candidate now uses an explicit five-element counter enumeration, `sview` for the stack map, `pre` for the label, and a reducible alphabet family (`abbrev Gamma`). Record layout and the module documentation were also repaired. The unmodified official staged lint subsequently returned `ok: true` and `errors: []`, recognizing the exact H2 target and `OMA.solution`. This is a static pass only; the repaired proof has not yet passed Lean. The checker classifies the parent as a known result, so any eventual success is a newly formalized component, not a new resolution of an open parent conjecture.
+
+`CorePaddingCheck.lean` is an ignored development copy with narrow imports of the actual pinned complexity/encoding definitions. It omits only the final reduction alias and adds an axiom print; it is intended to shorten repair iterations. Final acceptance must still check `PaddingCandidate.lean` against the exact reduction and official axiom gate.

@@ -1,0 +1,20 @@
+{
+  "status": "Lean verified generic helper; not a solved published component",
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\CliqueIntersection.lean",
+  "source_sha256": "c66a05319e6339dcb42fbc946c4cbf1917526b89525b67732091c160526dd651",
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "exit_code": 0,
+  "wall_seconds": 2.3787139,
+  "successful_tool_chunk": "45004b",
+  "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 45 bash /mnt/d/lefttosolve/work/run-lean.sh -j1 -M2000 /mnt/d/lefttosolve/unsolvedmath/work/problem17/CliqueIntersection.lean",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "output_provenance": "Verbatim transcription of the successful tool response, which was not redirected to a file",
+  "output": "warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes\n'CliqueIntersection.intersection_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CliqueIntersection.no_embedding_of_clique_pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CliqueIntersection.no_embedding_two_seven_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CliqueIntersection.bound_of_covering_family' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "published_source": "CliqueIntersection.lean",
+  "published_source_sha256": "c66a05319e6339dcb42fbc946c4cbf1917526b89525b67732091c160526dd651",
+  "publication_change": "Only line endings normalized to LF; original verified source hash retained above."
+}

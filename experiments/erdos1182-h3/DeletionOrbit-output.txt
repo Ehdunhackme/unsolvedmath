@@ -1,0 +1,4 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+'DeletionOrbit.coverage_up_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeletionOrbit.property_of_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeletionOrbit.extension_via_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]

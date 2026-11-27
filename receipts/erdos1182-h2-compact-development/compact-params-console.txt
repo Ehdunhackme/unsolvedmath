@@ -1,0 +1,12 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/CompactParams.lean:636:0: warning: Definition `rs` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/CompactParams.lean:637:0: warning: Definition `rl` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/CompactParams.lean:643:0: warning: Definition `CH_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`

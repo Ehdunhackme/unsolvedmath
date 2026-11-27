@@ -1,0 +1,20 @@
+{
+  "status": "Lean verified generic helper; not a solved published component",
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\DeletionOrbit.lean",
+  "source_sha256": "3eef74aab1638633d470d8ecde882918357bdacf36a9cf23970e86cf8c8e42b3",
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "exit_code": 0,
+  "wall_seconds": 2.4660383,
+  "successful_tool_chunk": "9aa2cc",
+  "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 45 bash /mnt/d/lefttosolve/work/run-lean.sh -j1 -M2000 /mnt/d/lefttosolve/unsolvedmath/work/problem17/DeletionOrbit.lean",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "output_provenance": "Captured command output file",
+  "output_file": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\DeletionOrbit.log",
+  "published_source": "DeletionOrbit.lean",
+  "published_source_sha256": "3eef74aab1638633d470d8ecde882918357bdacf36a9cf23970e86cf8c8e42b3",
+  "publication_change": "Only line endings normalized to LF; original verified source hash retained above."
+}

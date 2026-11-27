@@ -1,0 +1,12 @@
+{
+  "source": "Saved successful tool console transcript; no additional compiler rerun",
+  "tool_chunk_ids": [
+    "443d75",
+    "5a7c71"
+  ],
+  "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 30s bash /mnt/d/lefttosolve/work/run-lean-direct.sh -j1 -M3000 /mnt/d/lefttosolve/unsolvedmath/work/problem14/CompactParams.lean",
+  "exit_code": 0,
+  "elapsed_seconds": null,
+  "sha256": "c535f0d45098db534675524d05d94f6a07b9e2fcefb7160bc7808510c5a0e28a",
+  "console_file": "compact-params-console.txt"
+}

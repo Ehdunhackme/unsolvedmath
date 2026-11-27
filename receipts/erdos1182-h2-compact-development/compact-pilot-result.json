@@ -1,0 +1,12 @@
+{
+  "source": "Saved successful tool console transcript; no additional compiler rerun",
+  "tool_chunk_ids": [
+    "0bd06e",
+    "0426fd"
+  ],
+  "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 60s /usr/bin/time -f 'ELAPSED %e' bash /mnt/d/lefttosolve/work/run-lean-direct.sh -j1 -M3000 /mnt/d/lefttosolve/unsolvedmath/work/problem14/CompactOrbitPilot.lean",
+  "exit_code": 0,
+  "elapsed_seconds": 21.87,
+  "sha256": "1f533e2bcadb269354bab0e7b2f0aec3ae375a71b09ee50c7d0ecc1200574e80",
+  "console_file": "compact-pilot-console.txt"
+}

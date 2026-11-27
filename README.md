@@ -2,7 +2,7 @@
 
 Work on currently unresolved targets from [Left to Solve](https://lefttosolve.com), requested by Ehdunhackme.
 
-The goal is to obtain as many complete, independently checked proofs as possible across ten distinct agent assignments. A problem may already be known mathematically while still awaiting a Lean formalization; that is recorded separately from a genuinely open conjecture.
+The goal is ten genuinely unresolved exact targets with complete Lean proofs and axiom audits. The owner explicitly allows unresolved published component lemmas to count, provided they are labelled clearly. Ten distinct subagents have been created and are reused in batches as targets change. A problem may already be known mathematically while still awaiting a Lean formalization; that is recorded separately from a genuinely open conjecture.
 
 ## Current status
 
@@ -24,7 +24,8 @@ Three proof agents can run concurrently in this session. Ten agent assignments w
 - Formal Conjectures commit: `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
 - Mathlib commit: `0df444a360eaa60ab8c11dca51a86af692955474`.
 - Local project: `D:\lefttosolve\unsolvedmath`.
-- Shared dependencies and tooling: sibling directories under `D:\lefttosolve`.
+- Tool wrappers and source checkout: sibling directories under `D:\lefttosolve`.
+- Shared runtime: `/var/tmp/lefttosolve-runtime` inside the existing Ubuntu disk at `D:\WSL\Ubuntu\ext4.vhdx`, keeping runtime storage on D:.
 
 Only source files, concise mathematical notes, and verification receipts belong in Git. Toolchains, caches, downloaded archives, and scratch files are excluded. All agents share one dependency installation.
 

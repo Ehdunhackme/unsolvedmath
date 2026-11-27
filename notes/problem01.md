@@ -41,3 +41,9 @@ The assigned partition was indices i ≡ 0 mod 10 of the parent's unsolved catal
 ## Next required work
 
 Compile the main candidate in the shared Lean 4.33.1 environment; repair errors; run the official target/axiom checker. Then document the mathematical significance honestly and obtain the site's normal human review of the supplied sufficient condition. Do not mark the original question solved solely because this draft exists.
+
+### Verification preparation update
+
+The official static submission linter passed for `work/problem01/proofs/Erdos332.erdos_332.lean` with `ok: true` and no errors. It recognized the exact target and allowed answer-placeholder skip. `DensityCandidate.lean` remains the working source; the named proof copy must be refreshed after any repairs. `DensityAudit.lean` is a scratch-only audit file combining the candidate with a standard axiom report for the pure sufficient-condition theorem and the site's placeholder-aware audit for `OMA.solution`.
+
+Compilation is waiting for the shared Mathlib cache and parent-built upstream module. The shared invocation is `wsl -d Ubuntu -- bash /mnt/d/lefttosolve/work/run-lean.sh /mnt/d/lefttosolve/unsolvedmath/work/problem01/DensityCandidate.lean`. No successful Lean check has yet occurred.

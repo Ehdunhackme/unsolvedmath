@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T18:02:18.265160+00:00",
+  "updated_utc": "2026-11-27T18:34:03.341817+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 0,
   "agents_created": 10,
@@ -9,7 +9,7 @@
       "agent": "problem01",
       "target": "Erdos332.erdos_332",
       "status": "draft_unchecked",
-      "note": "Positive-upper-density sufficient condition; requires Lean and human review."
+      "note": "New active lease; positive-upper-density sufficient condition requires kernel audit and human review."
     },
     {
       "agent": "problem02",
@@ -31,39 +31,43 @@
     },
     {
       "agent": "problem05",
-      "target": "Arxiv.2507.17780.tx_graffiti_conjecture_1.R1.H1.R1.H2",
-      "status": "draft_unchecked",
-      "note": "List-recursion length bound; component step only; live unsolved confirmed."
+      "target": "OeisA135508.conjecture.R2.H1",
+      "status": "in_progress",
+      "note": "Cubic prime-entry bound unresolved; qualitative eventual-divisibility helper drafted, not counted."
     },
     {
       "agent": "problem06",
       "target": "Arxiv.2001.02665.ringel_conjecture_large.R1.H3",
-      "status": "draft_unchecked",
-      "note": "Binomial identity; component step only."
+      "status": "excluded_prior_candidates",
+      "note": "Multiple prior proof submissions exist; not counted as a new solve."
     },
     {
       "agent": "problem07",
-      "target": "Erdos366.erdos_366.variants.weaker.R2.H2",
+      "target": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
       "status": "draft_unchecked",
-      "note": "3-full product lemma; live registration not yet confirmed."
+      "note": "Active lease; explicit TM2 padding-transducer candidate. Component only; helpers attributed to prior work."
     },
     {
       "agent": "problem08",
       "target": "Erdos936.erdos_936.variants.factorial_add_one.R1.H1",
-      "status": "draft_unchecked",
-      "note": "Radical-square divisibility; component step only; live unsolved confirmed."
+      "status": "excluded_already_merged",
+      "note": "Prior PR8690 merged; not a new solve."
     },
     {
       "agent": "problem09",
       "target": "Erdos977.erdos_977.variants.stewart.R1.H3",
-      "status": "in_progress",
-      "note": "Totient bound; live registration not yet confirmed."
+      "status": "excluded_prior_candidate",
+      "note": "Prior PR9407 claims local check; live registration unavailable. Not counted."
     },
     {
       "agent": "problem10",
-      "target": "Erdos457.erdos_457.variants.one_two.R1.H1",
-      "status": "in_progress",
-      "note": "Factorial product identity; replaces explicit Turing-machine construction."
+      "target": "oeis-a227864.R1.H1",
+      "status": "competing_draft_unchecked",
+      "note": "Compact independent finite certificate; prior PR9656 claims local success but checker queued. Not counted."
     }
-  ]
+  ],
+  "target_verified_results": 10,
+  "component_lemmas_count": true,
+  "eligible_lean_verified_results": 0,
+  "site_accepted_results": 0
 }

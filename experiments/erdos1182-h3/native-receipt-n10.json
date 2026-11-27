@@ -1,0 +1,91 @@
+{
+  "ramsey_catalogue_url": "https://users.cecs.anu.edu.au/~bdm/data/r37_22.g6",
+  "hog_documentation": "https://houseofgraphs.org/meta-directory/ramsey-numbers",
+  "hog_search_api": "https://houseofgraphs.org/api/enquiry",
+  "hog_download_api": "https://houseofgraphs.org/api/download_graph",
+  "query": {
+    "invariantEnquiries": [],
+    "invariantRangeEnquiries": [],
+    "interestingInvariantEnquiries": [],
+    "graphClassEnquiries": [],
+    "invariantParityEnquiries": [],
+    "formulaEnquiries": [],
+    "subgraphEnquiries": [],
+    "textEnquiries": [
+      {
+        "id": 0,
+        "searchString": "ramsey * order 10"
+      }
+    ],
+    "mostRecent": -1,
+    "mostPopular": -1
+  },
+  "download_count": 279,
+  "selected_hog19_hosts": [
+    {
+      "index": 0,
+      "graphId": 1655,
+      "url": "https://houseofgraphs.org/graphs/1655",
+      "graph6": "R??DAdIPb?QFaU`YW??{PMCWsa`YH?",
+      "rows": [
+        30784,
+        18304,
+        459840,
+        231552,
+        364800,
+        434688,
+        33669,
+        274506,
+        141394,
+        71778,
+        47110,
+        263945,
+        132753,
+        66977,
+        491523,
+        17528,
+        25116,
+        20780,
+        18612
+      ]
+    },
+    {
+      "index": 3,
+      "graphId": 1701,
+      "url": "https://houseofgraphs.org/graphs/1701",
+      "graph6": "R???GV{KE?xQLRLRFP@sOpSNDOuSe?",
+      "rows": [
+        462080,
+        462080,
+        62208,
+        62208,
+        313728,
+        209216,
+        313504,
+        208976,
+        63,
+        461836,
+        61955,
+        12883,
+        265388,
+        265388,
+        197724,
+        197724,
+        49827,
+        49827,
+        12883
+      ]
+    }
+  ],
+  "hashes": {
+    "r37_22.g6": "228d886ee01b3003d90c768af57804954f7adccbca901a3eeb3c69ccc020e8c5",
+    "hog-ramsey-order10.g6": "1f263d99f9d87aad5610c8a108b767ed5e760d9273f9143e6076c668de477813",
+    "candidates10.csv": "a6866b4ff2f41b069533f8c31d38091fa70653cf3e02bd828ba434288973b7f1",
+    "remaining10-all.csv": "ea09ac6e19c21a7f9e2f1e532d99611d1cb00802150320eb4c6ce1d7f3f78db9",
+    "catalog-search.cpp": "5b006e9306823fb540a18d131424f8260b98e81994c6b198ceca08c32f396cb9",
+    "catalog-search-all.cpp": "d38fc94bfd368bf96f08f4d45d45009c2f1f15d6823bcd4cf6ff0dcae9ddca3c",
+    "catalog-search-all.log": "04619eb9c2cc5d73915889f22b53725ee2ff362edc29eb832cbcadd15002baff",
+    "hog-search.cpp": "fa03fea0e3bd4ef9ad80cd3351cb06e0b6db7bcb83d20e0e8ee1904e58c2a3c8",
+    "hog-search.log": "bae875c697df9a03214ad4f12c6087fd4f2506f0db2577bd7dba08df05aaaf88"
+  }
+}

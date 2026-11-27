@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T21:01:11.545556+00:00",
+  "updated_utc": "2026-11-27T21:20:10.926462+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
   "agents_created": 20,
@@ -74,8 +74,8 @@
     {
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
-      "status": "full_local_kernel_check",
-      "note": "Optimized hosted audit46066025287 ended with runner shutdown/exit143 and no Lean verdict. Full local numerical check is running. Native witness family found for H3 n=10; remaining sizes and formal verification pending."
+      "status": "symmetry_certificate_development",
+      "note": "Full partitioned check was stopped under memory pressure with no final verdict. Small numerical partitions and generic coverage pass. Native induced-host symmetry reduces15865extensions to2093; formal transport is in progress. Native H3 witness families now cover all three sizes, without Lean certificates."
     },
     {
       "agent": "problem13",
@@ -86,8 +86,8 @@
     {
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "optimized_candidate_development",
-      "note": "Optimized hosted audit46066031739 ended with runner shutdown/exit143 and no verdict. A cheaper invariant filter is being formalized; numerical benchmarks rejected two unhelpful optimizations."
+      "status": "symmetry_certificate_development",
+      "note": "Sparse complement transport is Lean-verified. Native base and extension symmetries reduce66244candidate computations to1360orbits; exact coverage and numerical certificates remain pending."
     },
     {
       "agent": "problem15",
@@ -104,8 +104,8 @@
     {
       "agent": "problem17",
       "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
-      "status": "active_research",
-      "note": "Transparent RUP checker soundness and tiny closed kernel example pass. Current real certificate exceeds the512KiB submission gate; mathematical bridge and a substantially smaller certificate remain unresolved."
+      "status": "orbit_bridge_development",
+      "note": "Transparent RUP soundness is Lean-verified but the Erd\u0151s1 certificate is too large; a second SAT encoding timed out. Graph pilots motivate an independent orbit-coverage bridge, drafted and awaiting compilation."
     },
     {
       "agent": "problem18",

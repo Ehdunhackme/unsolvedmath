@@ -1,0 +1,47 @@
+# Erdős1182 H3: native host discovery, not a verified proof
+
+Exact published target: `Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3`, in `reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.lean` (merged reduction PR8675).
+
+H3 asks jointly for finite families of triangle-free graphs on19,21,23vertices whose common pullbacks to10,11,12vertices have at most33,41,49edges. Our native searches found complete blocking families for all three sizes, relative to the prior root C5/circulant invariant screens. No complete Lean certificate or accepted proof exists yet. This discovery must not be counted as a solved target.
+
+## Data provenance
+
+- McKay catalogue index: https://users.cecs.anu.edu.au/~bdm/data/ramsey.html
+- The191 Ramsey(3,7,22) graphs: https://users.cecs.anu.edu.au/~bdm/data/r37_22.g6
+- House of Graphs documentation: https://houseofgraphs.org/meta-directory/ramsey-numbers
+- HoG public read-only search API: `POST https://houseofgraphs.org/api/enquiry?page=0&size=100&fullSearch=true` with query `ramsey * order 10`.
+- HoG public read-only download API: `POST https://houseofgraphs.org/api/download_graph` with `graphId:-1`, `format:Graph6`, and the same searchConditions. This returned279 witness graphs,12739bytes.
+- Original mathematical table: https://ftp.gwdg.de/pub/misc/EMIS/journals/EJC/Volume_5/PDF/v5i1r7.pdf . The result is known mathematics; the unresolved object is its published Lean component.
+
+The exact API query, catalogues' SHA256 values, selected host row encodings, upper-triangular masks matching the published definition, source-script hashes and census hashes are in `work/problem12/h3/native-receipt-n10.json` and `work/problem12/h3/native-family-receipt.json`.
+
+## Reproducible native results
+
+| Size | C5 deletion leaves | Rich signatures | Isomorphism classes | Extra host reductions |
+| --- | ---: | ---: | ---: | --- |
+|10|51030|21|21|McKay induced19host21→8; HoG19indices0,3 give8→2→0|
+|11|3288257|160|163|HoG21indices0,2,3,4,5 give163→52→20→8→5→2; two induced/maximalized larger HoG hosts give2→1→0|
+|12|70313864|3503|3652|HoG23indices0,6,7,8,9,23,29 give3652→92→75→23→22→16→4→0|
+
+n11 had518535 rich-filter hits; n12 had28232295. Both reported zero unknown isomorphism tests. Every reported host reduction had zero unknown embedding tests. The search retains any budget-unknown graph, so a timeout is never used as evidence of nonembedding.
+
+The prior screens are essential inputs: `work/1182-rich-common-{10,11,12}.csv`, with hashes in the receipt. The newly discovered hosts alone are not asserted sufficient. They are added to the balanced C5 blowup and root's earlier C5/circulant host families.
+
+The two final n11 hosts came from HoG catalogue global indices35(order25, deleted-vertex mask25089) and201(order24, deleted mask1537), followed by deterministic greedy triangle-free saturation. Root checked413706 induced/maximalized hosts in this final search. The generator seed is deletedMask+1021*globalIndex. Exact rows are in `work/1182-n11-hog-extra-hosts.txt` and copied into the combined receipt.
+
+The two HoG19 witnesses used for n10 are graph1655 (https://houseofgraphs.org/graphs/1655) and graph1701 (https://houseofgraphs.org/graphs/1701).
+
+## Minimal source files to retain
+
+- `work/problem12/h3/larger-search.cpp`: n11/n12 C5 census, invariant filtering, safe isomorphism reduction and host-embedding search.
+- `work/problem12/h3/catalog-search-all.cpp` and `hog-search.cpp`: n10 catalogue search.
+- `work/1182-n11-hog-extra.cpp`: final n11 search; includes larger-search.cpp for the matcher.
+- The two native JSON receipts and the selected-host text files.
+
+Compiled executables, the downloaded frontend JavaScript, temporary SAT files and caches are unnecessary for publication. Some scripts currently contain local absolute paths; a published research bundle should document or parameterize those paths.
+
+## Remaining proof work
+
+All data validations here are native reproducibility checks. A Python pass checked every selected n11/n12 host for symmetry, looplessness and triangle-freeness and generated the published mask encoding. These checks do not replace Lean.
+
+Directly replaying70million deletion leaves is impractical with the current generic kernel checker. A proof-producing SAT pilot is being developed for a fixed C5 part allocation, with Boolean dense-edge variables and injective-map matrices into the blocking host complements. The hardest n12 allocation(5,0,5,0,2) has56allowed edges and would require at least50present edges. A verified generic RUP soundness checker exists in agent17's work, but the exact graph-to-CNF soundness bridge and finite certificates are not yet complete.

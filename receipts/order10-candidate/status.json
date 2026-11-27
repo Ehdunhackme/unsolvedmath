@@ -1,0 +1,10 @@
+{
+  "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+  "status": "unverified_complete_candidate",
+  "counted": false,
+  "sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b",
+  "bytes": 494323,
+  "reduction_pr": 14217,
+  "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
+  "note": "All source hypotheses discharged. Full combined exact audit pending; local component passes are not a complete result."
+}

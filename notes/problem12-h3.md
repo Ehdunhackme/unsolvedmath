@@ -76,3 +76,13 @@ The original three search examples are now handled by the closed common-neighbor
 
 
 The largest root-image branch for that fresh example (image4,63native states) subsequently passed as a complete Lean file in13.93seconds. Its numerical proof uses only `propext`, and the generic23-way assembly lemma uses only `propext` and `Quot.sound`. The other22branches and the full fresh nonembedding theorem are still pending. An independent native order search reduces the total from666to440states without changing the source, target, or pruning rules; this reordered computation has not yet been kernel checked.
+
+
+### Order10 completion path
+
+The order10 part is now prioritized as a separate exact bound; the order12 fresh split is deferred. The balanced C5 normalization yields three allocation packets with200 representatives across all layers (158 at the final layers). An independent native replay confirms the final packet ranks, deletion lists and adjacency rows match agent17's concrete orbit interface. Only two additional triangle-free19-vertex hosts are needed: House of Graphs1655 and1701.
+
+`VerifiedOrder10HostCommon.lean` passed with exit0 in6.32seconds. It proves both hosts triangle-free, verifies their exact published mask encodings, and proves the complement of graph1655 has at most1common neighbor for every5-clique and at most3for every4-clique. The200-row native witness table has193 explicit common-neighbor obstructions and7 remaining search cases. The generic serial search assembly passed in3.00seconds. The individual193 source-witness checks, complete7search certificates, orbit coverage, and final target assembly are not all verified yet; no order10 proof is claimed. Receipt: `order10-verification-receipt.json`.
+
+
+The193 explicit common-neighbor source witnesses subsequently passed together in24.50seconds (`VerifiedOrder10CheapLeaves.lean`). The first complete remaining search, case72, passed in24.31seconds (`VerifiedOrder10Search72.lean`), including all20serial numerical blocks and the final no-injective-hom theorem. Six search cases remain, and the full orbit/adapter/target assembly still needs its complete exact audit. These partial milestones are not counted as the order10 target.

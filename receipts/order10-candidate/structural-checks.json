@@ -1,0 +1,68 @@
+{
+  "status": "structural assembly passed; finite orbit and obstruction certificates remain separate required arguments",
+  "source": "H3OrderTenAssembly.lean",
+  "sha256": "cefc7ed6de82f92e6631eb46a3a811e181ad4a8eee0be27711b64f58d3922707",
+  "bytes": 26664,
+  "exit_code": 0,
+  "log": "H3OrderTenAssembly.log",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "denseRejected_of_orbits",
+    "places_map_equiv",
+    "order10_bound",
+    "order10_certificates",
+    "order10_mask_family",
+    "order10_exact_wrapper"
+  ],
+  "target": "OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H1",
+  "exact_target_definition": "copied byte-for-byte from root order split source; parameters remain explicit",
+  "other_bodies": [
+    "H3OrderTenBaseEdgesBody.lean",
+    "H3OrderTenOrbitCertificatesBody.lean",
+    "H3OrderTenMasksBody.lean"
+  ],
+  "other_bodies_status": "Base and masks bodies verified; orbit-to-certificate adapters and final full closed concatenation await the numerical orbit/search bodies.",
+  "base_edges_audit": {
+    "source": "H3OrderTenBaseEdges.lean",
+    "sha256": "fbe3fedd006ba57c68e7a7dcb398c20b136a5cfe1ac4c8fd9f3dcbd98c78e0c5",
+    "bytes": 78703,
+    "exit_code": 0,
+    "log": "H3OrderTenBaseEdges.log",
+    "declarations": [
+      "A02404_baseEdges",
+      "A02404_depth",
+      "A03304_baseEdges",
+      "A03304_depth",
+      "A04114_baseEdges",
+      "A04114_depth"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "note": "Canonical graph given an explicit global Fin10 alias and decidable adjacency instance;100pair checks per class. Actual three literal edge-table equalities verified."
+  },
+  "mask_wrapper_audit": {
+    "source": "H3OrderTenMasks.lean",
+    "sha256": "6ace193991937ecad47ccaf02f514a6a292cadf9e0faa629e204911e8f49f286",
+    "bytes": 48162,
+    "exit_code": 0,
+    "log": "H3OrderTenMasks.log",
+    "declarations": [
+      "balancedMask_eq",
+      "order10Masks_triangleFree",
+      "order10Masks_targets",
+      "order10_from_three_certificates"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

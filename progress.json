@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T23:22:20.661220+00:00",
+  "updated_utc": "2026-11-27T23:37:37.988792+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 5,
   "agents_created": 20,
@@ -143,9 +143,15 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "UpperH3 split by graph order; order10 proof assembly prioritized. LowerH2 prior PR13482 accepted, excluded, lease released. Shared Mathlib runtime restored and smoke-tested.",
+  "root_current_target": "Complete order10 upper-bound candidate frozen and lint clean; exact hosted audit about to dispatch. Root independently checks theta-sum finite range in checker role; native results do not count.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [],
+  "official_checks_active": [
+    {
+      "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+      "status": "dispatch_pending",
+      "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a"
+    }
+  ],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",

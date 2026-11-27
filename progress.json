@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T18:48:53.0714476Z",
+  "updated_utc": "2026-11-27T18:59:35.8827574Z",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 0,
   "agents_created": 10,
@@ -31,9 +31,9 @@
     },
     {
       "agent": "problem05",
-      "target": "OeisA135508.conjecture.R2.H1",
-      "status": "searching_unresolved_component",
-      "note": "Quantitative recurrence target remains open; screening current reductions against prior PRs."
+      "target": "opg-forcing-a-2-regular-minor.R1.H1",
+      "status": "proof_in_progress",
+      "note": "Published Erdos-Gallai long-cycle component: finite path argument drafted, not compiled. Desk404; no confirmed lease."
     },
     {
       "agent": "problem06",

@@ -57,3 +57,9 @@ A standalone audit with exact upstream recurrence definitions and existing R2 he
 Additional exact targets excluded after checker inspection: `OeisA2426.conjecture.R1.H1` has merged PR 1620; `OeisA189286.conjecture_3.R1.H1` has checker-accepted PR 4960, and the repository already contains a proof of its entire parent conjecture; `Erdos288.erdos_288.variants.k_intervals.R1.H1` has checker-accepted PR 2724. None is a new solve.
 
 The qualitative helper has been extended to every prime power q^k for prime q≥5, using Dirichlet modulo 3q^k. This is one partial result toward the same component, not multiple solved site questions. The latest attempted audit still stopped before elaboration because `Batteries/Recycling/RBTree/Basic.olean` was absent from the shared cache.
+
+## Active graph component
+
+Committed to `opg-forcing-a-2-regular-minor.R1.H1`, the Erdős–Gallai long-cycle component in the merged reduction at upstream commit `7030dae25b6c9f2db6050843bcd565062b4f0824`. A fresh exact PR search returned no matches, and no exact local or internal proof was found. The desk API returns 404, so this is local work without a confirmed lease. The mathematical construction and source attribution are recorded in ignored `work/problem05/LongCyclePlan.md`; auxiliary Lean work is in `LongCycle.lean`. The shared compiler remains coordinated by the parent agent. This target is not yet proved or counted.
+
+The related finite derangement component `oeis-a000166.R1.H1` and cycle-minor component `opg-forcing-a-2-regular-minor.R1.H2` were excluded because PRs 10500 and 10480 respectively already report successful local kernel checks. The compact PR-title index has 10,421 entries covering PR numbers 1 through 10464, collected in two non-atomic batches; later PRs require fresh searches. The index is a screening aid, not proof of novelty.

@@ -62,3 +62,9 @@ The smallest new bridge is `lift_run`: it transfers an existing counter-machine 
 ## Lease update
 
 The parent confirmed an active lead lease for the exact padding target; its receipt is saved at D:\lefttosolve\work\lease-problem07.json. The proof remains uncompiled, and no solve is claimed. A repeat exact-title GitHub PR search returned no existing pull request for this target.
+
+## First Lean elaboration pass
+
+After the shared Mathlib cache completed, a helper-only Lean 4.33.1 check (`-M 2500`) reached elaboration. It reported one error: `TM2Program.Run.zero` was out of scope in the extracted Horner proof. Restored the original `open MetaMathlibExt` in that namespace. The helper file still needs a successful rerun; an erroring pass is not a verified proof.
+
+The exact-target build remains pending. The shared `FormalConjecturesUtil` build encountered an operating-system allocation failure while launching Lean, and the helper process has exited to release its memory. The parent coordinates a serial retry. No candidate proof has yet passed a complete kernel check or axiom audit.

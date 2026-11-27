@@ -6,11 +6,15 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 ## Current status
 
-Ten distinct subagents have been created in batches. Proof drafts, finite searches, and shared environment setup are in progress; see [progress.json](progress.json) and [notes](notes). **No new problem has yet been verified as solved by this project.**
+**1/10 exact published component targets is Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately; it is currently zero because registration/submission endpoints are unavailable.
 
-The independent Kedlaya product-free-set core now passes Lean with the permitted axioms ([receipt](receipts/kedlaya-core.json)). Its exact official wrapper is still pending, and a competing proof was posted before our successful check, so it does not count toward the ten. The long-cycle mathematical core also passes Lean with the permitted axioms; its exact-target audit is pending. The padding component is in final compiler repair.
+| Verified component | What was proved | Evidence |
+|---|---|---|
+| Long-cycle bound, `opg-forcing-a-2-regular-minor.R1.H1` | A finite nonempty graph with `2 * |E| >= (k - 1) * |V|`, `k >= 3`, contains a cycle of length at least `k`. This formalizes the classical Erdős–Gallai theorem. | [Exact proof](proofs/opg-forcing-a-2-regular-minor.R1.H1.lean), [official checker verdict](receipts/long-cycle-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743) |
 
-Three proof agents can run concurrently in this session. Ten agent assignments will be processed in batches. Candidate selection excludes problems reported solved by the site's live status, and checks prior attempts before committing substantial work.
+The polynomial-time padding machine now passes its standalone Lean and axiom check; its exact-target audit is queued. The zeta triple-packing and Erdős423 transfer components are in development. An independent Kedlaya proof core also passes Lean but is excluded because a prior exact proof submission predates its verification.
+
+Ten distinct subagents were created and are reused in batches, with up to three subagents active at once. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
 
 ## What counts as a result
 

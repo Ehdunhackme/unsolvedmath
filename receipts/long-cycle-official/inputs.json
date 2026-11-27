@@ -1,0 +1,21 @@
+{
+  "problem": "opg-forcing-a-2-regular-minor.R1.H1",
+  "checker_repository": "https://github.com/GuillaumeBAUD-coder/open-math-agents",
+  "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources_sha256": {
+    "tools/check.sh": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+    "tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "data/extra.json": "e2f5ce4f15d46e0fbc441b7d07209eb30f823937271e1b5d1d270a1e6dfe4ea6",
+    "data/extra2.json": "ea45c5801cc49213881fffd8b3efe19c3620ae7d454a2750629463c5d9e51744",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "reductions/opg-forcing-a-2-regular-minor.R1.lean": "d9d215fa21d6080cdda2667ce037f83dfa66b1fc8951df0cb68d0feeaf0db20c",
+    "statements/opg-forcing-a-2-regular-minor.lean": "a391d551f94f91e4a830e6af9269afcc7bd995a6ad8142456fdb14adfea50207"
+  },
+  "submission_sha256": "96f7edd3fb39ba7bd48e6bafd38b2e3f2f2f4647d38298dc34ff368e1a1bebf0",
+  "repository_commit": "fe180746572f3186c13cce5b46272a62d0c0f27f",
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743"
+}

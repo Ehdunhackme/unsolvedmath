@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-11-27T19:28:39.5359316Z",
+  "updated_utc": "2026-11-27T19:42:10.009606+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 0,
+  "verified_component_steps": 1,
   "agents_created": 10,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
       "agent": "problem01",
-      "target": "Green5.green_5.variants.kedlaya.R1.H2",
-      "status": "independent_core_verified_excluded",
-      "note": "Complete mathematical core passes Lean with only permitted axioms; exact official wrapper pending. Competing PR10606 predates this check, so excluded from the unclaimed-target count."
+      "target": "riemannZeta.distinct_prop_lt.R1.H2",
+      "status": "draft_awaiting_first_compiler_pass",
+      "note": "Complete finite triple-packing draft; exact formal target eligibility screened. Earlier Kedlaya independent core verified but excluded because a prior proof submission predates verification."
     },
     {
       "agent": "problem02",
@@ -32,8 +32,8 @@
     {
       "agent": "problem05",
       "target": "opg-forcing-a-2-regular-minor.R1.H1",
-      "status": "core_verified_official_check_running",
-      "note": "Exact mathematical H1 passes Lean and permitted-axiom audit; official target wrapper check running under task-only memory cap. No prior proof found; desk404/no lease."
+      "status": "exact_component_verified",
+      "note": "Long-cycle H1 accepted by unmodified pinned checker on hosted runner46058051743; only permitted axioms. Counts1 component. Separate Erdos423 draft awaits first check."
     },
     {
       "agent": "problem06",
@@ -44,8 +44,8 @@
     {
       "agent": "problem07",
       "target": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
-      "status": "compiler_repair",
-      "note": "Official lint passes. Full padding draft reduced to ten local formalization errors under narrow actual-definition imports. Exact official audit pending."
+      "status": "core_verified_exact_audit_queued",
+      "note": "Padding machine core passes Lean with only permitted axioms; exact upstream wrapper queued for hosted check."
     },
     {
       "agent": "problem08",
@@ -68,6 +68,6 @@
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 0,
+  "eligible_lean_verified_results": 1,
   "site_accepted_results": 0
 }

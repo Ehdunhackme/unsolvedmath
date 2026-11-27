@@ -1,0 +1,26 @@
+{
+  "updated_utc": "2026-11-27T19:42:10.009606+00:00",
+  "verified_results": [
+    {
+      "id": "opg-forcing-a-2-regular-minor.R1.H1",
+      "classification": "previously unresolved published component formalization",
+      "mathematics": "Classical Erdos-Gallai long-cycle theorem (1959)",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/opg-forcing-a-2-regular-minor.R1.H1.lean",
+      "receipt": "receipts/long-cycle-official/verdict.json",
+      "source_sha256": "96f7edd3fb39ba7bd48e6bafd38b2e3f2f2f4647d38298dc34ff368e1a1bebf0",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checker_verdict": "accepted",
+      "site_accepted": false,
+      "lease": "unavailable: desk404",
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743",
+      "eligibility": "No prior exact proof found in live PR, reduction, and desk screening; refreshed after checker success.",
+      "counted_for_ten": true
+    }
+  ]
+}

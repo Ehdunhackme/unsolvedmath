@@ -1,7 +1,7 @@
 import OMAReductions.R_DisjointNPPairs_no_complete_disjoint_NP_pair_variants_exists_of_NP_eq_coNP_R2
 import Mathlib
 
-/- Relevant helper excerpts adapted from PR #7436 by stevenczp:
+/-! Relevant helper excerpts adapted from PR #7436 by stevenczp:
 https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7436
 New work below constructs the separately unproved padding transducer. The original
 parent theorem was already solved. Original attribution and license follow. -/
@@ -1190,8 +1190,14 @@ open MetaMathlibExt.TM2Program MetaMathlibExt.TM2Embedding
 open Cslib.Complexity.CookLevin.CounterView Cslib.Complexity.CookLevin.Precompute
 noncomputable section
 
+@[simp] theorem bool_flag_tag (b : Bool) : Flag.tag (σ := Bool) b = b := rfl
+
 inductive Counter | N | A | Q | AD | TMP
-  deriving DecidableEq, Fintype
+  deriving DecidableEq
+
+instance Counter.instFintypeEnumFix : Fintype Counter where
+  elems := ⟨↑[Counter.N, Counter.A, Counter.Q, Counter.AD, Counter.TMP], by decide⟩
+  complete := fun c => by cases c <;> decide
 
 def counts (n a : ℕ) : Counter → ℕ
   | .N => n
@@ -1241,12 +1247,12 @@ theorem hprog_run (p : Polynomial ℕ) (n : ℕ) (v : Bool) (o : List Bool) :
 inductive Stack | inp | saved | work (k : SK Counter)
   deriving DecidableEq, Fintype
 
-def Gamma : Stack → Type
+abbrev Gamma : Stack → Type
   | .inp => Bool
   | .saved => Bool
   | .work k => SΓ Counter k
 
-def stacks (F : Counter → ℕ) (i r o : List Bool) : ∀ k, List (Gamma k)
+def sview (F : Counter → ℕ) (i r o : List Bool) : ∀ k, List (Gamma k)
   | .inp => i
   | .saved => r
   | .work k => st F o k
@@ -1257,24 +1263,30 @@ def embedding : SEmb (SΓ Counter) Gamma where
   ι _ := Equiv.refl _
 
 theorem embedding_agree (F : Counter → ℕ) (i r o : List Bool) :
-    Agree embedding (st F o) (stacks F i r o) := by
-  intro k; simp [Agree, embedding, stacks]
+    Agree embedding (st F o) (sview F i r o) := by
+  intro k
+  change st F o k = List.map id (st F o k)
+  exact (List.map_id _).symm
 
 theorem lift_run {L L' : Type} {P : L → TM2.Stmt (SΓ Counter) L Bool}
     {M : L' → TM2.Stmt Gamma L' Bool} {φ : L → L'}
     (hM : Embeds embedding φ P M) {t : ℕ} {l l' : L} {v v' : Bool}
     {F F' : Counter → ℕ} {o o' i r : List Bool}
     (hr : Run P t ⟨some l, v, st F o⟩ ⟨some l', v', st F' o'⟩) :
-    Run M t ⟨some (φ l), v, stacks F i r o⟩
-      ⟨some (φ l'), v', stacks F' i r o'⟩ := by
+    Run M t ⟨some (φ l), v, sview F i r o⟩
+      ⟨some (φ l'), v', sview F' i r o'⟩ := by
   obtain ⟨T, hrun, ha, hf⟩ := run_embed φ hM t (some l) v (st F o) l' v'
-    (st F' o') (stacks F i r o) hr (embedding_agree F i r o)
-  have ht : T = stacks F' i r o' := by
+    (st F' o') (sview F i r o) hr (embedding_agree F i r o)
+  have ht : T = sview F' i r o' := by
     funext k
     cases k with
     | inp => exact hf .inp (by intro k; simp [embedding])
     | saved => exact hf .saved (by intro k; simp [embedding])
-    | work k => simpa [embedding, stacks] using ha k
+    | work k =>
+      have hk := ha k
+      change T (.work k) = List.map id (st F' o' k) at hk
+      change T (.work k) = st F' o' k
+      simpa only [List.map_id] using hk
   simpa [ht] using hrun
 
 def enc (x : List Bool) : List Bool := x.flatMap fun b => [true, b, false]
@@ -1309,7 +1321,7 @@ inductive Label (p q : Polynomial ℕ)
   | hp (l : HLabel p)
   | xend
   | restore
-  | prefix
+  | pre
   | drain
   | finish
   deriving DecidableEq, Fintype
@@ -1332,8 +1344,8 @@ def program (code : List Bool) (p q : Polynomial ℕ) : Label p q → TM2.Stmt G
         .push (.work .out) (fun _ => true) <| .push (.work .out) (fun _ => false) <|
         .push (.work .out) (fun _ => true) <| .push (.work .out) (fun _ => true) <|
         .goto fun _ => .restore)
-      (.goto fun _ => .prefix)
-  | .prefix => emitR (.work .out) (enc (delimit code)) .drain
+      (.goto fun _ => .pre)
+  | .pre => emitR (.work .out) (enc (delimit code)) .drain
   | .drain => xfer (.work (.c .N)) [] .drain .finish
   | .finish => .load (fun _ => false) .halt
 
@@ -1350,40 +1362,43 @@ theorem embeds_p (code : List Bool) (p q : Polynomial ℕ) :
   | some l => exact Or.inl rfl
 
 @[simp] theorem stacks_inp (F : Counter → ℕ) (i r o : List Bool) :
-    stacks F i r o .inp = i := rfl
+    sview F i r o .inp = i := rfl
 @[simp] theorem stacks_saved (F : Counter → ℕ) (i r o : List Bool) :
-    stacks F i r o .saved = r := rfl
+    sview F i r o .saved = r := rfl
 @[simp] theorem stacks_out (F : Counter → ℕ) (i r o : List Bool) :
-    stacks F i r o (.work .out) = o := rfl
+    sview F i r o (.work .out) = o := rfl
 @[simp] theorem stacks_counter (F : Counter → ℕ) (i r o : List Bool) (c : Counter) :
-    stacks F i r o (.work (.c c)) = cnt () (F c) := rfl
+    sview F i r o (.work (.c c)) = cnt () (F c) := rfl
 
 @[simp] theorem update_stacks_inp (F : Counter → ℕ) (i r o l : List Bool) :
-    update (stacks F i r o) .inp l = stacks F l r o := by
-  funext k; cases k <;> simp [stacks]
+    update (sview F i r o) .inp l = sview F l r o := by
+  funext k; cases k <;> simp [sview]
 @[simp] theorem update_stacks_saved (F : Counter → ℕ) (i r o l : List Bool) :
-    update (stacks F i r o) .saved l = stacks F i l o := by
-  funext k; cases k <;> simp [stacks]
+    update (sview F i r o) .saved l = sview F i l o := by
+  funext k; cases k <;> simp [sview]
 @[simp] theorem update_stacks_out (F : Counter → ℕ) (i r o l : List Bool) :
-    update (stacks F i r o) (.work .out) l = stacks F i r l := by
+    update (sview F i r o) (.work .out) l = sview F i r l := by
   funext k; cases k with
-  | inp => simp [stacks]
-  | saved => simp [stacks]
-  | work k => cases k <;> simp [stacks, st]
+  | inp => simp [sview]
+  | saved => simp [sview]
+  | work k => cases k <;> simp [sview, st]
 @[simp] theorem update_stacks_counter (F : Counter → ℕ) (i r o : List Bool)
     (c : Counter) (n : ℕ) :
-    update (stacks F i r o) (.work (.c c)) (cnt () n) = stacks (update F c n) i r o := by
+    update (sview F i r o) (.work (.c c)) (cnt () n) = sview (update F c n) i r o := by
   funext k; cases k with
-  | inp => simp [stacks]
-  | saved => simp [stacks]
+  | inp => simp [sview]
+  | saved => simp [sview]
   | work k =>
     cases k with
-    | out => simp [stacks, st]
-    | c d => by_cases h : d = c <;> simp [stacks, st, h]
+    | out => simp [sview, st]
+    | c d =>
+      by_cases h : d = c
+      · subst d; simp [sview, st]
+      · simp [sview, st, h]
 
 @[simp] theorem update_stacks_counter_nil (F : Counter → ℕ) (i r o : List Bool)
     (c : Counter) :
-    update (stacks F i r o) (.work (.c c)) [] = stacks (update F c 0) i r o :=
+    update (sview F i r o) (.work (.c c)) [] = sview (update F c 0) i r o :=
   update_stacks_counter F i r o c 0
 
 @[simp] theorem update_counts_N (n a m : ℕ) : update (counts n a) Counter.N m = counts m a := by
@@ -1394,9 +1409,9 @@ theorem embeds_p (code : List Bool) (p q : Polynomial ℕ) :
 theorem scan_run (code : List Bool) (p q : Polynomial ℕ) (x : List Bool) :
     ∀ (n a : ℕ) (v : Bool) (r o : List Bool),
       Run (program code p q) (x.length + 1)
-        ⟨some .scan, v, stacks (counts n a) (enc x) r o⟩
+        ⟨some .scan, v, sview (counts n a) (enc x) r o⟩
         ⟨some (.hq (hlabel q 0 (.mul .head))), false,
-          stacks (counts (n + x.length) a) [] (x.reverse ++ r) o⟩ := by
+          sview (counts (n + x.length) a) [] (x.reverse ++ r) o⟩ := by
   induction x with
   | nil =>
     intro n a v r o
@@ -1404,9 +1419,12 @@ theorem scan_run (code : List Bool) (p q : Polynomial ℕ) (x : List Bool) :
   | cons b x ih =>
     intro n a v r o
     have hs : TM2.step (program code p q)
-        ⟨some .scan, v, stacks (counts n a) (enc (b :: x)) r o⟩ =
-        some ⟨some .scan, b, stacks (counts (n + 1) a) (enc x) (b :: r) o⟩ := by
+        ⟨some .scan, v, sview (counts n a) (enc (b :: x)) r o⟩ =
+        some ⟨some .scan, b, sview (counts (n + 1) a) (enc x) (b :: r) o⟩ := by
       simp [TM2.step, program, TM2.stepAux, ← cnt_succ]
+      all_goals
+        simpa only [update_counts_N] using
+          (update_stacks_counter (counts n a) (enc x) (b :: r) o Counter.N (n + 1))
     have h := Run.head hs (ih (n + 1) a b (b :: r) o)
     simpa [List.reverse_cons, List.append_assoc, Nat.add_assoc, Nat.add_left_comm,
       Nat.add_comm] using h
@@ -1415,18 +1433,19 @@ theorem unary_run {p q : Polynomial ℕ} {code : List Bool} {self next : Label p
     (h : program code p q self =
       xferE (.work (.c .A)) (.work .out) [true, true, false] self next)
     (n a : ℕ) (v : Bool) (i r o : List Bool) :
-    Run (program code p q) (a + 1) ⟨some self, v, stacks (counts n a) i r o⟩
-      ⟨some next, false, stacks (counts n 0) i r (enc (List.replicate a true) ++ o)⟩ := by
-  have hr := xferE_run h (by decide) () a v (stacks (counts n a) i r o) rfl
-  simpa only [update_stacks_counter_nil,
+    Run (program code p q) (a + 1) ⟨some self, v, sview (counts n a) i r o⟩
+      ⟨some next, false, sview (counts n 0) i r (enc (List.replicate a true) ++ o)⟩ := by
+  have hr := xferE_run h (by decide) () a v (sview (counts n a) i r o) rfl
+  rw [update_stacks_counter_nil (counts n a) i r o Counter.A] at hr
+  simpa only [bool_flag_tag,
     stacks_out, update_stacks_out, update_counts_A, rep_enc_true] using hr
 
 theorem emit_run_full {p q : Polynomial ℕ} {code : List Bool} {self next : Label p q}
     {ys : List Bool} (h : program code p q self = emitR (.work .out) ys next)
     (F : Counter → ℕ) (v : Bool) (i r o : List Bool) :
-    Run (program code p q) 1 ⟨some self, v, stacks F i r o⟩
-      ⟨some next, v, stacks F i r (ys ++ o)⟩ := by
-  simpa only [stacks_out, update_stacks_out] using emitR_run h v (stacks F i r o)
+    Run (program code p q) 1 ⟨some self, v, sview F i r o⟩
+      ⟨some next, v, sview F i r (ys ++ o)⟩ := by
+  simpa only [stacks_out, update_stacks_out] using emitR_run h v (sview F i r o)
 
 def dbits (x : List Bool) : List Bool := x.flatMap fun b => [true, b]
 
@@ -1441,16 +1460,16 @@ theorem delimit_dbits (x : List Bool) : delimit x = dbits x ++ [false] := by
 theorem restore_run (code : List Bool) (p q : Polynomial ℕ) (r : List Bool) :
     ∀ (F : Counter → ℕ) (v : Bool) (i o : List Bool),
       Run (program code p q) (r.length + 1)
-        ⟨some .restore, v, stacks F i r o⟩
-        ⟨some .prefix, false, stacks F i [] (enc (dbits r.reverse) ++ o)⟩ := by
+        ⟨some .restore, v, sview F i r o⟩
+        ⟨some .pre, false, sview F i [] (enc (dbits r.reverse) ++ o)⟩ := by
   induction r with
   | nil =>
     intro F v i o
     exact Run.single (by simp [program, TM2.stepAux, dbits])
   | cons b r ih =>
     intro F v i o
-    have hs : TM2.step (program code p q) ⟨some .restore, v, stacks F i (b :: r) o⟩ =
-        some ⟨some .restore, b, stacks F i r (enc [true, b] ++ o)⟩ := by
+    have hs : TM2.step (program code p q) ⟨some .restore, v, sview F i (b :: r) o⟩ =
+        some ⟨some .restore, b, sview F i r (enc [true, b] ++ o)⟩ := by
       simp [TM2.step, program, TM2.stepAux, enc]
     have h := Run.head hs (ih F b i (enc [true, b] ++ o))
     simpa [List.reverse_cons, List.append_assoc, dbits_append, enc_append,
@@ -1458,12 +1477,13 @@ theorem restore_run (code : List Bool) (p q : Polynomial ℕ) (r : List Bool) :
 
 theorem drain_run (code : List Bool) (p q : Polynomial ℕ) (n a : ℕ) (v : Bool)
     (i r o : List Bool) :
-    Run (program code p q) (n + 1) ⟨some .drain, v, stacks (counts n a) i r o⟩
-      ⟨some .finish, false, stacks (counts 0 a) i r o⟩ := by
+    Run (program code p q) (n + 1) ⟨some .drain, v, sview (counts n a) i r o⟩
+      ⟨some .finish, false, sview (counts 0 a) i r o⟩ := by
   have h := xfer_run (M := program code p q) (self := .drain) (next := .finish)
     (k := .work (.c .N)) (ps := []) rfl (by simp [List.NodupKeys]) (by simp)
-    () n v (stacks (counts n a) i r o) rfl
-  simpa only [addU_nil, update_stacks_counter_nil, update_counts_N] using h
+    () n v (sview (counts n a) i r o) rfl
+  rw [update_stacks_counter_nil (counts n a) i r o Counter.N] at h
+  simpa only [bool_flag_tag, addU_nil, update_counts_N] using h
 
 def padded (code x : List Bool) (p q : Polynomial ℕ) : List Bool :=
   delimit code ++ delimit x ++ List.replicate (p.eval x.length) true ++ [false] ++
@@ -1474,8 +1494,8 @@ def bound (p q : Polynomial ℕ) (n : ℕ) : ℕ :=
 
 theorem program_run (code x : List Bool) (p q : Polynomial ℕ) :
     Run (program code p q) (bound p q x.length)
-      ⟨some .scan, false, stacks (counts 0 0) (enc x) [] []⟩
-      ⟨none, false, stacks (counts 0 0) [] [] (enc (padded code x p q))⟩ := by
+      ⟨some .scan, false, sview (counts 0 0) (enc x) [] []⟩
+      ⟨none, false, sview (counts 0 0) [] [] (enc (padded code x p q))⟩ := by
   have r1 := scan_run code p q x 0 0 false [] []
   simp only [Nat.zero_add, List.append_nil] at r1
   obtain ⟨vq, r2⟩ := hprog_run q x.length false []
@@ -1498,12 +1518,12 @@ theorem program_run (code x : List Bool) (p q : Polynomial ℕ) :
     ([true, false, false] ++ op)
   simp only [List.reverse_reverse, List.length_reverse] at r8
   let ox := enc (dbits x) ++ ([true, false, false] ++ op)
-  have r9 := emit_run_full (code := code) (p := p) (q := q) (self := .prefix)
+  have r9 := emit_run_full (code := code) (p := p) (q := q) (self := .pre)
     (next := .drain) rfl (counts x.length 0) false [] [] ox
   have r10 := drain_run code p q x.length 0 false [] [] (enc (delimit code) ++ ox)
   have r11 : Run (program code p q) 1
-      ⟨some .finish, false, stacks (counts 0 0) [] [] (enc (delimit code) ++ ox)⟩
-      ⟨none, false, stacks (counts 0 0) [] [] (enc (delimit code) ++ ox)⟩ :=
+      ⟨some .finish, false, sview (counts 0 0) [] [] (enc (delimit code) ++ ox)⟩
+      ⟨none, false, sview (counts 0 0) [] [] (enc (delimit code) ++ ox)⟩ :=
     Run.single rfl
   have hr := r1.trans (r2'.trans (r3.trans (r4.trans (r5'.trans (r6.trans
     (r7.trans (r8.trans (r9.trans (r10.trans r11)))))))))
@@ -1541,37 +1561,54 @@ def machine (code : List Bool) (p q : Polynomial ℕ) : FinTM2 where
 
 theorem machine_init (code x : List Bool) (p q : Polynomial ℕ) :
     initList (machine code p q) (enc x) =
-      ⟨some .scan, false, stacks (counts 0 0) (enc x) [] []⟩ := by
+      ⟨some .scan, false, sview (counts 0 0) (enc x) [] []⟩ := by
+  unfold initList machine
   congr 1
   funext k
   cases k with
-  | inp => simp [initList, machine, stacks]
-  | saved => simp [initList, machine, stacks]
-  | work k => cases k <;> simp [initList, machine, stacks, st]
+  | inp => simp [sview]
+  | saved => simp [sview]
+  | work k => cases k <;> simp [sview, st]
 
 theorem machine_halt (code x : List Bool) (p q : Polynomial ℕ) :
     haltList (machine code p q) (enc x) =
-      ⟨none, false, stacks (counts 0 0) [] [] (enc x)⟩ := by
+      ⟨none, false, sview (counts 0 0) [] [] (enc x)⟩ := by
+  unfold haltList machine
   congr 1
   funext k
   cases k with
-  | inp => simp [haltList, machine, stacks]
-  | saved => simp [haltList, machine, stacks]
-  | work k => cases k <;> simp [haltList, machine, stacks, st]
+  | inp => simp [sview]
+  | saved => simp [sview]
+  | work k => cases k <;> simp [sview, st]
 
 theorem padding_polytime (code : List Bool) (p q : Polynomial ℕ) :
     IsPolyTime (fun x => padded code x p q) := by
   obtain ⟨B, hB⟩ := bound_poly p q
-  refine ⟨{ tm := machine code p q, inputAlphabet := Equiv.refl Bool,
-    outputAlphabet := Equiv.refl Bool, time := B, outputsFun := ?_ }⟩
+  refine ⟨{
+    tm := machine code p q
+    inputAlphabet := Equiv.refl Bool
+    outputAlphabet := Equiv.refl Bool
+    time := B
+    outputsFun := ?_ }⟩
   intro x
+  change TM2OutputsInTime (machine code p q) (List.map id (bitEncode x))
+    (some (List.map id (bitEncode (padded code x p q)))) (B.eval (bitEncode x).length)
+  dsimp only [machine]
+  simp only [List.map_id, ← enc_eq]
   have hr := program_run code x p q
-  rw [← machine_init, ← machine_halt] at hr
-  refine { steps := bound p q x.length, evals_in_steps := ?_, steps_le_m := ?_ }
-  · simpa only [Equiv.refl_symm, Equiv.refl_apply, List.map_id, ← enc_eq] using hr
+  have hi := machine_init code x p q
+  have ho := machine_halt code (padded code x p q) p q
+  unfold machine at hi ho
+  rw [← hi, ← ho] at hr
+  refine {
+    steps := bound p q x.length
+    evals_in_steps := ?_
+    steps_le_m := ?_ }
+  · dsimp only [FinTM2.Cfg, Option.map]
+    simpa only [Run, FinTM2.step, FinTM2.Cfg] using hr
   · rw [hB]
     apply eval_mono
-    rw [← enc_eq, enc_length]
+    rw [enc_length]
     omega
 
 end
@@ -1581,5 +1618,6 @@ theorem OMA.solution :
     OMA.R_DisjointNPPairs_no_complete_disjoint_NP_pair_variants_exists_of_NP_eq_coNP_R2.H2 := by
   intro code p q
   exact OMA.Padding.padding_polytime code p q
+
 
 

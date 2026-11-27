@@ -182,7 +182,7 @@ lemma uniform_energy : ∃ η : ℝ, 0 < η ∧ ∀ u v w : ℝ,
   have he : u-v+(v-w) = u-w := by ring
   simpa only [he] using hb
 
-/-- Group each fiber of a map into triples, losing at most two elements per fiber. -/
+/- Group each fiber of a map into triples, losing at most two elements per fiber. -/
 set_option maxHeartbeats 800000 in
 lemma group_fibers {X B : Type*} [Fintype X] [Fintype B] (f : X → B) :
     ∃ (n : ℕ) (q : Fin n → Fin 3 → X),

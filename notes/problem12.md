@@ -19,3 +19,20 @@ Files:
 No commits, push, lease claims, or submission performed.
 
 Final work: FastParams.lean passed exit0 in2.8seconds after moving map transport to abstract vertex types. Solution.lean contains the exact official import and OMA.solution wrapper, scoped numeric options, and optimized checks that count cliques after deleting at most three edges. Canonical SHA256: ee8649e051478203f843c26a5d8be4e384c56b6fa0d4a137ea5465d8153a0e28. See work/problem12/verification.txt.
+
+## Optimized candidate, subsequent pass
+
+The earlier hosted run ended with runner shutdown/exit143 and no Lean verdict. It did not establish a proof failure or success.
+
+Canonical original Solution.lean was preserved. New exact candidate: work/problem12/OptimizedSolution.lean, SHA25655691eb878d4454a746ca76e9d2d2766f192c9a1e6ed695d08365b1b903de715.
+
+RowsParams.lean passed exit0 in2.79seconds, including:
+- Direct induced-edge filtering over S.sym2, with generic equality to the original intersection.
+- Generic equality between deletion-graph clique counts and surviving cached host cliques.
+- Each removed edge tested through its two endpoints using a symmetric Boolean lift; looplessness hypothesis derived from edge containment.
+- Two explicit15-bit row tables, each proved in Lean to equal the exact published host complement.
+- Generic finite-check extraction, invariant transport, complete common bound, and wrapper against the exact copied published H1.
+
+The two exhaustive quickCheck certificates remain hypotheses in that structural test. OptimizedSolution.lean replaces them with decide+kernel and imports the official target. Root received it for fresh hosted checking. Forbidden-construct/double-quote scan returned no matches. No commits or submissions performed by agent12.
+
+Representative22-candidate timings (same host1 vertex subset): original10.05s; host-clique cache7.99s; direct edges plus endpoint survivors2.95s. These are sample timings, not a full-certificate completion estimate.

@@ -185,7 +185,229 @@ lemma invariants_of_embedding {V W : Type*} [Fintype V] [Fintype W]
   rw [degreeCube_map, triangleMoment_map] at key
   exact key
 
+def pairCache {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] (v : V) : Finset (Finset V) :=
+  ((S.filter (B.Adj v)).powersetCard 2).filter (fun T => B.IsClique (T : Set V))
 
+def Survive {V : Type*} [Fintype V] [DecidableEq V]
+    (R : Finset (Sym2 V)) (v : V) (T : Finset V) : Prop :=
+  (∀ w ∈ T, s(v,w) ∉ R) ∧ (fromEdgeSet (R : Set (Sym2 V)))ᶜ.IsClique (T : Set V)
+
+instance {V : Type*} [Fintype V] [DecidableEq V]
+    (R : Finset (Sym2 V)) (v : V) (T : Finset V) : Decidable (Survive R v T) := by
+  unfold Survive
+  infer_instance
+
+lemma neighbors_delete_cache {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj]
+    (R : Finset (Sym2 V)) (v : V) :
+    S.filter ((B.deleteEdges (R : Set (Sym2 V))).Adj v) =
+      (S.filter (B.Adj v)).filter (fun w => s(v,w) ∉ R) := by
+  ext w
+  simp only [mem_filter, deleteEdges_adj, Finset.mem_coe]
+  exact and_assoc.symm
+
+lemma pairs_delete_cache {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj]
+    (R : Finset (Sym2 V)) (v : V) :
+    ((S.filter ((B.deleteEdges (R : Set (Sym2 V))).Adj v)).powersetCard 2).filter
+        (fun (T : Finset V) => (B.deleteEdges (R : Set (Sym2 V))).IsClique (T : Set V)) =
+      (pairCache S B v).filter (Survive R v) := by
+  ext T
+  simp only [mem_filter, mem_powersetCard, pairCache, Survive]
+  constructor
+  · rintro ⟨⟨hsub, hcard⟩, hc⟩
+    refine ⟨⟨⟨?_, hcard⟩, ?_⟩, ?_, ?_⟩
+    · intro w hw
+      have h := mem_filter.mp (hsub hw)
+      exact mem_filter.mpr ⟨h.1, (deleteEdges_adj.mp h.2).1⟩
+    · intro i hi j hj hij
+      exact (deleteEdges_adj.mp (hc hi hj hij)).1
+    · intro w hw
+      exact (deleteEdges_adj.mp (mem_filter.mp (hsub hw)).2).2
+    · intro i hi j hj hij
+      refine (compl_adj _ _ _).mpr ⟨hij, ?_⟩
+      intro hr
+      exact (deleteEdges_adj.mp (hc hi hj hij)).2 ((fromEdgeSet_adj _).mp hr).1
+  · rintro ⟨⟨⟨hsub, hcard⟩, hc⟩, hn, hr⟩
+    refine ⟨⟨?_, hcard⟩, ?_⟩
+    · intro w hw
+      have h := mem_filter.mp (hsub hw)
+      exact mem_filter.mpr ⟨h.1, deleteEdges_adj.mpr ⟨h.2, hn w hw⟩⟩
+    · intro i hi j hj hij
+      refine deleteEdges_adj.mpr ⟨hc hi hj hij, ?_⟩
+      intro he
+      exact ((compl_adj _ _ _).mp (hr hi hj hij)).2 ((fromEdgeSet_adj _).mpr ⟨he, hij⟩)
+
+def cacheEmbedding {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] :
+    V ↪ V × Finset V × Finset (Finset V) where
+  toFun v := (v, S.filter (B.Adj v), pairCache S B v)
+  inj' := fun _ _ h => congrArg Prod.fst h
+
+def cachedData {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] :
+    Finset (V × Finset V × Finset (Finset V)) := S.map (cacheEmbedding S B)
+
+def cachedSignature {V : Type*} [Fintype V] [DecidableEq V]
+    (data : Finset (V × Finset V × Finset (Finset V))) (R : Finset (Sym2 V)) : ℕ × ℕ :=
+  (∑ d ∈ data, ((d.2.1.filter (fun w => s(d.1,w) ∉ R)).card)^3,
+    ∑ d ∈ data, ((d.2.2.filter (Survive R d.1)).card)^2)
+
+lemma cachedSignature_eq {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] (R : Finset (Sym2 V)) :
+    cachedSignature (cachedData S B) R =
+      (degreeCube S (B.deleteEdges (R : Set (Sym2 V))),
+        triangleMoment S (B.deleteEdges (R : Set (Sym2 V)))) := by
+  dsimp only [cachedSignature, cachedData]
+  rw [sum_map, sum_map]
+  apply Prod.ext
+  · apply sum_congr rfl
+    intro v _
+    change ((S.filter (B.Adj v)).filter (fun w => s(v,w) ∉ R)).card ^ 3 =
+      (S.filter ((B.deleteEdges (R : Set (Sym2 V))).Adj v)).card ^ 3
+    rw [neighbors_delete_cache]
+  · apply sum_congr rfl
+    intro v _
+    change ((pairCache S B v).filter (Survive R v)).card ^ 2 =
+      (((S.filter ((B.deleteEdges (R : Set (Sym2 V))).Adj v)).powersetCard 2).filter
+        (fun (T : Finset V) => (B.deleteEdges (R : Set (Sym2 V))).IsClique (T : Set V))).card ^ 2
+    rw [pairs_delete_cache]
+
+def inducedEdges {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] : Finset (Sym2 V) :=
+  S.sym2.filter (fun e => e ∈ B.edgeSet)
+
+lemma inducedEdges_eq {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] :
+    inducedEdges S B = B.edgeFinset ∩ S.sym2 := by
+  ext e
+  simp only [inducedEdges, mem_filter, mem_inter, mem_edgeFinset]
+  exact and_comm
+
+def edgeInside {V : Type*} [DecidableEq V] (T : Finset V) : Sym2 V → Bool :=
+  Sym2.lift ⟨(fun i j => decide (i ∈ T) && decide (j ∈ T)),
+    fun i j => Bool.and_comm _ _⟩
+
+def survives {V : Type*} [DecidableEq V] (R : Finset (Sym2 V)) (T : Finset V) : Prop :=
+  ∀ e ∈ R, edgeInside T e = false
+
+instance {V : Type*} [DecidableEq V] (R : Finset (Sym2 V)) (T : Finset V) :
+    Decidable (survives R T) := by unfold survives; infer_instance
+
+lemma survives_iff {V : Type*} [Fintype V] [DecidableEq V]
+    (B : SimpleGraph V) [DecidableRel B.Adj] (R : Finset (Sym2 V))
+    (hR : R ⊆ B.edgeFinset) (T : Finset V) :
+    (fromEdgeSet (R : Set (Sym2 V)))ᶜ.IsClique (T : Set V) ↔ survives R T := by
+  constructor
+  · intro h e he
+    induction e using Sym2.ind with
+    | _ i j =>
+      have hij : i ≠ j := (B.ne_of_adj (show B.Adj i j from mem_edgeFinset.mp (hR he)))
+      cases hi : edgeInside T s(i,j) with
+      | false => rfl
+      | true =>
+        have hit : i ∈ T ∧ j ∈ T := by simpa [edgeInside] using hi
+        exact False.elim ((h hit.1 hit.2 hij).2 ⟨he,hij⟩)
+  · intro h i hi j hj hij
+    refine ⟨hij, ?_⟩
+    intro hr
+    have bad := h s(i,j) hr.1
+    have hb : ¬ (i ∈ T ∧ j ∈ T) := by simpa [edgeInside] using bad
+    exact hb ⟨hi,hj⟩
+
+lemma survive_insert_iff {V : Type*} [Fintype V] [DecidableEq V]
+    (R : Finset (Sym2 V)) (v : V) (T : Finset V) (hv : v ∉ T) :
+    Survive R v T ↔ (fromEdgeSet (R : Set (Sym2 V)))ᶜ.IsClique ((insert v T : Finset V) : Set V) := by
+  rw [Finset.coe_insert, isClique_insert_of_notMem hv]
+  constructor
+  · rintro ⟨hn, hc⟩
+    refine ⟨hc, ?_⟩
+    intro w hw
+    have hne : v ≠ w := fun h => hv (h.symm ▸ hw)
+    exact ⟨hne, fun h => hn w hw h.1⟩
+  · rintro ⟨hc, hn⟩
+    refine ⟨?_, hc⟩
+    intro w hw hr
+    exact (hn w hw).2 ⟨hr, (hn w hw).1⟩
+
+lemma pairCache_survivors {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj]
+    (R : Finset (Sym2 V)) (hR : R ⊆ B.edgeFinset) (v : V) :
+    (pairCache S B v).filter (Survive R v) =
+      (pairCache S B v).filter (fun T => survives R (insert v T)) := by
+  apply filter_congr
+  intro T hT
+  have hv : v ∉ T := by
+    intro hv
+    have hN := (mem_powersetCard.mp (mem_filter.mp hT).1).1 hv
+    exact B.ne_of_adj (mem_filter.mp hN).2 rfl
+  rw [survive_insert_iff R v T hv, survives_iff B R hR]
+
+def endpointSignature {V : Type*} [Fintype V] [DecidableEq V]
+    (data : Finset (V × Finset V × Finset (Finset V))) (R : Finset (Sym2 V)) : ℕ × ℕ :=
+  (∑ d ∈ data, ((d.2.1.filter (fun w => s(d.1,w) ∉ R)).card)^3,
+    ∑ d ∈ data, ((d.2.2.filter (fun T => survives R (insert d.1 T))).card)^2)
+
+lemma endpointSignature_eq {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] (R : Finset (Sym2 V))
+    (hR : R ⊆ B.edgeFinset) :
+    endpointSignature (cachedData S B) R =
+      (degreeCube S (B.deleteEdges (R : Set (Sym2 V))),
+        triangleMoment S (B.deleteEdges (R : Set (Sym2 V)))) := by
+  rw [← cachedSignature_eq]
+  apply Prod.ext
+  · rfl
+  · dsimp only [endpointSignature, cachedSignature, cachedData]
+    rw [sum_map, sum_map]
+    apply sum_congr rfl
+    intro v _
+    change ((pairCache S B v).filter (fun T => survives R (insert v T))).card ^ 2 =
+      ((pairCache S B v).filter (Survive R v)).card ^ 2
+    rw [pairCache_survivors S B R hR]
+
+lemma cachedBad_iff {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] (q : ℕ)
+    (P : ℕ × ℕ → Prop) [DecidablePred P] :
+    (q ≤ (inducedEdges S B).card ∧
+      (((inducedEdges S B).powersetCard ((inducedEdges S B).card - q)).filter
+        (fun (R : Finset (Sym2 V)) => P (endpointSignature (cachedData S B) R))).Nonempty) ↔
+    (q ≤ (B.edgeFinset ∩ S.sym2).card ∧
+      (((B.edgeFinset ∩ S.sym2).powersetCard ((B.edgeFinset ∩ S.sym2).card - q)).filter
+        (fun (R : Finset (Sym2 V)) => P (degreeCube S (B.deleteEdges (R : Set (Sym2 V))),
+          triangleMoment S (B.deleteEdges (R : Set (Sym2 V)))))).Nonempty) := by
+  rw [inducedEdges_eq]
+  apply and_congr_right
+  intro _
+  simp only [filter_nonempty_iff]
+  apply exists_congr
+  intro R
+  apply and_congr_right
+  intro hR
+  rw [endpointSignature_eq S B R ((mem_powersetCard.mp hR).1.trans inter_subset_left)]
+
+def quickBad {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B : SimpleGraph V) [DecidableRel B.Adj] (q : ℕ)
+    (P : ℕ × ℕ → Prop) [DecidablePred P] : Prop :=
+  q ≤ (inducedEdges S B).card ∧
+    (((inducedEdges S B).powersetCard ((inducedEdges S B).card - q)).filter
+      (fun (R : Finset (Sym2 V)) => P (endpointSignature (cachedData S B) R))).Nonempty
+
+lemma quickBad_graph_iff {V : Type*} [Fintype V] [DecidableEq V]
+    (S : Finset V) (B D : SimpleGraph V) [dB : DecidableRel B.Adj]
+    [dD : DecidableRel D.Adj] (q : ℕ) (P : ℕ × ℕ → Prop) [DecidablePred P]
+    (h : B = D) : quickBad S B q P ↔ quickBad S D q P := by
+  cases h
+  have hd : dB = dD := Subsingleton.elim _ _
+  cases hd
+  rfl
+
+end Problem14
+
+
+
+namespace Problem14
+open SimpleGraph Finset
 def host (mask : ℕ) : SimpleGraph (Fin 17) where
   Adj i j := i ≠ j ∧ mask.testBit ((min i j).val * 17 + (max i j).val) = true
   symm := ⟨fun i j h => ⟨h.1.symm, by simpa [min_comm j i, max_comm j i] using h.2⟩⟩
@@ -229,17 +451,62 @@ def check (mask : ℕ) (side : ℕ) : Prop :=
     28 ≤ Es.card ∧ ((Es.powersetCard (Es.card - 28)).filter fun R =>
       ¬ Allowed side (signatureFast mask S R)).Nonempty) = ∅
 
-set_option maxRecDepth 100000 in
-set_option maxHeartbeats 0 in
-theorem check0 : check host0 0 := by unfold check; decide +kernel
+
+
+
+
+
+
+def rowMasks : Fin 3 → Fin 17 → ℕ := ![![46430,46269,44723,95571,39759,126598,121625,126502,121433,117236,94383,115700,91483,87215,81896,3063,32744],
+![120158,117949,87987,109939,117583,114318,64409,65126,96861,96756,127151,107514,92133,106472,38871,27899,16191],
+![79194,13997,61090,79187,121673,61062,121625,60966,121433,51702,77999,115700,75099,70831,101364,84980,64857]]
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem check1 : check host1 1 := by unfold check; decide +kernel
+lemma rows_symmetric : ∀ a : Fin 3, ∀ i j : Fin 17,
+    (rowMasks a i).testBit j.val = (rowMasks a j).testBit i.val := by decide +kernel
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-theorem check2 : check host2 2 := by unfold check; decide +kernel
+lemma rows_loopless : ∀ a : Fin 3, ∀ i : Fin 17,
+    (rowMasks a i).testBit i.val = false := by decide +kernel
+
+def fastHost (a : Fin 3) : SimpleGraph (Fin 17) where
+  Adj i j := (rowMasks a i).testBit j.val = true
+  symm := ⟨fun i j h => (rows_symmetric a j i).trans h⟩
+  loopless := ⟨fun i h => Bool.false_ne_true ((rows_loopless a i).symm.trans h)⟩
+
+instance (a : Fin 3) : DecidableRel (fastHost a).Adj := fun _ _ =>
+  inferInstanceAs (Decidable (_ = true))
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+lemma fastHost_eq : ∀ a : Fin 3,
+    fastHost a = (host ((![host0,host1,host2] : Fin 3 → ℕ) a))ᶜ := by
+  have h : ∀ a : Fin 3, ∀ i j : Fin 17,
+      (fastHost a).Adj i j ↔ ((host ((![host0,host1,host2] : Fin 3 → ℕ) a))ᶜ).Adj i j := by
+    decide +kernel
+  intro a
+  ext i j
+  exact h a i j
+
+
+def quickCheck (a : Fin 3) : Prop :=
+  ((univ : Finset (Fin 17)).powersetCard 9 |>.filter fun S =>
+    let Es := inducedEdges S (fastHost a)
+    let data := cachedData S (fastHost a)
+    28 ≤ Es.card ∧ ((Es.powersetCard (Es.card - 28)).filter fun R =>
+      ¬ Allowed a.val (endpointSignature data R)).Nonempty) = ∅
+
+lemma quickCheck_iff (a : Fin 3) :
+    quickCheck a ↔ check ((![host0,host1,host2] : Fin 3 → ℕ) a) a.val := by
+  dsimp only [quickCheck, check]
+  apply Iff.of_eq
+  apply congrArg (fun (T : Finset (Finset (Fin 17))) => T = ∅)
+  apply filter_congr
+  intro S _
+  exact (quickBad_graph_iff S (fastHost a) _ 28 (fun s => ¬ Allowed a.val s)
+    (fastHost_eq a)).trans (cachedBad_iff S _ 28 (fun s => ¬ Allowed a.val s))
 
 lemma extract_check (mask : ℕ) (side : ℕ) (hc : check mask side)
     (S : Finset (Fin 17)) (hs : S ∈ (univ : Finset (Fin 17)).powersetCard 9)
@@ -274,7 +541,7 @@ lemma invariant_of_embeds (mask : ℕ) (side : ℕ) (hc : check mask side)
   apply extract_check mask side hc S ?_ F hF hFc
   exact mem_powersetCard.mpr ⟨subset_univ S, by simpa using hS⟩
 
-theorem common_bound :
+theorem common_bound (check0 : check host0 0) (check1 : check host1 1) (check2 : check host2 2) :
   let C (a : Fin 3) : SimpleGraph (Fin 17) := host ((![host0, host1, host2] : Fin 3 → ℕ) a)
   ∀ f : Fin 3 → Fin 9 ↪ Fin 17,
     let D := ⨅ a, (C a)ᶜ.comap (f a)
@@ -301,6 +568,25 @@ theorem common_bound :
     (degreeCube univ E, triangleMoment univ E) ∈ spectrum1) at c
   exact c ⟨a, b⟩
 
+
 end Problem14
 
-theorem OMA.solution : OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1.H2 := Problem14.common_bound
+namespace Problem14
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem quickCheck0 : quickCheck 0 := by unfold quickCheck; decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem quickCheck1 : quickCheck 1 := by unfold quickCheck; decide +kernel
+
+set_option maxRecDepth 100000 in
+set_option maxHeartbeats 0 in
+theorem quickCheck2 : quickCheck 2 := by unfold quickCheck; decide +kernel
+
+end Problem14
+
+theorem OMA.solution : OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1.H2 := by
+  exact Problem14.common_bound ((Problem14.quickCheck_iff 0).mp Problem14.quickCheck0)
+    ((Problem14.quickCheck_iff 1).mp Problem14.quickCheck1)
+    ((Problem14.quickCheck_iff 2).mp Problem14.quickCheck2)

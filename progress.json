@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T20:21:10.492880+00:00",
+  "updated_utc": "2026-11-27T20:39:47.422683+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
   "agents_created": 20,
@@ -74,8 +74,8 @@
     {
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
-      "status": "exact_candidate_pending_hosted_audit",
-      "note": "Exact candidate queued for official hosted audit46062250358; finite kernel certificates pending."
+      "status": "optimized_candidate_development",
+      "note": "First hosted job stopped with runner shutdown/exit143, no Lean verdict. Preparing a substantially faster equivalent exact certificate."
     },
     {
       "agent": "problem13",
@@ -86,8 +86,8 @@
     {
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "exact_candidate_pending_hosted_audit",
-      "note": "Structural proof and exact wrapper pass Lean with three finite certificates as parameters. Complete candidate ready for official hosted audit."
+      "status": "optimized_candidate_development",
+      "note": "First hosted audit still pending. Optimized rows, edge filters and cached triangle counts pass structural equivalence checks; full finite audit pending."
     },
     {
       "agent": "problem15",
@@ -116,14 +116,14 @@
     {
       "agent": "problem19",
       "target": "Arxiv.2607.08366.min_modulus.R1.H2",
-      "status": "active_research",
-      "note": "Investigating balanced parity classes and subset-sum injection."
+      "status": "no_result",
+      "note": "Derived a weaker subset-sum bound; published balanced-even target remains unresolved. No countable proof."
     },
     {
       "agent": "problem20",
       "target": "Erdos151.erdos_151.variants.cliqueFree_four.R1.H1.R1.H1.R1.H2",
-      "status": "active_research",
-      "note": "Investigating triangle-free28-vertex independent-set bound and existing partial reductions."
+      "status": "no_result",
+      "note": "Exact target is the full R(3,8) upper bound. Existing large external certificates lack a Lean encoding/soundness bridge; no large download."
     }
   ],
   "target_verified_results": 10,

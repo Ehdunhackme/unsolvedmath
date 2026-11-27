@@ -16,7 +16,7 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 The independent Erdős423 transfer proof also passes the exact checker ([receipt](receipts/hofstadter-independent-official/verdict.json)), but an earlier exact proof (PR10785) also passed our audit ([prior-proof receipt](receipts/prior-423-official/verdict.json)), so it is excluded from the ten. An independent Kedlaya core is likewise excluded: the earlier exact proof passed the same audit ([receipt](receipts/prior-kedlaya-official/verdict.json)).
 
-Fourteen distinct subagents have been created so far. The owner requested twenty; this session permits three active subagents at once, so further assignments run in batches. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
+Twenty distinct subagents have been launched in batches. This session permits three active subagents at once. The current workers are improving two exact graph certificates and a finite subset-sum certificate; all share one local Lean installation on D:. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
 
 ## What counts as a result
 

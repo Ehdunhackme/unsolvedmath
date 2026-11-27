@@ -6,7 +6,7 @@ The goal is to obtain as many complete, independently checked proofs as possible
 
 ## Current status
 
-Initial screening and shared environment setup are in progress. **No new problem has yet been verified as solved by this project.**
+Ten distinct subagents have been created in batches. Proof drafts, finite searches, and shared environment setup are in progress; see [progress.json](progress.json) and [notes](notes). **No new problem has yet been verified as solved by this project.**
 
 Three proof agents can run concurrently in this session. Ten agent assignments will be processed in batches. Candidate selection excludes problems reported solved by the site's live status, and checks prior attempts before committing substantial work.
 

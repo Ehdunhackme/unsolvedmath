@@ -1,0 +1,69 @@
+{
+  "updated_utc": "2026-11-27T18:02:18.265160+00:00",
+  "verified_complete_original_problems": 0,
+  "verified_component_steps": 0,
+  "agents_created": 10,
+  "concurrent_subagent_limit": 3,
+  "assignments": [
+    {
+      "agent": "problem01",
+      "target": "Erdos332.erdos_332",
+      "status": "draft_unchecked",
+      "note": "Positive-upper-density sufficient condition; requires Lean and human review."
+    },
+    {
+      "agent": "problem02",
+      "target": "OeisA196697.conjecture_1",
+      "status": "exploratory_search",
+      "note": "No proof/disproof; bounded probabilistic screening continues."
+    },
+    {
+      "agent": "problem03",
+      "target": "OeisA262824.conjecture_3",
+      "status": "no_result",
+      "note": "Prior verification through 10^11; no universal proof."
+    },
+    {
+      "agent": "problem04",
+      "target": "WrittenOnTheWallII.GraphConjecture133.conjecture133",
+      "status": "no_result",
+      "note": "Finite graph searches did not find a counterexample."
+    },
+    {
+      "agent": "problem05",
+      "target": "Arxiv.2507.17780.tx_graffiti_conjecture_1.R1.H1.R1.H2",
+      "status": "draft_unchecked",
+      "note": "List-recursion length bound; component step only; live unsolved confirmed."
+    },
+    {
+      "agent": "problem06",
+      "target": "Arxiv.2001.02665.ringel_conjecture_large.R1.H3",
+      "status": "draft_unchecked",
+      "note": "Binomial identity; component step only."
+    },
+    {
+      "agent": "problem07",
+      "target": "Erdos366.erdos_366.variants.weaker.R2.H2",
+      "status": "draft_unchecked",
+      "note": "3-full product lemma; live registration not yet confirmed."
+    },
+    {
+      "agent": "problem08",
+      "target": "Erdos936.erdos_936.variants.factorial_add_one.R1.H1",
+      "status": "draft_unchecked",
+      "note": "Radical-square divisibility; component step only; live unsolved confirmed."
+    },
+    {
+      "agent": "problem09",
+      "target": "Erdos977.erdos_977.variants.stewart.R1.H3",
+      "status": "in_progress",
+      "note": "Totient bound; live registration not yet confirmed."
+    },
+    {
+      "agent": "problem10",
+      "target": "Erdos457.erdos_457.variants.one_two.R1.H1",
+      "status": "in_progress",
+      "note": "Factorial product identity; replaces explicit Turing-machine construction."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+OMASubmission_2767.lean:11:0: warning: This file has no module docstring (`/-! ... -/`). Add one after the imports to document the file.
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_2767.lean:178:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+OMASubmission_2767.lean:205:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+OMASubmission_2767.lean:254:19: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

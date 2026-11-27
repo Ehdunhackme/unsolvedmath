@@ -3621,100 +3621,100 @@ def tail_eq:tailTwelve=univ\firstFive:=by decide +kernel
 def five_power:firstFive.powerset={∅,{0},{1},{0,1},{2},{0,2},{1,2},{0,1,2},{3},{0,3},{1,3},{0,1,3},{2,3},{0,2,3},{1,2,3},{0,1,2,3},{4},{0,4},{1,4},{0,1,4},{2,4},{0,2,4},{1,2,4},{0,1,2,4},{3,4},{0,3,4},{1,3,4},{0,1,3,4},{2,3,4},{0,2,3,4},{1,2,3,4},{0,1,2,3,4}}:=by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_0:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain (∅:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_0:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain (∅:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_1:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_1:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_2:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_2:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_3:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_3:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_4:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_4:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_5:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_5:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_6:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_6:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_7:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_7:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_8:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_8:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_9:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_9:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_10:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_10:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_11:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_11:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_12:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_12:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_13:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_13:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_14:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_14:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_15:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_15:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_16:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_16:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_17:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_17:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_18:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_18:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_19:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_19:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_20:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_20:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_21:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_21:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_22:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_22:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_23:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_23:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_24:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_24:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_25:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_25:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_26:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_26:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_27:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_27:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_28:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_28:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_29:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_29:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_30:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_30:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d0_31:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d0_31:baseDomain (CH 0) 8 (AP 0) vertexKey look0 (partDomain ({0,1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 def places0:∀S:Finset (Fin 17),S.card=9→(baseEdges S (CH 0)).card≤8→
   S.map (look0 (vertexKey S)).perm=(look0 (vertexKey S)).point.vertices∧
   (baseEdges S (CH 0)).map (look0 (vertexKey S)).perm.sym2Map=(look0 (vertexKey S)).point.base:=by
@@ -3761,100 +3761,100 @@ def data0:∀S:Finset (Fin 17),S.card=9→∀F:Finset (Sym2 (Fin 17)),
  AP 0 (sparseSignature S (fromEdgeSet (F:Set (Sym2 (Fin 17))))):=baseCertificate_sound (CH 0) 9 8 (AP 0) vertexKey look0 places0
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_0:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain (∅:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_0:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain (∅:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_1:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_1:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_2:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_2:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_3:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_3:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_4:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_4:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_5:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_5:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_6:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_6:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_7:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_7:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_8:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_8:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_9:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_9:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_10:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_10:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_11:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_11:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_12:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_12:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_13:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_13:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_14:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_14:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_15:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_15:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_16:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_16:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_17:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_17:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_18:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_18:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_19:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_19:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_20:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_20:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_21:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_21:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_22:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_22:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_23:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_23:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_24:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_24:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_25:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_25:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_26:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_26:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_27:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_27:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_28:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_28:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_29:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_29:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_30:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_30:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d1_31:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d1_31:baseDomain (CH 1) 8 (AP 1) vertexKey look1 (partDomain ({0,1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 def places1:∀S:Finset (Fin 17),S.card=9→(baseEdges S (CH 1)).card≤8→
   S.map (look1 (vertexKey S)).perm=(look1 (vertexKey S)).point.vertices∧
   (baseEdges S (CH 1)).map (look1 (vertexKey S)).perm.sym2Map=(look1 (vertexKey S)).point.base:=by
@@ -3901,100 +3901,100 @@ def data1:∀S:Finset (Fin 17),S.card=9→∀F:Finset (Sym2 (Fin 17)),
  AP 1 (sparseSignature S (fromEdgeSet (F:Set (Sym2 (Fin 17))))):=baseCertificate_sound (CH 1) 9 8 (AP 1) vertexKey look1 places1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_0:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain (∅:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_0:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain (∅:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_1:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_1:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_2:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_2:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_3:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_3:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_4:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_4:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_5:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_5:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_6:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_6:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_7:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_7:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_8:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_8:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_9:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_9:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_10:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_10:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_11:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_11:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_12:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_12:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_13:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_13:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_14:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_14:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_15:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_15:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2,3}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_16:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_16:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_17:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_17:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_18:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_18:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_19:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_19:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_20:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_20:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_21:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_21:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_22:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_22:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_23:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_23:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_24:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_24:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_25:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_25:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_26:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_26:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_27:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_27:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_28:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_28:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_29:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_29:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_30:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_30:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def d2_31:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by decide +kernel
+def d2_31:baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain ({0,1,2,3,4}:Finset (Fin 17)) tailTwelve 9 (by decide +kernel)):=by unfold baseDomain; decide +kernel
 def places2:∀S:Finset (Fin 17),S.card=9→(baseEdges S (CH 2)).card≤8→
   S.map (look2 (vertexKey S)).perm=(look2 (vertexKey S)).point.vertices∧
   (baseEdges S (CH 2)).map (look2 (vertexKey S)).perm.sym2Map=(look2 (vertexKey S)).point.base:=by

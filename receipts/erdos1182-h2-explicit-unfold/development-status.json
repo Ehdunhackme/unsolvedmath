@@ -1,0 +1,28 @@
+{
+  "audit": "CompactFixedAudit.lean",
+  "audit_sha256": "2148bc23a3efd605c796e9e76482b9e78050ac9c349f02bd0302007a31867ae5",
+  "submission_sha256": "bfe4a79fdd3a0fc3a120f3cf95c8b30e4fa1bb2e3b4e154fce55bdae217aa61d",
+  "source_prefix_equal": true,
+  "exact_target_copy_equal": true,
+  "numeric_certificates_abstracted": 0,
+  "closed_domain_fixes": 96,
+  "status": "full closed local kernel audit running",
+  "diagnosis": {
+    "reproduction_file": "BaseDomainRepro.lean",
+    "reproduction_exit": 1,
+    "reproduction_seconds": 4.43,
+    "error": "Decidable (baseDomain C q P key lookup sets)",
+    "fix_file": "BaseDomainFixed.lean",
+    "fix_exit": 0,
+    "fix_seconds": 4.3,
+    "patch": "unfold baseDomain before decide +kernel"
+  },
+  "superseded_regression": {
+    "file": "BaseDomainBranchRegression.lean",
+    "status": "not accepted or completed; superseded by full closed audit",
+    "reason": "decide rejects free proof parameters; elaborator-reflection pilot timed out; root directed full closed audit"
+  },
+  "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 1800s stdbuf -oL -eL /usr/bin/time -f ELAPSED_%e bash /mnt/d/lefttosolve/work/run-lean-direct.sh -j1 -M3000 /mnt/d/lefttosolve/unsolvedmath/work/problem14/CompactFixedAudit.lean",
+  "log": "compact-fixed-full.log",
+  "session_id": 44387
+}

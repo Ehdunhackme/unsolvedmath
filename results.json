@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T22:04:55.857435+00:00",
+  "updated_utc": "2026-11-27T22:21:40.680348+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -80,6 +80,19 @@
       "source_sha256": "3028b8aa228e820c33452432a03f960aea9cb749af6443307df87a9487eed7e7",
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46059090675",
       "prior_proof_receipt": "receipts/prior-423-official/verdict.json"
+    },
+    {
+      "id": "Erdos692.erdos_692.variants.cambie_local_maxima.R1.H2",
+      "proof": "candidates/Erdos692.erdos_692.variants.cambie_local_maxima.R1.H2.lean",
+      "receipt": "receipts/erdos692-independent-official/verdict.json",
+      "checker_verdict": "accepted",
+      "counted_for_ten": false,
+      "reason": "Earlier exact proof PR12927 was independently accepted by the same pinned checker. Our initial PR query found no submission; the prior claim appeared during our independent development, before our first public source.",
+      "prior_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12927",
+      "source_sha256": "a3a39b9c4fcb5c741ff27fbc49624f5d7623a4b8165f79a9f52544bd95e3a4ca",
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46075041433",
+      "prior_proof_receipt": "receipts/prior-692-official/verdict.json",
+      "prior_run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46075058659"
     }
   ]
 }

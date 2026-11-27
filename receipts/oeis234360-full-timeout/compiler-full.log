@@ -1,0 +1,1022 @@
+✔ [8705/8712] Built FormalConjecturesForMathlib.Algebra.Group.Action.Pointwise.Set.Basic (1.1s)
+✔ [8706/8714] Built FormalConjecturesForMathlib.Algebra.GCDMonoid.Finset (1.2s)
+✔ [8707/8714] Built FormalConjecturesForMathlib.Algebra.GradedMonoid (1.2s)
+✔ [8708/8715] Built FormalConjecturesForMathlib.Order.Filter.atTopBot.Finset (1.1s)
+✔ [8709/8715] Built FormalConjecturesForMathlib.Algebra.Group.Indicator (896ms)
+✔ [8710/8716] Built FormalConjecturesForMathlib.Algebra.Group.Pointwise.Finset.Basic (1.1s)
+✔ [8711/8717] Built FormalConjecturesForMathlib.Algebra.MvPolynomial.PoissonBracket (1.7s)
+✔ [8712/8718] Built FormalConjecturesForMathlib.Algebra.MvPolynomial.RegularFunction (1.6s)
+✔ [8713/8719] Built FormalConjecturesForMathlib.Algebra.Polynomial.Algebra (2.1s)
+✔ [8714/8720] Built FormalConjecturesForMathlib.Algebra.Order.Group.Pointwise.Interval (2.9s)
+✔ [8715/8721] Built FormalConjecturesForMathlib.Algebra.Group.GrowthFunction (4.3s)
+✔ [8716/8722] Built FormalConjecturesForMathlib.Algebra.Homology.DerivedCategory.Ext.GradedAlgebra (5.4s)
+✔ [8717/8723] Built FormalConjecturesForMathlib.Algebra.Polynomial.Basic (1.2s)
+✔ [8718/8724] Built FormalConjecturesForMathlib.Algebra.Polynomial.HasseDeriv (1.3s)
+✔ [8719/8724] Built FormalConjecturesForMathlib.Algebra.Polynomial.Irreducible (1.6s)
+✔ [8720/8727] Built FormalConjecturesForMathlib.Algebra.Powerfree (1.3s)
+✔ [8721/8728] Built FormalConjecturesForMathlib.Algebra.Ring.PythagorasNumber (1.4s)
+✔ [8722/8728] Built FormalConjecturesForMathlib.Algebra.QuadraticAlgebra.Instances (2.2s)
+✔ [8723/8732] Built FormalConjecturesForMathlib.Algebra.WeylAlgebra (1.9s)
+✔ [8724/8733] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.MinimalDiscriminant (2.1s)
+✔ [8725/8733] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Regulator (1.8s)
+✔ [8726/8734] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.Tamagawa (2.3s)
+✔ [8727/8735] Built FormalConjecturesForMathlib.FieldTheory.AbsoluteGaloisGroup (2.4s)
+✔ [8728/8736] Built FormalConjecturesForMathlib.AlgebraicGeometry.ProjectiveSpace (2.2s)
+✔ [8729/8736] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.GlobalPeriod (2.3s)
+✔ [8730/8736] Built FormalConjecturesForMathlib.AlgebraicGeometry.VectorBundle (2.0s)
+✔ [8731/8739] Built FormalConjecturesForMathlib.Analysis.Asymptotics.Basic (1.7s)
+✔ [8732/8740] Built FormalConjecturesForMathlib.Analysis.Equidistribution.ModOne (2.1s)
+✔ [8733/8741] Built FormalConjecturesForMathlib.RepresentationTheory.Homological.ContCohomology.Sha (2.9s)
+✔ [8734/8742] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Group (1.6s)
+✔ [8735/8742] Built FormalConjecturesForMathlib.Analysis.Fourier.SpectralSets (2.6s)
+✔ [8736/8743] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Order (1.6s)
+✔ [8737/8744] Built FormalConjecturesForMathlib.Analysis.Matrix.Spectrum (1.9s)
+✔ [8738/8744] Built FormalConjecturesForMathlib.Analysis.Real.Cardinality (1.4s)
+✔ [8739/8745] Built FormalConjecturesForMathlib.AlgebraicGeometry.EllipticCurve.TateShafarevich (2.8s)
+✔ [8740/8746] Built FormalConjecturesForMathlib.Analysis.MvPolynomial.MahlerMeasure (2.6s)
+✔ [8741/8747] Built FormalConjecturesForMathlib.Analysis.HasGaps (2.4s)
+✔ [8742/8747] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.AdditiveCharacter (1.8s)
+✔ [8743/8750] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.Log.Basic (2.7s)
+✔ [8744/8751] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.NthRoot (2.4s)
+✔ [8745/8752] Built FormalConjecturesForMathlib.Combinatorics.AP.Basic (2.6s)
+✔ [8746/8754] Built FormalConjecturesForMathlib.Analysis.SpecialFunctions.LogIntegral (3.5s)
+✔ [8747/8754] Built FormalConjecturesForMathlib.Order.Filter.Cofinite (1.5s)
+✔ [8748/8754] Built FormalConjecturesForMathlib.Combinatorics.Additive.Convolution (1.6s)
+✔ [8749/8754] Built FormalConjecturesForMathlib.Combinatorics.Additive.DifferenceBasis (1.2s)
+✔ [8750/8757] Built FormalConjecturesForMathlib.Combinatorics.Additive.GowersNorm (1.9s)
+✔ [8751/8758] Built FormalConjecturesForMathlib.Combinatorics.Additive.RestrictedSumset (1.0s)
+✔ [8752/8759] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.VCDim (1.4s)
+✔ [8753/8760] Built FormalConjecturesForMathlib.Combinatorics.Additive.Basis (2.7s)
+✔ [8754/8760] Built FormalConjecturesForMathlib.Combinatorics.Digraph.Tournament (1.7s)
+✔ [8755/8761] Built FormalConjecturesForMathlib.Combinatorics.Additive.Coset (5.5s)
+✔ [8756/8765] Built FormalConjecturesForMathlib.Combinatorics.DistinctSubsetProducts (2.1s)
+✔ [8757/8765] Built FormalConjecturesForMathlib.Combinatorics.Enumerative.Partition.Basic (1.7s)
+✔ [8758/8767] Built FormalConjecturesForMathlib.Combinatorics.Additive.VCDim (3.9s)
+✔ [8759/8768] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.PropertyB (1.0s)
+✔ [8760/8770] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Basic (1.5s)
+✔ [8761/8772] Built FormalConjecturesForMathlib.Combinatorics.Basic (6.9s)
+✔ [8762/8772] Built FormalConjecturesForMathlib.Combinatorics.LatinSquare (1.4s)
+✔ [8763/8772] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Finite (1.5s)
+✔ [8764/8772] Built FormalConjecturesForMathlib.Combinatorics.Ramsey (1.2s)
+✔ [8765/8772] Built FormalConjecturesForMathlib.Combinatorics.LimitObjects.Graphon (2.2s)
+✔ [8766/8775] Built FormalConjecturesForMathlib.Combinatorics.Roommates (1.6s)
+✔ [8767/8775] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.Sunflower (1.2s)
+✔ [8768/8775] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Uniform (1.3s)
+✔ [8769/8775] Built FormalConjecturesForMathlib.Combinatorics.Hypergraph.Extremal (1.9s)
+✔ [8770/8778] Built FormalConjecturesForMathlib.Combinatorics.Ramsey.Diagonal (1.6s)
+✔ [8771/8779] Built FormalConjecturesForMathlib.Data.Set.Triplewise (1.6s)
+✔ [8772/8780] Built FormalConjecturesForMathlib.Combinatorics.SetTheory.PartitionRelation (1.1s)
+✔ [8773/8780] Built FormalConjecturesForMathlib.Combinatorics.LimitObjects.Tournamenton (2.2s)
+✔ [8774/8781] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Balanced (1.1s)
+✔ [8775/8782] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degrees (2.0s)
+✔ [8776/8783] Built FormalConjecturesForMathlib.Combinatorics.SetFamily.UnionFree (1.2s)
+✔ [8777/8783] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Boundary (1.1s)
+✔ [8778/8784] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Circumference (1.1s)
+✔ [8779/8786] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Chordal (1.5s)
+✔ [8780/8787] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.AnnihilationNumber (1.5s)
+✔ [8781/8788] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Clique (1.6s)
+✔ [8782/8789] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring.List (1.3s)
+✔ [8783/8789] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CompleteGraphEdgeCount (1.2s)
+✔ [8784/8790] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Connectivity (1.5s)
+✔ [8785/8791] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Cvetkovic (1.5s)
+✔ [8786/8791] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Cycle (1.3s)
+✔ [8787/8793] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.CycleRank (1.3s)
+✔ [8788/8793] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Decomposition (1.3s)
+✔ [8789/8796] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Degeneracy (1.3s)
+✔ [8790/8797] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Coloring.Vertex (2.0s)
+✔ [8791/8798] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.DiamExtra (1.1s)
+✔ [8792/8799] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Domination (1.5s)
+✔ [8793/8800] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.EdgeColouring (1.2s)
+✔ [8794/8801] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.FractionalAlpha (1.3s)
+✔ [8795/8802] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.VertexDistance (2.5s)
+✔ [8796/8803] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.FractionalChromaticNumber (1.8s)
+✔ [8797/8803] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.HarmonicIndex (1.2s)
+✔ [8798/8804] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.HomDensity (1.7s)
+✔ [8799/8804] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Hypercube (1.1s)
+✔ [8800/8806] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Homogeneous (1.6s)
+✔ [8801/8809] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Eccentricity (1.8s)
+✔ [8802/8810] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Independence (1.4s)
+✔ [8803/8811] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Induced (1.4s)
+✔ [8804/8812] Built FormalConjecturesForMathlib.Data.Finset.Card (1.1s)
+✔ [8805/8812] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LargestInducedTree (2.1s)
+✔ [8806/8813] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Matching (1.7s)
+✔ [8807/8813] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.LovaszTheta (2.7s)
+✔ [8808/8815] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Johnson (1.5s)
+✔ [8809/8815] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Mycielski (2.1s)
+✔ [8810/8816] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.PathCover (1.3s)
+✔ [8811/8817] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Prod (1.3s)
+✔ [8812/8818] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Petersen (1.7s)
+✔ [8813/8820] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.InducedTreeNeighborhood (2.1s)
+✔ [8814/8820] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.QuasiLineGraph (1.3s)
+✔ [8815/8821] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Ramsey (1.2s)
+✔ [8816/8822] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Residue (1.3s)
+✔ [8817/8823] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SizeRamsey (1.2s)
+✔ [8818/8824] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Saturation (1.4s)
+✔ [8819/8824] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SpanningTree (1.3s)
+✔ [8820/8827] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SubgraphIsomorphism (1.1s)
+✔ [8821/8828] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.Temperature (1.1s)
+✔ [8822/8829] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.SzegedIndex (1.6s)
+✔ [8823/8830] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.TotalColouring (1.3s)
+✔ [8824/8832] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WellTotallyDominated (1.0s)
+✔ [8825/8833] Built FormalConjecturesForMathlib.Geometry.Euclidean (1.7s)
+✔ [8826/8834] Built FormalConjecturesForMathlib.Combinatorics.YoungDiagram (1.1s)
+✔ [8827/8834] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.WienerIndex (1.9s)
+✔ [8828/8836] Built FormalConjecturesForMathlib.Computability.AutomaticSequence (1.0s)
+✔ [8829/8838] Built FormalConjecturesForMathlib.Combinatorics.StableMarriage (2.0s)
+✔ [8830/8838] Built FormalConjecturesForMathlib.Computability.DFA (1.3s)
+✔ [8831/8839] Built FormalConjecturesForMathlib.Computability.BitstringEncoding (1.9s)
+✔ [8832/8840] Built FormalConjecturesForMathlib.Combinatorics.SimpleGraph.UnitDistancePlaneGraph (2.4s)
+✔ [8833/8841] Built FormalConjecturesForMathlib.Computability.Primrec (1.1s)
+✔ [8834/8842] Built FormalConjecturesForMathlib.Computability.TuringMachine.PostTuringMachine (1.2s)
+✔ [8835/8843] Built FormalConjecturesForMathlib.Data.Bool.Basic (708ms)
+✔ [8836/8843] Built FormalConjecturesForMathlib.Computability.Complexity (1.3s)
+✔ [8837/8844] Built FormalConjecturesForMathlib.Combinatorics.StableMarriage.Unbalanced (2.5s)
+✔ [8838/8845] Built FormalConjecturesForMathlib.Data.Finset.Powerset (1.3s)
+✔ [8839/8846] Built FormalConjecturesForMathlib.Data.Finset.Prod (1.3s)
+✔ [8840/8848] Built FormalConjecturesForMathlib.Computability.TuringMachine.BusyBeavers (1.8s)
+✔ [8841/8848] Built FormalConjecturesForMathlib.Data.Finset.ReciprocalSum (1.1s)
+✔ [8842/8848] Built FormalConjecturesForMathlib.Data.Int.IntermediateValue (905ms)
+✔ [8843/8849] Built FormalConjecturesForMathlib.Data.Int.Order.Basic (715ms)
+✔ [8844/8850] Built FormalConjecturesForMathlib.Data.Nat.Init (637ms)
+✔ [8845/8851] Built FormalConjecturesForMathlib.Data.Nat.Factorization.Basic (1.3s)
+✔ [8846/8852] Built FormalConjecturesForMathlib.Data.Nat.Full (1.5s)
+✔ [8847/8853] Built FormalConjecturesForMathlib.Data.Nat.Prime.Composite (1.1s)
+✔ [8848/8854] Built FormalConjecturesForMathlib.Data.Nat.MaxPrimeFac (1.5s)
+✔ [8849/8855] Built FormalConjecturesForMathlib.Computability.TuringMachine.Notation (2.9s)
+✔ [8850/8856] Built FormalConjecturesForMathlib.Data.Nat.Prime.Defs (937ms)
+✔ [8851/8857] Built FormalConjecturesForMathlib.Data.Nat.Prime.Finset (1.1s)
+✔ [8852/8858] Built FormalConjecturesForMathlib.Data.Nat.PerfectPower (2.6s)
+✔ [8853/8859] Built FormalConjecturesForMathlib.Data.Nat.Prime.Infinite (1.0s)
+✔ [8854/8861] Built FormalConjecturesForMathlib.Data.Nat.Prime.Nth (1.9s)
+✔ [8855/8861] Built FormalConjecturesForMathlib.Data.Real.NearestInt (1.3s)
+✔ [8856/8863] Built FormalConjecturesForMathlib.Data.Real.Constants (1.0s)
+✔ [8857/8864] Built FormalConjecturesForMathlib.Data.Nat.Squarefree (2.5s)
+✔ [8858/8865] Built FormalConjecturesForMathlib.Data.Set.Interval (1.1s)
+✔ [8859/8866] Built FormalConjecturesForMathlib.Data.Set.CountUpTo (1.2s)
+✔ [8860/8867] Built FormalConjecturesForMathlib.Order.Interval.Finset.Basic (1.2s)
+✔ [8861/8868] Built FormalConjecturesForMathlib.Order.Interval.Finset.Nat (1.1s)
+✔ [8862/8869] Built FormalConjecturesForMathlib.Data.Sym.Sym2 (1.0s)
+✔ [8863/8869] Built FormalConjecturesForMathlib.Data.ZMod.Fp (1.1s)
+✔ [8864/8869] Built FormalConjecturesForMathlib.Data.ZMod.PerfectDifferenceSet (1.0s)
+✔ [8865/8871] Built FormalConjecturesForMathlib.FieldTheory.MvRatFunc.Defs (1.4s)
+✔ [8866/8875] Built FormalConjecturesForMathlib.Dynamics.SymbolicDynamics.BlockComplexity (2.6s)
+✔ [8867/8876] Built FormalConjecturesForMathlib.Geometry.Group.WordProd (1.6s)
+✔ [8868/8877] Built FormalConjecturesForMathlib.Data.Set.Density (3.7s)
+✔ [8869/8877] Built FormalConjecturesForMathlib.FieldTheory.MilnorKTheory (3.5s)
+✔ [8870/8877] Built FormalConjecturesForMathlib.Topology.MetricSpace.GromovProduct (2.1s)
+✔ [8871/8879] Built FormalConjecturesForMathlib.Geometry.Group.WordMetric (1.6s)
+✔ [8872/8880] Built FormalConjecturesForMathlib.Geometry.Metric (1.7s)
+✔ [8873/8881] Built FormalConjecturesForMathlib.Geometry.Manifold.LieGroupPresentation (2.4s)
+✔ [8874/8882] Built FormalConjecturesForMathlib.Logic.Equiv.Fin.Rotate (1.6s)
+✔ [8875/8882] Built FormalConjecturesForMathlib.Topology.MetricSpace.Hyperbolic (1.9s)
+✔ [8876/8883] Built FormalConjecturesForMathlib.Geometry.«3d» (2.5s)
+✔ [8877/8884] Built FormalConjecturesForMathlib.GroupTheory.DerivedLength (1.0s)
+✔ [8878/8884] Built FormalConjecturesForMathlib.GroupTheory.ElementOrders (1.6s)
+✔ [8879/8885] Built FormalConjecturesForMathlib.Geometry.Group.Hyperbolic (1.0s)
+✔ [8880/8886] Built FormalConjecturesForMathlib.GroupTheory.GroupAction.InvolutionFixedPoints (1.8s)
+✔ [8881/8887] Built FormalConjecturesForMathlib.GroupTheory.GroupAction.MovedPoints (1.7s)
+✔ [8882/8888] Built FormalConjecturesForMathlib.Geometry.«2d» (5.7s)
+✔ [8883/8889] Built FormalConjecturesForMathlib.GroupTheory.GroupAction.OrbitCounts (1.3s)
+✔ [8884/8890] Built FormalConjecturesForMathlib.GroupTheory.GroupAction.TransitivityDegree (1.3s)
+✔ [8885/8891] Built FormalConjecturesForMathlib.GroupTheory.PrimeDivisors (1.2s)
+✔ [8886/8892] Built FormalConjecturesForMathlib.GroupTheory.RationalClasses (1.4s)
+✔ [8887/8893] Built FormalConjecturesForMathlib.GroupTheory.SubgroupCounts (1.2s)
+✔ [8888/8895] Built FormalConjecturesForMathlib.GroupTheory.Torsion (1.5s)
+✔ [8889/8895] Built FormalConjecturesForMathlib.Lean.Elab.InfoTree.Util (390ms)
+✔ [8890/8896] Built FormalConjecturesForMathlib.LinearAlgebra.AffineSpace.Simplex.Basic (1.3s)
+✔ [8891/8899] Built FormalConjecturesForMathlib.Geometry.OrdinaryLines (12s)
+✔ [8892/8901] Built FormalConjecturesForMathlib.LinearAlgebra.GeneralLinearGroup (1.7s)
+✔ [8893/8901] Built FormalConjecturesForMathlib.InformationTheory.FiniteEntropy (2.8s)
+✔ [8894/8902] Built FormalConjecturesForMathlib.ModelTheory.Encoding (1.4s)
+✔ [8895/8903] Built FormalConjecturesForMathlib.LinearAlgebra.QuadraticForm.UInvariant (1.9s)
+✔ [8896/8903] Built FormalConjecturesForMathlib.LinearAlgebra.SpecialLinearGroup (1.5s)
+✔ [8897/8903] Built FormalConjecturesForMathlib.NumberTheory.AdditionChain (1.5s)
+✔ [8898/8904] Built FormalConjecturesForMathlib.NumberTheory.AdditiveComplement (938ms)
+✔ [8899/8905] Built FormalConjecturesForMathlib.ModelTheory.Decidability (1.4s)
+✔ [8900/8906] Built FormalConjecturesForMathlib.ModelTheory.Real (1.0s)
+✔ [8901/8906] Built FormalConjecturesForMathlib.NumberTheory.AlmostPrime (1.3s)
+✔ [8902/8908] Built FormalConjecturesForMathlib.NumberTheory.AdditivelyComplete (2.0s)
+✔ [8903/8912] Built FormalConjecturesForMathlib.NumberTheory.Amicable (1.4s)
+✔ [8904/8914] Built FormalConjecturesForMathlib.NumberTheory.AntichainPowers (1.8s)
+✔ [8905/8914] Built FormalConjecturesForMathlib.NumberTheory.NormalNumber (1.5s)
+✔ [8906/8914] Built FormalConjecturesForMathlib.NumberTheory.ArithmeticFunction.PrimeSeries (2.1s)
+✔ [8907/8915] Built FormalConjecturesForMathlib.NumberTheory.AutomaticNumber (1.4s)
+✔ [8908/8916] Built FormalConjecturesForMathlib.NumberTheory.BeurlingPrimes (1.3s)
+✔ [8909/8917] Built FormalConjecturesForMathlib.NumberTheory.CoveringSystem (1.0s)
+✔ [8910/8918] Built FormalConjecturesForMathlib.NumberTheory.DiophantineApproximation.ZNumber (2.2s)
+✔ [8911/8919] Built FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet.Subgroups (6.2s)
+✔ [8912/8920] Built FormalConjecturesForMathlib.NumberTheory.Carmichael (5.1s)
+✔ [8913/8921] Built FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet.LieDeriv (7.0s)
+✔ [8914/8922] Built FormalConjecturesForMathlib.NumberTheory.DirichletCharacter.Basic (1.4s)
+✔ [8915/8922] Built FormalConjecturesForMathlib.NumberTheory.Divisors (1.2s)
+✔ [8916/8923] Built FormalConjecturesForMathlib.NumberTheory.Harmonic (1.2s)
+✔ [8917/8924] Built FormalConjecturesForMathlib.NumberTheory.ExpansionEntropy (2.1s)
+✔ [8918/8925] Built FormalConjecturesForMathlib.NumberTheory.Lacunary (1.6s)
+✔ [8919/8926] Built FormalConjecturesForMathlib.NumberTheory.LegendreSymbol.Basic (1.6s)
+✔ [8920/8928] Built FormalConjecturesForMathlib.NumberTheory.MultiplicativelyIndependent (1.8s)
+✔ [8921/8928] Built FormalConjecturesForMathlib.NumberTheory.NumberField.FundamentalDiscriminant (1.5s)
+✔ [8922/8929] Built FormalConjecturesForMathlib.NumberTheory.NumberField.Quadratic (1.7s)
+✔ [8923/8930] Built FormalConjecturesForMathlib.NumberTheory.NumericalSemigroup (1.3s)
+✔ [8924/8931] Built FormalConjecturesForMathlib.NumberTheory.PerfectNumber (1.3s)
+✔ [8925/8932] Built FormalConjecturesForMathlib.NumberTheory.PolygonalNumber (788ms)
+✔ [8926/8933] Built FormalConjecturesForMathlib.NumberTheory.PracticalNumbers (1.1s)
+✔ [8927/8934] Built FormalConjecturesForMathlib.NumberTheory.PisotNumber (2.2s)
+✔ [8928/8935] Built FormalConjecturesForMathlib.NumberTheory.PrimeGap (1.4s)
+✔ [8929/8936] Built FormalConjecturesForMathlib.NumberTheory.PrimesInAP (1.5s)
+✔ [8930/8937] Built FormalConjecturesForMathlib.NumberTheory.PrimitivePrimeDivisor (1.1s)
+✔ [8931/8938] Built FormalConjecturesForMathlib.NumberTheory.Primitive (1.4s)
+✔ [8932/8939] Built FormalConjecturesForMathlib.NumberTheory.Refactorable (1.2s)
+✔ [8933/8940] Built FormalConjecturesForMathlib.NumberTheory.SierpinskiNumber (1.0s)
+✔ [8934/8941] Built FormalConjecturesForMathlib.NumberTheory.SmoothScale (1.8s)
+✔ [8935/8942] Built FormalConjecturesForMathlib.NumberTheory.Untouchable (1.5s)
+✔ [8936/8943] Built FormalConjecturesForMathlib.NumberTheory.RiemannZetaZeros (2.7s)
+✔ [8937/8944] Built FormalConjecturesForMathlib.Order.Bounds.Basic (968ms)
+✔ [8938/8945] Built FormalConjecturesForMathlib.NumberTheory.WieferichPrime (1.3s)
+✔ [8939/8946] Built FormalConjecturesForMathlib.Order.Nat (782ms)
+✔ [8940/8946] Built FormalConjecturesForMathlib.NumberTheory.WallSunSunPrimes (2.4s)
+✔ [8941/8948] Built FormalConjecturesForMathlib.Order.Unimodular (1.0s)
+✔ [8942/8950] Built FormalConjecturesForMathlib.Probability.FiniteMethod (1.2s)
+✔ [8943/8950] Built FormalConjecturesForMathlib.RepresentationTheory.CharacterDegree (1.7s)
+✔ [8944/8954] Built FormalConjecturesForMathlib.RingTheory.Bialgebra.TrivialModule (1.6s)
+✔ [8945/8955] Built FormalConjecturesForMathlib.RingTheory.SystemOfParameters (1.7s)
+✔ [8946/8956] Built FormalConjecturesForMathlib.RingTheory.Ideal.Defs (1.0s)
+✔ [8947/8956] Built FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet.CenterAction (15s)
+✔ [8948/8957] Built FormalConjecturesForMathlib.RingTheory.IntersectionMultiplicity (1.0s)
+✔ [8949/8957] Built FormalConjecturesForMathlib.RingTheory.CohenMacaulayModule (1.9s)
+✔ [8950/8958] Built FormalConjecturesForMathlib.RingTheory.MvPolynomial.LexPlusPowers (1.9s)
+✔ [8951/8958] Built FormalConjecturesForMathlib.RingTheory.Bialgebra.Cohomology (3.2s)
+✔ [8952/8959] Built FormalConjecturesForMathlib.RingTheory.Ideal.Basic (1.2s)
+✔ [8953/8960] Built FormalConjecturesForMathlib.RingTheory.Noetherian.Defs (1.3s)
+✔ [8954/8961] Built FormalConjecturesForMathlib.RingTheory.Ideal.Maximal (1.3s)
+✔ [8955/8961] Built FormalConjecturesForMathlib.SetTheory.Cardinal.Arithmetic (1.5s)
+✔ [8956/8962] Built FormalConjecturesForMathlib.RingTheory.Valuation.LocalUniformization (2.3s)
+✔ [8957/8965] Built FormalConjecturesForMathlib.SetTheory.Cardinal.Continuum (1.5s)
+✔ [8958/8965] Built FormalConjecturesForMathlib.SetTheory.Cardinal.ContinuumHypothesis (1.5s)
+✔ [8959/8966] Built FormalConjecturesForMathlib.SetTheory.Cardinal.SimpleGraph (1.5s)
+✔ [8960/8967] Built FormalConjecturesForMathlib.Tactic.Linter.Term (722ms)
+✔ [8961/8967] Built FormalConjecturesForMathlib.Topology.AbsoluteNeighborhoodRetract (1.3s)
+✔ [8962/8968] Built FormalConjecturesForMathlib.Topology.Algebra.InfiniteSum.Real (1.5s)
+✔ [8963/8969] Built FormalConjecturesForMathlib.NumberTheory.AutomorphicForm.BorelJacquet (5.9s)
+✔ [8964/8970] Built FormalConjecturesForMathlib.SetTheory.Ordinal.PartitionRelation (1.6s)
+✔ [8965/8972] Built FormalConjecturesForMathlib.Topology.CardinalInvariants (1.4s)
+✔ [8966/8972] Built FormalConjecturesForMathlib.Topology.Discrete (1.2s)
+✔ [8967/8976] Built FormalConjecturesForMathlib.Topology.GDelta (1.2s)
+✔ [8968/8979] Built FormalConjecturesForMathlib.Topology.Homogeneous (1.1s)
+✔ [8969/8980] Built FormalConjecturesForMathlib.Topology.LebesgueCoveringDimension (1.1s)
+✔ [8970/8982] Built FormalConjecturesForMathlib.Topology.MetricSpace.MetricSeparated (1.2s)
+✔ [8971/8982] Built FormalConjecturesUtil.Linters.CopyrightLinter (654ms)
+✔ [8972/8984] Built FormalConjecturesUtil.Attributes.AMS (1.4s)
+✔ [8973/8984] Built FormalConjecturesUtil.Linters.ExistsImplicationLinter (731ms)
+✔ [8975/8987] Built FormalConjecturesUtil.Linters.ImportLinter (1.0s)
+✔ [8976/8987] Built FormalConjecturesUtil.Linters.LatexDocstringLinter (904ms)
+✔ [8977/8987] Built FormalConjecturesUtil.Linters.ModuleDocstringLinter (901ms)
+✔ [8978/8987] Built FormalConjecturesUtil.Linters.NamespaceLinter (617ms)
+✔ [8979/8987] Built FormalConjecturesUtil.Linters.StubLinter (675ms)
+✔ [8980/8987] Built FormalConjecturesForMathlib (3.3s)
+✔ [8981/8987] Built FormalConjecturesUtil.Attributes.Basic (2.4s)
+✔ [8982/8987] Built FormalConjecturesUtil.Linters.CategoryDocstringLinter (1.3s)
+✔ [8983/8987] Built FormalConjecturesUtil.Linters.AMSLinter (1.6s)
+✔ [8984/8987] Built FormalConjecturesUtil.Linters.CategoryLinter (1.6s)
+✔ [8985/8987] Built FormalConjecturesUtil.Linters.FormalProofLinter (1.7s)
+✔ [8986/8987] Built FormalConjecturesUtil (2.5s)
+✔ [8987/8987] Built FormalConjectures.OEIS.«234360» (2.8s)
+Build completed successfully (8987 jobs).
+OMASubmission_2761.lean:39:0: warning: This file has more than one module docstring (`/-! ... -/`). Only the first one is treated as module documentation; convert additional ones to regular comments (`/- ... -/`).
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_2761.lean:493:0: warning: Definition `ok0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:498:0: warning: Definition `ok1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:503:0: warning: Definition `ok2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:508:0: warning: Definition `ok3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:513:0: warning: Definition `ok4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:518:0: warning: Definition `ok5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:523:0: warning: Definition `ok6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:528:0: warning: Definition `ok7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:533:0: warning: Definition `ok8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:538:0: warning: Definition `ok9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:543:0: warning: Definition `ok10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:548:0: warning: Definition `ok11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:553:0: warning: Definition `ok12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:558:0: warning: Definition `ok13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:563:0: warning: Definition `ok14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:568:0: warning: Definition `ok15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:573:0: warning: Definition `ok16` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:578:0: warning: Definition `ok17` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:583:0: warning: Definition `ok18` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:588:0: warning: Definition `ok19` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:593:0: warning: Definition `ok20` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:598:0: warning: Definition `ok21` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:603:0: warning: Definition `ok22` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:608:0: warning: Definition `ok23` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:613:0: warning: Definition `ok24` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:618:0: warning: Definition `ok25` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:623:0: warning: Definition `ok26` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:628:0: warning: Definition `ok27` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:633:0: warning: Definition `ok28` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:638:0: warning: Definition `ok29` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:643:0: warning: Definition `ok30` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:648:0: warning: Definition `ok31` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:653:0: warning: Definition `ok32` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:658:0: warning: Definition `ok33` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:663:0: warning: Definition `ok34` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:668:0: warning: Definition `ok35` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:673:0: warning: Definition `ok36` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:678:0: warning: Definition `ok37` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:683:0: warning: Definition `ok38` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:688:0: warning: Definition `ok39` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:693:0: warning: Definition `ok40` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:698:0: warning: Definition `ok41` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:703:0: warning: Definition `ok42` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:708:0: warning: Definition `ok43` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:713:0: warning: Definition `ok44` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:718:0: warning: Definition `ok45` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:723:0: warning: Definition `ok46` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:728:0: warning: Definition `ok47` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:733:0: warning: Definition `ok48` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:738:0: warning: Definition `ok49` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:743:0: warning: Definition `ok50` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:748:0: warning: Definition `ok51` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:753:0: warning: Definition `ok52` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:758:0: warning: Definition `ok53` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:763:0: warning: Definition `ok54` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:768:0: warning: Definition `ok55` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:773:0: warning: Definition `ok56` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:778:0: warning: Definition `ok57` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:783:0: warning: Definition `ok58` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:788:0: warning: Definition `ok59` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:793:0: warning: Definition `ok60` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:798:0: warning: Definition `ok61` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:803:0: warning: Definition `ok62` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:808:0: warning: Definition `ok63` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:813:0: warning: Definition `ok64` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:818:0: warning: Definition `ok65` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:823:0: warning: Definition `ok66` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:828:0: warning: Definition `ok67` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:833:0: warning: Definition `ok68` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:838:0: warning: Definition `ok69` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:843:0: warning: Definition `ok70` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:848:0: warning: Definition `ok71` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:853:0: warning: Definition `ok72` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:858:0: warning: Definition `ok73` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:863:0: warning: Definition `ok74` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:868:0: warning: Definition `ok75` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:873:0: warning: Definition `left76` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:876:0: warning: Definition `right76` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:879:0: warning: Definition `at76` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:884:0: warning: Definition `ok77` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:889:0: warning: Definition `ok78` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:894:0: warning: Definition `ok79` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:899:0: warning: Definition `ok80` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:904:0: warning: Definition `ok81` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:909:0: warning: Definition `ok82` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:914:0: warning: Definition `ok83` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:919:0: warning: Definition `ok84` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:924:0: warning: Definition `ok85` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:929:0: warning: Definition `ok86` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:934:0: warning: Definition `ok87` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:939:0: warning: Definition `ok88` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:944:0: warning: Definition `ok89` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:949:0: warning: Definition `left90` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:952:0: warning: Definition `right90` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:955:0: warning: Definition `at90` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:960:0: warning: Definition `ok91` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:965:0: warning: Definition `ok92` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:970:0: warning: Definition `left93` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:973:0: warning: Definition `right93` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:976:0: warning: Definition `at93` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:981:0: warning: Definition `ok94` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:986:0: warning: Definition `left95` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:989:0: warning: Definition `right95` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:992:0: warning: Definition `at95` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:997:0: warning: Definition `ok96` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1002:0: warning: Definition `ok97` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1007:0: warning: Definition `ok98` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1012:0: warning: Definition `left99` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1015:0: warning: Definition `right99` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1018:0: warning: Definition `at99` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1023:0: warning: Definition `ok100` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1028:0: warning: Definition `left101` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1031:0: warning: Definition `right101` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1034:0: warning: Definition `at101` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1039:0: warning: Definition `ok102` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1044:0: warning: Definition `ok103` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1049:0: warning: Definition `ok104` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1054:0: warning: Definition `ok105` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1059:0: warning: Definition `ok106` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1064:0: warning: Definition `ok107` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1069:0: warning: Definition `ok108` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1074:0: warning: Definition `ok109` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1079:0: warning: Definition `ok110` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1084:0: warning: Definition `ok111` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1089:0: warning: Definition `ok112` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1094:0: warning: Definition `ok113` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1099:0: warning: Definition `ok114` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1104:0: warning: Definition `ok115` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1109:0: warning: Definition `ok116` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1114:0: warning: Definition `ok117` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1119:0: warning: Definition `ok118` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1124:0: warning: Definition `ok119` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1129:0: warning: Definition `ok120` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1134:0: warning: Definition `ok121` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1139:0: warning: Definition `ok122` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1144:0: warning: Definition `ok123` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1149:0: warning: Definition `ok124` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1154:0: warning: Definition `ok125` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1159:0: warning: Definition `ok126` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1164:0: warning: Definition `ok127` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1169:0: warning: Definition `ok128` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1174:0: warning: Definition `ok129` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1179:0: warning: Definition `ok130` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1184:0: warning: Definition `ok131` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1189:0: warning: Definition `ok132` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1194:0: warning: Definition `left133` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1197:0: warning: Definition `right133` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1200:0: warning: Definition `at133` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1205:0: warning: Definition `ok134` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1210:0: warning: Definition `ok135` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1215:0: warning: Definition `ok136` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1220:0: warning: Definition `ok137` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1225:0: warning: Definition `ok138` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1230:0: warning: Definition `ok139` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1235:0: warning: Definition `ok140` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1240:0: warning: Definition `ok141` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1245:0: warning: Definition `ok142` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1250:0: warning: Definition `ok143` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1255:0: warning: Definition `ok144` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1260:0: warning: Definition `ok145` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1265:0: warning: Definition `ok146` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1270:0: warning: Definition `ok147` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1275:0: warning: Definition `ok148` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1280:0: warning: Definition `ok149` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1285:0: warning: Definition `ok150` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1290:0: warning: Definition `ok151` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1295:0: warning: Definition `ok152` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1300:0: warning: Definition `ok153` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1305:0: warning: Definition `ok154` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1310:0: warning: Definition `ok155` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1315:0: warning: Definition `ok156` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1320:0: warning: Definition `ok157` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1325:0: warning: Definition `ok158` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1330:0: warning: Definition `left159` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1333:0: warning: Definition `right159` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1336:0: warning: Definition `at159` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1341:0: warning: Definition `ok160` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1346:0: warning: Definition `ok161` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1351:0: warning: Definition `ok162` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1356:0: warning: Definition `ok163` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1361:0: warning: Definition `ok164` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1366:0: warning: Definition `ok165` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1371:0: warning: Definition `ok166` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1376:0: warning: Definition `ok167` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1381:0: warning: Definition `ok168` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1386:0: warning: Definition `ok169` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1391:0: warning: Definition `ok170` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1396:0: warning: Definition `ok171` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1401:0: warning: Definition `ok172` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1406:0: warning: Definition `ok173` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1411:0: warning: Definition `ok174` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1416:0: warning: Definition `ok175` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1421:0: warning: Definition `ok176` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1426:0: warning: Definition `left177` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1429:0: warning: Definition `right177` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1432:0: warning: Definition `at177` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1437:0: warning: Definition `ok178` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1442:0: warning: Definition `ok179` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1447:0: warning: Definition `ok180` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1452:0: warning: Definition `ok181` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1457:0: warning: Definition `ok182` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1462:0: warning: Definition `ok183` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1467:0: warning: Definition `ok184` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1472:0: warning: Definition `ok185` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1477:0: warning: Definition `ok186` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1482:0: warning: Definition `ok187` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1487:0: warning: Definition `ok188` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1492:0: warning: Definition `ok189` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1497:0: warning: Definition `ok190` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1502:0: warning: Definition `left191` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1505:0: warning: Definition `right191` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1508:0: warning: Definition `at191` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1513:0: warning: Definition `ok192` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1518:0: warning: Definition `left193` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1521:0: warning: Definition `right193` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1524:0: warning: Definition `at193` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1529:0: warning: Definition `ok194` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1534:0: warning: Definition `ok195` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1539:0: warning: Definition `ok196` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1544:0: warning: Definition `ok197` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1549:0: warning: Definition `left198` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1552:0: warning: Definition `right198` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1555:0: warning: Definition `at198` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1560:0: warning: Definition `ok199` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1565:0: warning: Definition `left200` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1568:0: warning: Definition `right200` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1571:0: warning: Definition `at200` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1576:0: warning: Definition `ok201` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1581:0: warning: Definition `ok202` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1586:0: warning: Definition `ok203` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1591:0: warning: Definition `ok204` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1596:0: warning: Definition `ok205` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1601:0: warning: Definition `ok206` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1606:0: warning: Definition `ok207` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1611:0: warning: Definition `ok208` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1616:0: warning: Definition `ok209` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1621:0: warning: Definition `ok210` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1626:0: warning: Definition `ok211` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1631:0: warning: Definition `ok212` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1636:0: warning: Definition `left213` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1639:0: warning: Definition `right213` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1642:0: warning: Definition `at213` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1647:0: warning: Definition `ok214` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1652:0: warning: Definition `ok215` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1657:0: warning: Definition `ok216` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2761.lean:1662:0: warning: Definition `ok217` is a propositi

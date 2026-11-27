@@ -114,3 +114,21 @@ New exact-import candidate work/problem14/SunSequentialSubmission.lean,505480byt
 
 
 Lower graph helper: `work/problem14/LowerLargeIndependent.lean` PASSED exit0 in3.05s. `Problem14.LowerLargeIndependent.exact_large_independent` gives the exact n7/n8 mask embedding from an independent(n−1)-set, with only propext/Classical.choice/Quot.sound. SHA256 841b7ced1b7d4b63fecf285866b4931334c9cd90b914ba16e5caac5d64b31a70. Receipt `lower-large-independent-receipt.json`. This is only a helper, not a completed lowerH2 solve; parent discovered competing fullPR13482, so full lowerH2 assembly was stopped.
+
+
+## Fresh scouting exclusions (2026-11-27 23:10 UTC)
+
+The new `RiemannHypothesis.lagarias_criterion_rhs.R1.H3` is already equivalently proved: merged PR5332 supplies the complete finite rational certificate in `proofs/RiemannHypothesis.lagarias_criterion.R1.H1.R1.H2.lean`, and the finite branch of `reductions/RiemannHypothesis.lagarias_criterion.R1.H1.R1.lean` proves exactly the strict Lagarias inequality from that certificate, without RH or Robin. An exact-name search alone missed this; no new proof or lease was started.
+
+`Erdos697.erdos_697.variants.delta_lt` has a viable elementary harmonic-sum proof but an unavoidable published-target dependency on the admitted `density_exists`, via `delta = choose density_exists`. Its live brief records repeated independent failures for this reason. The current lint requires the literal exact `type_of%` header, while the axiom audit traverses its type; writing a clean definitionally equal type from an independent density witness is therefore unavailable under the prescribed interface. No compiler slot was used.
+
+Additional exact/equivalent exclusions: the finite-surgery trace bound `PoincareConjecture...R1.H4.R1.H2.R1.H1.R2.H1` has full prior PR11004 and11192; the coprime Egyptian-fraction parent `Erdos307...coprime_one_notMem` is fully merged as PR6717. Broader family searches were necessary because long punctuated GitHub searches returned false empty results.
+
+
+## OEISA234360 full audit outcome (2026-11-27 23:22 UTC)
+
+Official exact audit46078555259 rejected the sequential candidate at the30-minute compiler limit. Full diagnostic log is `D:/lefttosolve/work/oeis234360-full-artifacts/lean-verdict/compiler-full.log`; it ends at `ok217`, around218/1003 Fermat declarations. Canonical source remains `SunSequentialSubmission.lean`, SHA256 `98d0f435cdd4d605fa41545da36eacb9a739879a937f4d26116db53496ea284a`,505480bytes. This is not a full proof and is not counted. The independent missing k23 case remains kernel-verified in24.33seconds with the standard3axioms. Desk DEAD END note60124 records the precise scope, timeout, source hash, and DevPratapSingh/DomTheDeveloper/coracle-us attribution. Lease088205fd-03d2-4562-9bad-d25a61eb1607 was released successfully with reason `too_hard`; no more heartbeat is needed. No unchanged rerun is planned.
+
+## Order10 H3 assembly work
+
+Root's natural order split was accepted by official audit46081259050 and submitted as upstreamPR14217; it is a reduction, not a solve. Exact child target is `OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H1`. The assembly uses balanced C5 on19vertices, HoG1655, and HoG1701. Any common graph with34edges normalizes to one of the3 allocation graphs; the deletion coverage includes all200representatives over all levels, so no graph trimming or extra monotonicity claim is needed. Agent17 owns orbit coverage, agent12 owns193clique/common-neighbor obstructions plus7search cases. Own files `H3OrderTenAssemblyBody.lean`, `H3OrderTenBaseEdgesBody.lean`, `H3OrderTenOrbitCertificatesBody.lean`, `H3OrderTenExactWrapperBody.lean`, `H3OrderTenMasksBody.lean` assemble these interfaces. Full standalone structural receipt is pending the final clean pass; no solve claim yet.

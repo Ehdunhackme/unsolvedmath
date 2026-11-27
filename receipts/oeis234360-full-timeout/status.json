@@ -1,0 +1,10 @@
+{
+  "counted": false,
+  "run": 46078555259,
+  "result": "Rejected: timeout over30minutes",
+  "last_numeric_declaration_seen": "ok217",
+  "remaining_gap": "Full7587-case disproof not verified; no unchanged rerun planned",
+  "lease_status": "released too_hard",
+  "desk_note": 60124,
+  "preserved_local_result": "k23 composite-expression case passed with full soundness and allowed axioms; not a complete target"
+}

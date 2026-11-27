@@ -1,0 +1,9 @@
+{
+  "counted": false,
+  "reason": "Competing complete source existed before our full public source; exact checker accepted prior PR13482. Our independently verified generic helpers are retained separately.",
+  "prior_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/13482",
+  "prior_commit": "ebfdc66117f52c6cdee3e2ca0721a715d9dc7720",
+  "run": 46079013555,
+  "lease_released": "6205fe1d-fab6-40a3-af1b-edf6acfb09c1",
+  "desk_note": 58800
+}

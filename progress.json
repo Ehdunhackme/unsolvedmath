@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T23:12:56.784248+00:00",
+  "updated_utc": "2026-11-27T23:22:20.661220+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 5,
   "agents_created": 20,
@@ -75,7 +75,7 @@
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
       "status": "exact_component_verified",
-      "note": "Upper eight-vertex H1 passed officialrun46076051287 and transitiveaxiom audit. Fourth counted component; later competingPR12188 documented, no first-solverclaim. Continuing H3 helpers."
+      "note": "Order10 twoHoGhost triangle-free/mask/commonneighbor bounds and serialDFSassembly pass. Seven residualcases require fullnumericverification."
     },
     {
       "agent": "problem13",
@@ -85,9 +85,9 @@
     },
     {
       "agent": "problem14",
-      "target": "OeisA234360.conjecture_3",
-      "status": "exact_candidate_official_audit_pending",
-      "note": "Prior incomplete PR3802 witnesses retained and credited; sequential kernel evaluation change, missing k23 verified locally. Full target not yet verified. Also drafting independent-set helper for lower1182."
+      "target": "Order10 exact bound assembly",
+      "status": "active",
+      "note": "OEIS fullcandidate timedout and lease released; constructing exact order10 structuralbridge using verified allocation normalization."
     },
     {
       "agent": "problem15",
@@ -105,7 +105,7 @@
       "agent": "problem17",
       "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
       "status": "graph_certificate_bridge_development",
-      "note": "Generic orbit and clique-intersection helpers plus exact12-clique host certificate are Lean-verified. Working on packed orbit coverage; H3 still incomplete."
+      "note": "Order10 literal-route coverage: firstclass passes, remainingtwo pending. Decoded permutations and graphtransport verified."
     },
     {
       "agent": "problem18",
@@ -143,16 +143,16 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "Exact natural upperH3 reduction into orders10/11/12; order10 proof assembly prioritized. LowerH2 lease released with verified helper note58800; prior fullproof audit still running.",
+  "root_current_target": "UpperH3 split by graph order; order10 proof assembly prioritized. LowerH2 prior PR13482 accepted, excluded, lease released. Shared Mathlib runtime restored and smoke-tested.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [
+  "official_checks_active": [],
+  "submitted_reductions": [
     {
-      "problem": "OeisA234360.conjecture_3",
-      "run": 46078555259
-    },
-    {
-      "problem": "prior lower1182 H2 PR13482 audit",
-      "run": 46079013555
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
+      "pr": 14217,
+      "status": "exact_checker_passed_upstream_pending",
+      "counted": false
     }
-  ]
+  ],
+  "oeis234360_status": "Fullcandidate rejected at30-minute limit; uncounted, receipt preserved, lease released note60124."
 }

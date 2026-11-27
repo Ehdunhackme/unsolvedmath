@@ -1,0 +1,23 @@
+{
+  "problem": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
+  "checker_repository": "https://github.com/GuillaumeBAUD-coder/open-math-agents",
+  "checker_commit": "ce7379457a81e8110c49a50f8113cd519f1227ba",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources_sha256": {
+    "tools/check.sh": "0eeca2d8a3e806c8b319362016b73d35bf916f3f17a9852483f1b25ba2843037",
+    "tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "data/extra.json": "e2f5ce4f15d46e0fbc441b7d07209eb30f823937271e1b5d1d270a1e6dfe4ea6",
+    "data/extra2.json": "ea45c5801cc49213881fffd8b3efe19c3620ae7d454a2750629463c5d9e51744",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.lean": "c059bc2c11f830291c214b8e85d9da3a6b1a27d5bb3eda228f1c53f2f9b27635",
+    "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.lean": "34bf252ad72d4bbf54f5a235b1faa903bd137eeee40044544bf42ed897ccd5fc",
+    "reductions/Erdos1182.erdos_1182.variants.small_values.R1.lean": "6e789a9f4782dcd03ec52728aa265cd6792d47d943344dac8a79ec25d7922a3a"
+  },
+  "submission_sha256": "229497c3911a738dc5690ca43a84c2c32ab5b15568a872f563fc572a86e8fe1b",
+  "repository_commit": "d8486383c2c556976cbc7e7cb62979735c870597",
+  "external_source_url": null,
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46081259050"
+}

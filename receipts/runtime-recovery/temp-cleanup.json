@@ -1,0 +1,13 @@
+{
+  "removed_incomplete_clone_tempfiles": [
+    {
+      "name": "tmp_rev_1H52Ut",
+      "bytes": 3073292
+    },
+    {
+      "name": "tmp_idx_KOVwt2",
+      "bytes": 21513752
+    }
+  ],
+  "freed_bytes": 24587044
+}

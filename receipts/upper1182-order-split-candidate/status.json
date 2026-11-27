@@ -1,7 +1,10 @@
 {
   "scope": "Exact reduction into the independent orders10,11,12; no solution counted",
   "lint": "passed with unmodified checker atce7379457a81e8110c49a50f8113cd519f1227ba",
-  "local_compilation": "not completed; shared-runtime repair underway after Lake ownership issue",
+  "local_compilation": "Unfinished locally; hosted exact checker subsequently accepted.",
   "registration": "Desk next HTTP404 despite problem details solved=false; no lease held",
-  "updated_utc": "2026-11-27T23:12:56.743033+00:00"
+  "updated_utc": "2026-11-27T23:12:56.743033+00:00",
+  "official_run": 46081259050,
+  "upstream_pr": 14217,
+  "status": "verified_reduction_uncounted"
 }

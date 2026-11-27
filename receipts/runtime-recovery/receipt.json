@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-27T23:16:30.817628+00:00",
+  "incident": "Running the local exact-check staging as root caused Lake ownership/remote detection to replace the Mathlib checkout. The process was stopped.",
+  "recovery": "Restored the exact pinned Mathlib checkout as the runtime owner dunli; reused8297 local cached files and downloaded19 missing cache files. No second runtime was installed.",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "cache_restore_exit": 0,
+  "smoke_exit": 0,
+  "smoke_source_sha256": "78550f4b2aae09ab0d12a182390a9399e252b9f138cf3f982b8b12f2da434fab",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "prevention": "Use the normal with-memory-limit.sh wrapper, which runs Lean/Lake as dunli. The temporary root wrapper was removed. Proof sources were preserved."
+}

@@ -22,6 +22,10 @@ The independent Erdős423 transfer proof also passes the exact checker ([receipt
 
 The independent Erdős692 divisor-density proof also passed the exact kernel and axiom audit ([receipt](receipts/erdos692-independent-official/verdict.json)). A competing submission appeared while it was in development and was also verified ([prior-proof receipt](receipts/prior-692-official/verdict.json)); our proof is retained with attribution and excluded from the ten.
 
+The lower seven/eight-vertex graph target is also excluded: the earlier complete PR13482 passed the [exact audit](receipts/prior-lower1182-h2-official/verdict.json). Our [verified generic helpers](experiments/lower1182) remain available separately. The remaining upper-bound target has an exact verified split into its natural order-10, order-11, and order-12 components ([PR14217](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217), [audit](receipts/upper1182-order-split-official/verdict.json)); the reduction itself is not counted.
+
+The complete OEIS A234360 candidate exceeded the official30-minute limit and is [unverified](receipts/oeis234360-full-timeout/verdict.json). Its local arithmetic samples do not count as a full result.
+
 Twenty distinct subagents have been launched in batches. This session permits three active subagents at once. The current workers are improving graph certificates and proving the symmetry arguments needed to compress them; all share one local Lean installation on D:. [Native graph-search receipts](experiments/erdos1182-h3) are retained separately from verified proofs. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
 
 ## What counts as a result

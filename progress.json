@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-11-27T20:15:18.298503+00:00",
+  "updated_utc": "2026-11-27T20:21:10.492880+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
-  "agents_created": 17,
+  "agents_created": 20,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
@@ -98,14 +98,32 @@
     {
       "agent": "problem16",
       "target": "new published component selection",
-      "status": "active_research",
-      "note": "697 exact target has upstream forbidden-axiom dependency;60 two-copies appears open despite known label. Selecting another valid target."
+      "status": "no_result",
+      "note": "697 excluded for upstream axiom dependency;60 appears open;517 exact sharp finite-root bound still needs substantial machinery."
     },
     {
       "agent": "problem17",
       "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
       "status": "active_research",
       "note": "Developing a smaller kernel-checkable certificate from the completed native finite search."
+    },
+    {
+      "agent": "problem18",
+      "target": "Erdos723 projective-plane finite obstruction",
+      "status": "no_result",
+      "note": "Mapped target to known551.5GB SAT certificate case; selected a smaller necessary matching model, which is satisfiable. No large download."
+    },
+    {
+      "agent": "problem19",
+      "target": "Arxiv.2607.08366.min_modulus.R1.H2",
+      "status": "active_research",
+      "note": "Investigating balanced parity classes and subset-sum injection."
+    },
+    {
+      "agent": "problem20",
+      "target": "Erdos151.erdos_151.variants.cliqueFree_four.R1.H1.R1.H1.R1.H2",
+      "status": "active_research",
+      "note": "Investigating triangle-free28-vertex independent-set bound and existing partial reductions."
     }
   ],
   "target_verified_results": 10,

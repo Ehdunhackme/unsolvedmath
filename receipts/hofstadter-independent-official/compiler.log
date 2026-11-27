@@ -1,0 +1,8 @@
+OMASubmission_2763.lean:76:52: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.card_Icc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

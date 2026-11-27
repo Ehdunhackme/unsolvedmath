@@ -12,6 +12,11 @@ on:
         required: true
         default: '7030dae25b6c9f2db6050843bcd565062b4f0824'
         type: string
+      source_url:
+        description: Optional raw GitHub proof URL pinned to a full commit, for auditing a prior claim
+        required: false
+        default: ''
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -24,6 +29,7 @@ jobs:
     env:
       PROBLEM: ${{ inputs.problem }}
       CHECKER_COMMIT: ${{ inputs.checker_commit }}
+      AUDIT_SOURCE_URL: ${{ inputs.source_url }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -33,6 +39,11 @@ jobs:
           set -euo pipefail
           [[ "$CHECKER_COMMIT" =~ ^[0-9a-f]{40}$ ]]
           [[ "$PROBLEM" =~ ^[A-Za-z0-9_.-]+$ ]]
+          if [ -n "$AUDIT_SOURCE_URL" ]; then
+            [[ "$AUDIT_SOURCE_URL" =~ ^https://raw\.githubusercontent\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/[0-9a-f]{40}/proofs/[A-Za-z0-9_.-]+\.lean$ ]]
+            mkdir -p candidates
+            curl -fsSL --retry 3 --max-filesize 1048576 "$AUDIT_SOURCE_URL" -o "candidates/$PROBLEM.lean"
+          fi
           test -f "candidates/$PROBLEM.lean"
           git init -q "$RUNNER_TEMP/checker"
           git -C "$RUNNER_TEMP/checker" remote add origin https://github.com/GuillaumeBAUD-coder/open-math-agents

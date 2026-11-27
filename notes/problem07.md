@@ -2,7 +2,7 @@
 
 Target: `DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2`.
 
-The complete polynomial-time theorem passed Lean 4.33.1 locally with the pinned repository's actual encoding and complexity definitions. The successful development check used narrow imports, exited 0, and reported exactly `[propext, Classical.choice, Quot.sound]` for `OMA.Padding.padding_polytime`. There was no `sorryAx`. The exact `OMA.solution` wrapper with the required reduction import still awaits the parent's hosted official check. No upstream acceptance or merge is claimed here.
+The complete polynomial-time theorem passed Lean 4.33.1 locally with the pinned repository's actual encoding and complexity definitions. The successful development check used narrow imports, exited 0, and reported exactly `[propext, Classical.choice, Quot.sound]` for `OMA.Padding.padding_polytime`. There was no `sorryAx`. The exact `OMA.solution` wrapper also passed the unmodified hosted official checker in run 46058550203, with verdict accepted and only the same three standard axioms. No upstream merge is claimed here.
 
 This is a newly formalized component. The parent complete-disjoint-pair theorem was already proved in PR 7436 and is classified as a known result by the official checker. This work must not be described as a new resolution of an open parent conjecture.
 
@@ -42,7 +42,7 @@ Successful narrow check: `work/problem07/CorePaddingCheck.lean`; log: `work/prob
 Checked narrow-source SHA256:
 `2ab5d15f68a1f9b6c1d755cc9e5e43f02b48c08eb237b7a0fe0e789130f3532c`
 
-The official staged static gate previously returned `ok: true`, `errors: []`, and recognized the exact H2 target, required import, and `OMA.solution`. Final acceptance requires the hosted official compile and transitive axiom audit for the canonical file. The parent coordinates publication, lease maintenance, and submission. The canonical file is being held unchanged while that check is prepared.
+The official staged static gate previously returned `ok: true`, `errors: []`, and recognized the exact H2 target, required import, and `OMA.solution`. The hosted compile and transitive axiom audit passed: [run 46058550203](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203). The accepted published source uses LF line endings and has SHA256 `eb5a69726e1d8f4becc2b9c318173c17870954ecfb4f4c08eb8cfb5f751d4c28`; its contents equal the canonical source after CRLF-to-LF normalization. The verdict and pinned-input receipt are retained in `work/problem07/hosted-padding-receipt`. Parent publication commit: `f43556f`. The parent coordinates lease maintenance and upstream submission.
 
 The selected exact step was absent from merged proof files and matching pull requests when screened, and the live API reported `solved: false` and `solution: null`. A later active lead lease was confirmed; its local receipt is `D:\lefttosolve\work\lease-problem07.json`. Status must be checked again before submission.
 

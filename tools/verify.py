@@ -83,6 +83,7 @@ manifest = {
     'sources_sha256': copied,
     'submission_sha256': digest(submission),
     'repository_commit': os.environ.get('GITHUB_SHA'),
+    'external_source_url': os.environ.get('AUDIT_SOURCE_URL') or None,
     'run_url': 'https://github.com/' + os.environ.get('GITHUB_REPOSITORY', '') + '/actions/runs/' + os.environ.get('GITHUB_RUN_ID', ''),
 }
 (out / 'inputs.json').write_text(json.dumps(manifest, indent=2) + '\n')

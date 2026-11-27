@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-11-27T19:49:16.634042+00:00",
+  "updated_utc": "2026-11-27T19:54:50.610144+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 2,
-  "agents_created": 11,
+  "agents_created": 13,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
@@ -70,6 +70,18 @@
       "target": "candidate selection: finite combinatorics/additive algebra",
       "status": "screening",
       "note": "Additional user-requested agent; batches constrained to three concurrent subagents."
+    },
+    {
+      "agent": "problem12",
+      "target": "elementary finite algebra/number theory selection",
+      "status": "screening",
+      "note": "Prior-claim and finite-obstruction audit before proof work."
+    },
+    {
+      "agent": "problem13",
+      "target": "audit prior proof claims",
+      "status": "auditing",
+      "note": "Verify whether earlier claimed proofs actually pass; queued CI alone is not grounds for reopening."
     }
   ],
   "target_verified_results": 10,

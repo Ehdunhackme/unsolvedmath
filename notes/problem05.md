@@ -77,3 +77,22 @@ Selected exact published component `Erdos423.erdos_423.variants.upper_bound.R1.H
 A complete first Lean draft is saved as `work/problem05/HofstadterTransfer.lean`, with the mathematical plan in `HofstadterTransferPlan.md`. It uses the greedy sequence's minimality to show all consecutive block sums occur, finite counting to get `a(n) ≤ m*a(m)`, and strong induction with `m=floor(n^(p/(p+1)))` to transfer the assumed counting exponent to the requested growth bound. The underlying result is Tang's known transfer argument, arXiv:2603.09939; this is a formalization attempt, not a new proof of the open Erdős 423 conjecture.
 
 Status: not yet compiled; waiting for the coordinator's shared compiler slot. No completed-result count has been added.
+
+
+### Hofstadter transfer: narrow Lean audit accepted
+
+Exact published target: `Erdos423.erdos_423.variants.upper_bound.R1.H2`, merged reduction PR9171. `HofstadterTransferAudit-check2.log` records exit 0 and only `propext`, `Classical.choice`, `Quot.sound` for `UnsolvedMath.HofstadterTransfer.transfer`. The audit uses exact upstream definitions plus three proved sequence API lemmas; the submission wrapper imports the original reduction and proves `OMA.solution` directly. The exact official wrapper is pending the parent checker; do not count site acceptance yet.
+
+The proof enumerates every consecutive block sum as a sequence term, converts distinct-sum counts into a recurrence, chooses a floor-power index, and closes the growth estimate by strong induction. Tang (arXiv:2603.09939) supplies the counting-to-growth mathematics; epsilon slack permits the shorter induction argument here. This is a component of a known upper bound, not a solution of the open Erdős423 conjecture.
+
+The exact API and brief remained 404, so no lease is held. Parent handles registration retry and official publication. Prior PR9171 comments contain only the accepted reduction, not a proof of H2; fresh whole-repo/PR screening found no prior proof.
+
+
+### Hofstadter transfer: refreshed eligibility excludes count
+
+A new broad PR refresh found exact [PR10785](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10785), opened 2026-11-27T19:26:14Z by minimumnz (Antigravity/Gemini), reporting a full 269-line exact H2 proof and successful local OMA kernel check. Hosted CI was still queued. This exact PR was absent from the earlier search result but must now exclude our independent proof from the unresolved-result count. The mathematical approach is the same natural block enumeration/counting/strong-induction transfer. Metadata is saved at work/problem05/Erdos423-pr10785.json. Our checked proof remains useful independently verified progress, but is not a new counted component. Parent was notified immediately.
+
+
+### Focused OEIS135508 reassessment
+
+The qualitative prime-introduction helper remains uncompiled and cannot close either cubic introduction R2.H1 or balanced-semiprime R2.H2 without an additional uniform quantitative argument. All164 primes5<=q<=1000 introduced by index30,000 entered at prime indices in a lightweight exact-integer experiment. This does not establish any bound. The finite q<=1e6 witness theorem is already proved in PR1800. See work/problem05/PrimeIntroductionResearch.md; no additional result is counted.

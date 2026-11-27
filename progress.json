@@ -1,8 +1,8 @@
 {
-  "updated_utc": "2026-11-27T20:14:12.769757+00:00",
+  "updated_utc": "2026-11-27T20:15:18.298503+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
-  "agents_created": 16,
+  "agents_created": 17,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
@@ -75,7 +75,7 @@
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
       "status": "exact_candidate_pending_hosted_audit",
-      "note": "Structural proof and exact wrapper validated with finite certificates as parameters. Two numerical kernel certificates await complete official audit."
+      "note": "Exact candidate queued for official hosted audit46062250358; finite kernel certificates pending."
     },
     {
       "agent": "problem13",
@@ -86,8 +86,8 @@
     {
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "finite_certificate_development",
-      "note": "Nine-vertex bound: separating degree and triangle invariants found; structural Lean proof and finite certificate construction underway."
+      "status": "exact_candidate_pending_hosted_audit",
+      "note": "Structural proof and exact wrapper pass Lean with three finite certificates as parameters. Complete candidate ready for official hosted audit."
     },
     {
       "agent": "problem15",
@@ -100,6 +100,12 @@
       "target": "new published component selection",
       "status": "active_research",
       "note": "697 exact target has upstream forbidden-axiom dependency;60 two-copies appears open despite known label. Selecting another valid target."
+    },
+    {
+      "agent": "problem17",
+      "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
+      "status": "active_research",
+      "note": "Developing a smaller kernel-checkable certificate from the completed native finite search."
     }
   ],
   "target_verified_results": 10,

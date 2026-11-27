@@ -82,3 +82,17 @@ The native core result therefore cannot be counted or submitted as a finished th
 For a real certificate test, `encode_rup_data.py` extracts only the 42,725 initial clauses used by the core proof and consistently renames its 30,160 variables and all clause references. It emits 46,198 additions as packed natural-number data (~4.8 MB). The first validation load timed out at 60 s before a result. An independent native checker validated all steps in 2.68 seconds, but that is not a Lean theorem. The official 512 KiB source cap makes this generated file ineligible, so the bulky generated copy was removed with its hash retained. This remains a SAT checker experiment, not a proof of H1 or its mathematical encoding.
 
 Completed or superseded large experiments have reproducibility/hash receipts. `space-cleanup-receipt.json` records removal of nine generated files totaling 42.3 MB; retained artifacts were 32.9 MB immediately afterward. The parent controls the shared Lean compiler slot and final publication.
+
+## Packed colored-orbit bridge (active draft)
+
+- Existing root-generated parent packets remain unchanged (389,106 bytes across18 allocation forms); all original97,851 stored witnesses already had independent native replay.
+- New draft files: `ListEncodedOrbit.lean`, `EncodedCoverageBody.lean`, `PackedOrbitDecoder.lean`, `NumericPermutations.lean`, and `DeletionRows.lean`. Assembly scripts produce standalone structural/pilot sources without new dependencies.
+- Generic design: verify actual generator permutations and edge-action tables once; then, for every missing edge, expand its stored twin-pruned witness to at most two within-color swaps followed by a palette permutation. Compare its transformed short deletion list with the decoded target list. The mathematical soundness theorem does not assume correctness of combinadic decoding, binary target lookup, factoradic decoding, or twin normalization.
+- Native small-allocation test `check-small-expanded-normalization.py` checked211 raw extensions of N10_A03304, using45 compressed witnesses and39 generators. This is only an algorithm sanity check, not Lean verification.
+- First structural Lean pass exposed one missing identity-map proof and two reserved decoder identifiers; these were corrected offline. The larger real-vertex-permutation bridge and row bridge are drafted but await the shared compiler after the priority full H2 audit. No new completed theorem or countable component is claimed from these drafts.
+
+### Generic packed-orbit soundness now verified
+
+`VerifiedOrbitBridge.lean` is the frozen successful standalone source (37,869 bytes; SHA25610ce220291df5e1b9f6d73a54b7ba7a000815d8ebc41c036738a687019174797). Lean completed with exit0 in4.8536 seconds. Its actual log is `VerifiedOrbitBridge.log`; receipt is `VerifiedOrbitBridge.verification.json`. Key theorems `ListEncodedOrbit.checked_coverage`, `NumericPermutations.checked_vertex_orbit_coverage`, and `NumericPermutations.deleted_graph_row` have only propext, Classical.choice, and Quot.sound.
+
+The first real packed numerical pilot remains unverified: kernel `decide` stopped at a reduction blockage, while the first full parent reduced to true under `#reduce`. A suspected source is the library merge sort's well-founded recursion; the next draft replaces it with structural insertion sort. No numerical orbit coverage or new component solve is claimed yet. The successful generic source/log are frozen separately from evolving drafts.

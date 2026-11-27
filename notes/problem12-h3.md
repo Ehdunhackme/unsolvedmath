@@ -45,3 +45,12 @@ Compiled executables, the downloaded frontend JavaScript, temporary SAT files an
 All data validations here are native reproducibility checks. A Python pass checked every selected n11/n12 host for symmetry, looplessness and triangle-freeness and generated the published mask encoding. These checks do not replace Lean.
 
 Directly replaying70million deletion leaves is impractical with the current generic kernel checker. A proof-producing SAT pilot is being developed for a fixed C5 part allocation, with Boolean dense-edge variables and injective-map matrices into the blocking host complements. The hardest n12 allocation(5,0,5,0,2) has56allowed edges and would require at least50present edges. A verified generic RUP soundness checker exists in agent17's work, but the exact graph-to-CNF soundness bridge and finite certificates are not yet complete.
+
+
+### Generic nonembedding checker (latest development)
+
+`work/problem12/h3/EmbeddingDFS.lean` now proves soundness of both a finite-set search and a bare Boolean/Nat-domain search: a false result rules out every injective adjacency-preserving map. The Boolean search includes two necessary assignment conditions, nonempty domains and enough vertices in the union of all domains. These generic theorems passed Lean in 2.58 seconds with only `propext`, `Classical.choice`, and `Quot.sound`.
+
+The first genuinely remaining order12/order23 pilot (native census index2216; noK8 and no forbiddenK7pair intersection) needs3838nodes with the proved pruning, versus603286 with basic fixed-order propagation. The concrete kernel computation did not finish within a60-second bound, so it is not a verified nonembedding certificate. `embedding-verification-receipt.json` records this distinction. A CPS evaluator that forces Nat domains before recursion is drafted separately in `EmbeddingForced.lean`, pending a shared compiler slot.
+
+Additional native-only neighborhood-capacity pruning reduces the same case to350nodes. Checking that each tentative image has enough distinct remaining neighbor-domain vertices is another necessary condition and can reuse the injective-image cardinality argument. Native experiments on the other supplied pilots are in `embedding-pruning-native.json` and `embedding-head-pruning-native.json`. These experiments do not establish H3 in Lean.

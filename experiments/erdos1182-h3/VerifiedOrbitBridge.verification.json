@@ -1,0 +1,33 @@
+{
+  "status": "Lean verified generic orbit coverage and exact deletion-row bridge; uncounted helpers",
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\VerifiedOrbitBridge.lean",
+  "source_sha256": "10ce220291df5e1b9f6d73a54b7ba7a000815d8ebc41c036738a687019174797",
+  "source_bytes": 37869,
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "exit_code": 0,
+  "wall_seconds": 4.8535826,
+  "successful_tool_chunk": "97344d",
+  "compiled_source_identical_copy": "Original successful OrbitBridgeStructural.lean bytes were copied to VerifiedOrbitBridge.lean before further draft edits.",
+  "output_file": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\VerifiedOrbitBridge.log",
+  "axioms": {
+    "ListEncodedOrbit.checked_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NumericPermutations.checked_vertex_orbit_coverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "NumericPermutations.deleted_graph_row": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "numerical_status": "Generic bridge only. Small packed numerical check has not passed; initial attempt stopped at a reduction blockage.",
+  "publication_source_lf_sha256": "0708e33354722aa7b92029551d30faefc958a03d4c15954deb2f5347c5f0578e",
+  "counted_for_ten": false,
+  "scope": "Verified helper only; exact H3 remains incomplete."
+}

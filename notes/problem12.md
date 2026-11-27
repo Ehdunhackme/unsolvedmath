@@ -93,3 +93,8 @@ Files to hand off:
 Candidate raw SHA256:d95a33320de9a0ea4e45cb257e92204aec6d06f2521207c36278e0e5b2d52c49. LF SHA256:1633b2f040cc1603991facfafa03b526037ff7279b4040a706ce63b6fb06411d. Full-success log SHA256:24488c2636ea259fd641181b878897ae515e4c097ce164ee45fbb33251ca0345.
 
 The local compiler slot was explicitly released to agent17, then agent14. No commit, push or PR submission was performed by this agent. H3 remains native discovery only; this completed proof is H1 alone.
+
+
+### Full-import qualification repair
+
+The official full-output diagnostic isolated one error: `map_sdiff` became ambiguous between `Finset.map_sdiff` and `CoheytingHomClass.map_sdiff` under the full Mathlib import. The candidate and matching audit now qualify the intended theorem as `Finset.map_sdiff`. This is the only source change (7 added bytes); all finite data and numerical proofs are unchanged. `h1-import-fix-receipt.json` records exact before/after hashes. The pre-fix source corresponding to the successful 658.27-second local run is preserved separately. Official lint passes; the corrected official audit is pending.

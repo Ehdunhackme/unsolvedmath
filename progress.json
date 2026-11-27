@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-11-27T22:21:40.694857+00:00",
+  "updated_utc": "2026-11-27T22:32:52.347272+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 3,
+  "verified_component_steps": 4,
   "agents_created": 20,
   "concurrent_subagent_limit": 3,
   "assignments": [
@@ -74,8 +74,8 @@
     {
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
-      "status": "official_import_fix_recheck",
-      "note": "Exact audit located a single ambiguous map_sdiff name. Qualified Finset.map_sdiff; all numerical certificates unchanged. Official recheck pending; not counted."
+      "status": "exact_component_verified",
+      "note": "Upper eight-vertex H1 passed officialrun46076051287 and transitiveaxiom audit. Fourth counted component; later competingPR12188 documented, no first-solverclaim. Continuing H3 helpers."
     },
     {
       "agent": "problem13",
@@ -86,8 +86,8 @@
     {
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "official_compact_audit_repair",
-      "note": "OfficialH2 run46071357845 rejected:96 baseDomain certificates lacked explicit unfolding. Minimal fix isolated successfully; full closed recheck pending. H3 allocation helper passed separately."
+      "status": "new_target_scout",
+      "note": "H3 allocation normalization and axiom audit passed. Local H2 full audit interrupted due swap at734s; hosted full audit46076206844 active. Screening a new component."
     },
     {
       "agent": "problem15",
@@ -128,7 +128,7 @@
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 3,
+  "eligible_lean_verified_results": 4,
   "site_accepted_results": 0,
   "requested_subagents": 20,
   "upstream_submissions": [
@@ -143,6 +143,12 @@
       "status": "open_checker_pending"
     }
   ],
-  "root_current_target": "Erdos692.erdos_692.variants.cambie_local_maxima.R1.H2",
-  "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten."
+  "root_current_target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H2",
+  "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
+  "official_checks_active": [
+    {
+      "problem": "upper1182 H2",
+      "run": 46076206844
+    }
+  ]
 }

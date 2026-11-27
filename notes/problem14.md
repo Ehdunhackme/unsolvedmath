@@ -32,3 +32,75 @@ Source provenance and exact hashes:
 Novelty audit: live GitHub search for 1182 returned no exact H2 proof. The nearest ancestor submissions are reductions #4963, #5999, and #8675, each accepted as a reduction, with no comments claiming a proof of this leaf. PR #8244 is an earlier unmerged reduction. Bodies/comments/reviews are saved in `work/problem14/erdos1182-prs.json` and `pr-*.json`. Exact problem `agent.txt` and `/api/problems/<id>` each returned HTTP404, so no desk notes were available. This audit does not itself establish acceptance or solve status.
 
 Earlier screening did not yield a candidate. In particular Erdős207.R1.H2 appears false for large vector-space Steiner triple systems, but a disproof would not count toward the user's requested true unresolved component solves, so it was not pursued. OEIS153330.H1, OEIS110475.H2, and Erdős1210 reciprocal-sum H1 had prior proofs and were excluded.
+
+## Performance follow-up
+
+The original hosted run remained inconclusive; root reported that a later optimized hosted run (`46066031739`) received a runner shutdown signal and exit143 after 3m57 of compilation. This was an infrastructure interruption, not a kernel rejection or acceptance.
+
+`OptimizedSubmission.lean` was handed to root as a separate candidate. It combines:
+
+- `inducedEdges S B := S.sym2.filter (fun e => e ∈ B.edgeSet)`, with a proved equality to the original intersection expression;
+- explicit 17-bit row masks, with kernel-checked symmetry, looplessness, and equality to all three original host complements;
+- cached base neighbor sets and triangle pairs;
+- agent12's verified endpoint-based test for whether a deleted edge destroys a cached triangle;
+- a generic graph-equality transport lemma that explicitly handles the two adjacency decision instances.
+
+`OptimizedParams.lean`, including exact target conversion and all bridges but retaining the three numerical certificates as hypotheses, passed in 13.1009 seconds. The handed-off `OptimizedSubmission.lean` remains unchanged during further experiments.
+
+Measured local checks (all bounded, all `decide +kernel` where numerical):
+
+| Check | Result |
+| --- | --- |
+| 220-subset edge-cardinality scan, original edgeFinset intersection | No passing result within 60-second cap |
+| Same scan, direct edgeSet filter | Passed, 12.9763 seconds total |
+| Same scan, direct filter plus row masks and row-equivalence proofs | Passed, 5.2325 seconds total |
+| 29-candidate optimized deletion chunk | Passed, 20.9185 seconds total |
+| Same 29 candidates with verified explicit literal triangle cache | Passed, 18.2848 seconds total |
+| Strict Nat forcing before spectrum membership | Passed, 21.2191 seconds total; not an improvement |
+| Compact bit-cache baseline, including literal-cache verification | Passed, 5.9442 seconds total |
+| Compact pair-bit-cache 29-candidate check | Timed out at 40.2217 seconds |
+| Precomputed full-triangle bit-cache 29-candidate check | Timed out at 30.1729 seconds |
+
+The bit representation was therefore not selected for the full source. `BinaryBridge.lean` itself nevertheless passed in 2.8746 seconds: it proves the Finset-to-Nat encoding and its exact signature equality, and also supplies a useful independent `degree_delete_fast` lemma (subtract the count of removed incident edges).
+
+Current alternative under investigation is to classify the eight-edge complements of the 28-edge candidates. Python enumeration in `complement-invariants.py` shows that the triple consisting of the sum of cubed degrees, the sum of squared neighbor-degree sums, and the total vertex-triangle incidence count separates the three host families. The spectra have 48, 135, and 172 distinct triples. `SparseBridge.lean` drafts generic complement transport, map invariance of the new statistics, and sparse edge-list neighbor enumeration. These new sparse lemmas and the numerical sample must still be compiled before they are treated as verified.
+
+Two other screening scripts (`cheap-invariants.py`, `walk-invariants.py`) showed that degree and edge-degree statistics alone do not separate all hosts. Their full intersections contain seven and three signatures respectively, so they cannot replace the triangle-sensitive invariant without an additional condition.
+
+## Symmetry certificate follow-up
+
+Sparse invariants and sparse-neighbor enumeration now kernel-check. `SparseBenchBase.lean` passed in 2.8356 seconds and the 29-extension `BenchSparseFast.lean` passed in 7.3683 seconds. The generic ambient-base transport and extension-orbit transport in `OrbitBridge.lean` passed in 4.02 seconds. The readable `OrbitPilot.lean` then passed all fourteen literal signature equalities, eight automorphisms, coverage of twenty-nine extensions, and consumption of the resulting certificate (approximately 10–12 seconds total).
+
+Native isomorphism enumeration, which supplies proposals rather than trusted proof, reduced 1,536 qualifying induced host subsets to 63 base types. The base types have 11,585 extensions before using their automorphisms and 1,360 extension orbits afterward (79, 868, and 413 for the three hosts). The original checker considered 66,244 extensions. `base-isomorphisms-extended.json` and `extension-orbits.json` store all witnesses; no canonicalization algorithm enters the Lean trusted base.
+
+`CompactSubmission.lean` is a separate generated draft, currently 498,538 bytes, under the site's 524,288-byte limit. Its complete data uses factoradic codes decoded as compositions of swaps, colex ranks of sets of at most three extra edges, packed chunks of lookup indices, explicit signature equalities, and 96 partitioned base-coverage checks. Every omitted case is justified by kernel-checked vertex/edge-map equalities. Lookup-key injectivity is not assumed or needed. All closed numerical declarations are proof-valued `def`s to avoid asynchronous theorem elaboration. Scoped recursion/heartbeat options are used only where needed; no custom tactics or linter options remain.
+
+Root reports that the exact compact draft passes the official lint-only checker. The newly compacted encoding, exact sparse wrapper, and complete numeric audit are still pending local Lean checks. Therefore this remains an uncounted candidate, not a completed solve. Earlier handed-off `Submission.lean` and `OptimizedSubmission.lean` were not modified. `generate-compact-orbits.py` regenerates only the new compact files.
+
+Final compact handoff for the next official audit:
+
+- `CompactSubmission.lean`: 504,454 bytes, SHA256 `4bcebe4e67959646e6540c571510d0f1247862a9714a32ee6b39238269f80627`.
+- `CompactParams.lean`: passed exit0. This verifies all generic bridges, row-host equalities, the sparse-complement contradiction, and the exact published H2 wrapper, with the three finite host-classification statements retained as hypotheses.
+- `CompactOrbitPilot.lean`: passed exit0 in 21.87 seconds. This verifies one complete nontrivial class: fourteen literal sparse signatures, eight factoradic swap automorphisms, all twenty-nine extension-map cases through the packed colex lookup, and the final representative bound.
+- `compact-params-console.txt` and `compact-pilot-console.txt` preserve successful tool-console transcripts. Corresponding `*-result.json` files record commands, exit codes, input hashes, and tool chunk IDs; the logs were preserved without an additional compiler run.
+- `compact-handoff.json` records hashes of all four handoff files. Root was explicitly asked to treat the full solution as an uncounted candidate until the complete official numerical audit passes.
+
+An offline follow-up census in `complete-isomorphisms.json` found only 306 ordinary graph isomorphism classes among the 1,360 orbit representatives. This could reduce expensive signature computations further, but no such change was applied to the handed-off source: the currently validated format is being audited first.
+
+## Separate Erdős517 investigation during H2 audit
+
+Completed a primary-source and current-PR audit for `Erdos517.erdos_517.variants.fejer.R1.H1`. Full details are in `work/problem14/BiernackiRoute.md`. No exact prior H1 proof was found, but no complete new route was obtained either. The 1928 thesis's sharp induction needs global continuation of distinguished root branches through discriminant strata; the sharp all-roots Euler bound alone does not imply the reverse root count. A concrete one-tail argument follows from the strictly decreasing argument of P(z)/z^m outside mR/(m−p). Suitable logarithmic-derivative and circle-integral primitives exist in Mathlib, but the required multi-tail branch-selection theorem was not found. No compiler was used, no unsupported lemma was introduced, and this target is not counted.
+
+## H3 allocation normalization (kernel verified)
+
+`work/problem14/H3AllocationChecks.lean` passed a complete local Lean check (exit0,45.37seconds). The15987-byte file includes generic fiber-cardinality normalization, preservation of the complement graph under the normalization bijection, graph isomorphisms for all ten D5 symmetries, contiguous block labels using `finSigmaFinEquiv`, and the exact edge count `choose(sum a,2) - sum a_i*a_(i+1)`. It also proves the balanced hosts triangle-free and their capacities, and kernel-checks all three lists of3/7/8 allocation representatives. The resulting theorem maps any sufficiently dense embedded graph into one of the18 canonical finite graphs without enumerating vertex images. Remaining H3 work is the actual obstruction/coverage certificates; this is a verified bridge, not a completed H3 solve. Receipt `h3-allocation-receipt.json` records the source hash and log.
+
+## H2 first complete compact audit rejection
+
+Official run46071357845 rejected the compact candidate after13m50s with compilation errors. Its truncated compiler tail reports missing `Decidable (baseDomain ...)` for numeric partition certificates. The definition is an ordinary Prop definition without an instance; each of96 certificates invoked bare `decide +kernel` without unfolding it. Earlier CompactParams abstracted precisely these finite statements, and the nontrivial orbit pilot did not exercise this final branch. A separate minimal reproduction and all96-case branch regression are being prepared. The proposed patch only unfolds `baseDomain` before `decide +kernel`; the published candidate and earlier handoff files remain intact. The branch regression explicitly parameterizes the unrelated63 orbit-bound proofs, while retaining the actual vertices, edges, permutations, lookups, and all96 base-placement numerical checks. It must pass before a new full official audit is requested.
+
+The missing-instance reproduction failed as expected in4.43s, and unfolding `baseDomain` fixed it in4.30s. A parameterized branch regression hit the tactic's syntactic free-variable restriction; an explicit reflection pilot then reached its120s cap without a verdict. These attempts are not counted as verified certificates. Root requested a full closed audit instead of further harness development. `CompactFixedAudit.lean` contains all original closed numeric certificates with the96 unfold fixes and the exact copied H2 target; its helper/certificate prefix was mechanically compared with `CompactFixedSubmission.lean`. The source remains uncounted pending the full local and official results.
+
+The repaired full closed local H2 audit was interrupted by the coordinator with SIGTERM after 734.37 seconds (exit143), because resident memory near 3GiB plus more than 1GiB swap caused sustained cgroup throttling. It had reported no compiler errors and completed host0 plus host1 classes through N1_34; it was inside the large N1_35 class. This is neither a pass nor a proof failure. Full diagnostics are preserved in `compact-fixed-full.log`, and `compact-fixed-audit-receipt.json` records the interruption. The unchanged minimal repair is being checked by official run46076206844 on the larger runner. Its SHA256 remains `bfe4a79fdd3a0fc3a120f3cf95c8b30e4fa1bb2e3b4e154fce55bdae217aa61d`; removing the96 explicit unfolds reproduces the original candidate exactly.
+
+The separate `H3AxiomAudit.lean` pass completed successfully (exit0, 53.10 seconds). It prints the main normalization and classification theorem types and checks seven declarations: normalization into the allowed flat graphs, the exact edge formula, balanced-host triangle-freeness and capacities, and all three numerical allocation classifiers. Every printed axiom list is exactly `[propext, Classical.choice, Quot.sound]`. The source hash, declaration list, result, and log are in the updated `h3-allocation-receipt.json`. Compiler slot was released to agent17 after this pass. The H3 bridge is ready to reuse; full H3 orbit/nonembedding certificates remain separate work.

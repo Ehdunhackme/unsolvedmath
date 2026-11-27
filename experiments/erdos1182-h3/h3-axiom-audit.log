@@ -1,0 +1,78 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:26:8: warning: automatically included section variable(s) unused in theorem `Problem14.H3.fiberEquiv_color`:
+  [Fintype I]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:29:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.sum_fiberSize`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:33:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.fiberSize_le`:
+  [Fintype I]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:65:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.normalized_subgraph`:
+  [Fintype I]
+  [DecidableEq V]
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq V] [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:106:8: warning: automatically included section variable(s) unused in theorem `Problem14.H3.allocationEquiv_color`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:146:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.blowup_degree`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:333:0: warning: Definition `allocationCheck10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:337:0: warning: Definition `allocationCheck11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem14/H3AxiomAudit.lean:341:0: warning: Definition `allocationCheck12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Problem14.H3.normalize_to_allowed_flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.cycle5_canonical_edges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.balancedHost_triangleFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.balanced_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.allocationCheck10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.allocationCheck11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.allocationCheck12' depends on axioms: [propext, Classical.choice, Quot.sound]
+Problem14.H3.normalize_to_allowed_flat.{u_1, u_2} {V : Type u_1} {W : Type u_2} [Fintype V] [DecidableEq V] [Fintype W]
+  [DecidableEq W] (n q : ℕ) (hV : Fintype.card V = n) (color : W → Fin 5) (capacity : Fin 5 → ℕ)
+  (allowed : Finset (Fin 5 → Fin 6)) (hcapacity : ∀ (i : Fin 5), Problem14.H3.fiberSize color i ≤ capacity i)
+  (hcap : ∀ (i : Fin 5), capacity i ≤ 5) (hc : Problem14.H3.AllocationCheck n q capacity allowed) (f : V ↪ W)
+  (G : SimpleGraph V) [DecidableRel G.Adj]
+  (hG : G ≤ SimpleGraph.comap (⇑f) (SimpleGraph.comap color Problem14.H3.cycle5)ᶜ) (hcard : q ≤ G.edgeFinset.card) :
+  ∃ b ∈ allowed,
+    ∃ e, SimpleGraph.map (⇑e.toEmbedding) G ≤ Problem14.H3.flatCanonical Problem14.H3.cycle5 fun i => ↑(b i)
+Problem14.H3.allocationCheck_sound (n q : ℕ) (capacity : Fin 5 → ℕ) (allowed : Finset (Fin 5 → Fin 6))
+  (hcap : ∀ (i : Fin 5), capacity i ≤ 5) (hc : Problem14.H3.AllocationCheck n q capacity allowed) (a : Fin 5 → ℕ)
+  (hsum : ∑ i, a i = n) (hsize : ∀ (i : Fin 5), a i ≤ capacity i)
+  (hedge : q ≤ (Problem14.H3.canonical Problem14.H3.cycle5 a).edgeFinset.card) :
+  ∃ b ∈ allowed,
+    Nonempty
+      (Problem14.H3.canonical Problem14.H3.cycle5 a ≃g Problem14.H3.canonical Problem14.H3.cycle5 fun i => ↑(b i))
+Problem14.H3.cycle5_canonical_edges (a : Fin 5 → ℕ) :
+  (Problem14.H3.canonical Problem14.H3.cycle5 a).edgeFinset.card = (∑ i, a i).choose 2 - ∑ i, a i * a (i + 1)
+ELAPSED 53.10

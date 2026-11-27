@@ -1,0 +1,38 @@
+{
+  "source": "H3AllocationChecks.lean",
+  "sha256": "6734e0b43c5f8ab7065fafddf364dac9cc27c1590e839fe6b883ea376d8c288d",
+  "bytes": 15987,
+  "exit_code": 0,
+  "elapsed_seconds": 45.37,
+  "log": "h3-allocation-checks.log",
+  "scope": "Verified helper only; exact H3 remains incomplete.",
+  "full_h3_solution": false,
+  "axiom_audit": {
+    "source": "H3AxiomAudit.lean",
+    "sha256": "9365747758d2f77bffd79a3d00e297cb1099679bceeb208457c05b9481071dae",
+    "exit_code": 0,
+    "elapsed_seconds": 53.1,
+    "log": "h3-axiom-audit.log",
+    "declarations": [
+      "Problem14.H3.normalize_to_allowed_flat",
+      "Problem14.H3.cycle5_canonical_edges",
+      "Problem14.H3.balancedHost_triangleFree",
+      "Problem14.H3.balanced_capacity",
+      "Problem14.H3.allocationCheck10",
+      "Problem14.H3.allocationCheck11",
+      "Problem14.H3.allocationCheck12"
+    ],
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "printed_types": [
+      "Problem14.H3.normalize_to_allowed_flat",
+      "Problem14.H3.allocationCheck_sound",
+      "Problem14.H3.cycle5_canonical_edges"
+    ]
+  },
+  "publication_source_lf_sha256": "105a81f9ac3a4cb716357e3260b7106d6563b3d7b105563f2992d68542cfca66",
+  "counted_for_ten": false
+}

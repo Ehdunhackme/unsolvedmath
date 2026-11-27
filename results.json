@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T22:21:40.680348+00:00",
+  "updated_utc": "2026-11-27T22:32:52.347272+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -66,6 +66,28 @@
       "eligibility": "Reduction PR9109 explicitly left H2 open. Scoped source inspection found no exact or equivalent prior proof; exact-ID PR query refreshed after successful audit returned zero. Related stronger zeta bounds are separately attributed.",
       "counted_for_ten": true,
       "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872"
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
+      "classification": "independently completed published component formalization, unresolved when selected",
+      "mathematics": "Eight-vertex common-complement upper bound from Brandt-Brinkmann-Harmuth finite small values",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1.lean",
+      "receipt": "receipts/erdos1182-h1-official/verdict.json",
+      "source_sha256": "8e569941b753d9742f1d99babec5381cb244dd9434187ff904a9b2e50433c6ed",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checker_verdict": "accepted",
+      "site_accepted": false,
+      "lease": "Force-registration currently returns404; no upstream PR from this project.",
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076051287",
+      "eligibility": "No exact candidate existed when work began. Our complete public candidate appeared2026-11-27T20:14:12Z (d034a65), before the later independent PR12188 at21:12:18Z. The first candidate needed computational optimization and import repair; only the current exact official acceptance is counted. No first-solver or site-acceptance claim.",
+      "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12188",
+      "counted_for_ten": true
     }
   ],
   "independent_exact_proofs_excluded": [

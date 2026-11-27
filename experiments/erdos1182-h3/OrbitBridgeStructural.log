@@ -1,0 +1,18 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+'DeletionOrbit.coverage_up_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeletionOrbit.property_of_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DeletionOrbit.extension_via_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ListEncodedOrbit.runWord_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ListEncodedOrbit.checkParent_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ListEncodedOrbit.checked_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/OrbitBridgeStructural.lean:534:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/OrbitBridgeStructural.lean:558:0: warning: automatically included section variable(s) unused in theorem `DeletionOrbit.preservingAction_preserves`:
+  [DecidableEq Edge]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Edge] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'NumericPermutations.checked_vertex_orbit_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NumericPermutations.deleted_graph_row' depends on axioms: [propext, Classical.choice, Quot.sound]

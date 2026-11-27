@@ -376,7 +376,7 @@ lemma deleteWitness_sound {V : Type*} [Fintype V] [DecidableEq V]
   have hg : G.map w.action.perm =
       fromEdgeSet ((B \ w.point.removed : Finset (Sym2 V)) : Set (Sym2 V)) := by
     conv_lhs => rw [← fromEdgeSet_edgeSet (G.map w.action.perm), ← coe_edgeFinset]
-    rw [edgeFinset_map, he, map_sdiff, w.action.base, hR]
+    rw [edgeFinset_map, he, Finset.map_sdiff, w.action.base, hR]
   have hm := smallCliques_map_general G S w.action.perm 4
   rw [w.action.vertices] at hm
   have hg' := smallCliques_graph_eq S _ _ inferInstance inferInstance hg

@@ -1,0 +1,50 @@
+{
+  "reason": "Full Mathlib imports both Finset.map_sdiff and CoheytingHomClass.map_sdiff; the sole recorded official error was an ambiguous unqualified name.",
+  "official_log": "D:/lefttosolve/work/h1-full-diagnostic/lean-verdict/compiler-full.log",
+  "changes": {
+    "OrbitSubmission.lean": {
+      "before_sha256": "d95a33320de9a0ea4e45cb257e92204aec6d06f2521207c36278e0e5b2d52c49",
+      "after_sha256": "5e4d2589fd964aa325af0fb6ce9b7ef91b7b7bda87508f3bda23a593f5bb0732",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    },
+    "OrbitAuditProgress.lean": {
+      "before_sha256": "789010e4565221f4362c0aa8f5fd648b4e14cf86c81043a597716fc4a4867c5d",
+      "after_sha256": "4057d9bdf3c37747aa4ad9cb68da410b4aba300b9575fd84cc6c1a083e8dce55",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    },
+    "IsoBridge.lean": {
+      "before_sha256": "46153283987b35a9be17e2ce3cca4fd1ac5d9bb69ec92717f2f820d701730adf",
+      "after_sha256": "8f8dc11d139e60e0d7c1471e4abf23d9ed6fa1a1a8ee5fa17b408a45915b0551",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    },
+    "OrbitAudit.lean": {
+      "before_sha256": "c403d6e3b569904728da2659b8351091b580be81e85451d02410b1014713b0de",
+      "after_sha256": "a12fbe3d09c2ed123d920b9b613f093d792f7f751ca3f8f805a022827e469c14",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    },
+    "OrbitParams.lean": {
+      "before_sha256": "4e818b0888cd802dec3ecdb02292eeec1d4cdbc94bd03a0fabb433a0b39e9ac4",
+      "after_sha256": "642acd4e09a6697fcf90b64dbf93a779bdcb8df8fbc746e3edf525fbdcb9e84c",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    },
+    "ImportPrefixDiagnostic.lean": {
+      "before_sha256": "dbe4bbcede5df6b3324710e230eff4e371c589f9927dbde926898f8c78e92085",
+      "after_sha256": "3981f6fa4d3419d7c693c438d3c8f458bf0ce0400f001a08da465dbaf930b34f",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    },
+    "ImportParamsDiagnostic.lean": {
+      "before_sha256": "466a08c1a419e149083c2988a170f252d20ccd9af49f7955111010e48c950c17",
+      "after_sha256": "665466db44d44bbcbe79b47ba10faa3e17cf35c924ee9318cc09cd407585605a",
+      "exact_only_change": "map_sdiff \u2192 Finset.map_sdiff",
+      "added_bytes": 7
+    }
+  },
+  "status": "One-token qualification applied; previous full closed narrow proof passed, new full-import diagnostic pending",
+  "candidate_lf_sha256": "8e569941b753d9742f1d99babec5381cb244dd9434187ff904a9b2e50433c6ed"
+}

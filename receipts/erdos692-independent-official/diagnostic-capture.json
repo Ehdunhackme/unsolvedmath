@@ -1,0 +1,7 @@
+{
+  "executable": "/home/runner/.elan/bin/lake",
+  "wrapper_sha256": "b0bf2e86d58ffd8dd2586597b0f71a70a7073a9a25102041d5051fcb7e7a8543",
+  "checker_modified": false,
+  "compiler_arguments_modified": false,
+  "purpose": "Retain complete stdout/stderr in addition to the official truncated verdict log"
+}

@@ -1,0 +1,9 @@
+
+Note: This linter can be disabled with `set_option linter.style.moduleDocstring false`
+OMASubmission_2786.lean:379:28: error: Ambiguous term
+  map_sdiff
+Possible interpretations:
+  Finset.map_sdiff : ∀ (s₁ s₂ : Finset ?m.143), map ?m.147 (s₁ \ s₂) = map ?m.147 s₁ \ map ?m.147 s₂
+  
+  CoheytingHomClass.map_sdiff : ∀ (f : ?m.143) (a b : ?m.144), f (a \ b) = f a \ f b
+OMASubmission_2786.lean:1889:0: warning: Definition `v0_0` is a proposition; use `theorem` instead of `def`

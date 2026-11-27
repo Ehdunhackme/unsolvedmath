@@ -1,0 +1,20 @@
+{
+  "status": "Standalone exact mathematical target passed; official import audit pending",
+  "problem": "Erdos692.erdos_692.variants.cambie_local_maxima.R1.H2",
+  "timestamp_utc": "2026-11-27T22:10:13.346070+00:00",
+  "standalone_source_sha256": "cc7e3226ef5b2c4c8612bac205745c0e271bb72da5b6adc942d3b95c03ac292a",
+  "submission_sha256": "a3a39b9c4fcb5c741ff27fbc49624f5d7623a4b8165f79a9f52544bd95e3a4ca",
+  "submission_bytes": 9135,
+  "exit_code": 0,
+  "tool_chunk": "2e87e6",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "target_definition": "def H2 : Prop :=\n  ∀ (δ : ℕ → ℕ → ℝ), (∀ a b, IsDelta₁ a b (δ a b)) →\n    ∀ n q : ℕ, 2 ≤ n → n < q → q.Prime → δ n (2 * q + 1) < δ n (2 * q)",
+  "scope": "All hypotheses match the published H2. Both mathematical definitions were copied from the pinned original692 source. Candidate replaces those copies with the official reduction import; all proved helpers are unchanged except diagnostic #commands removed.",
+  "compiler_command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 90 bash /mnt/d/lefttosolve/work/run-lean-direct.sh -j1 -M2600 /mnt/d/lefttosolve/unsolvedmath/work/root692/Narrow.lean",
+  "counted_for_ten": false,
+  "lease": "4fc5676b-e421-45a1-83ce-5f94cc865651"
+}

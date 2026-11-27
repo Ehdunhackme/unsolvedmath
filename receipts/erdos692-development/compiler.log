@@ -1,0 +1,7 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+Root692.periodic_density {p : ℕ → Prop} [DecidablePred p] {d : ℕ} (hd : 0 < d) (hp : Function.Periodic p d) :
+  {n | p n}.HasDensity (↑(Nat.count p d) / ↑d)
+/mnt/d/lefttosolve/unsolvedmath/work/root692/Narrow.lean:96:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/d/lefttosolve/unsolvedmath/work/root692/Narrow.lean:121:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+/mnt/d/lefttosolve/unsolvedmath/work/root692/Narrow.lean:140:13: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+'Root692.strict_drop' depends on axioms: [propext, Classical.choice, Quot.sound]

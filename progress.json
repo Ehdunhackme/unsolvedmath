@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-11-27T22:45:14.916222+00:00",
+  "updated_utc": "2026-11-27T22:50:48.463751+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 4,
+  "verified_component_steps": 5,
   "agents_created": 20,
   "concurrent_subagent_limit": 3,
   "assignments": [
@@ -128,27 +128,31 @@
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 4,
+  "eligible_lean_verified_results": 5,
   "site_accepted_results": 0,
   "requested_subagents": 20,
   "upstream_submissions": [
     {
       "id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
       "pr": 12832,
-      "status": "open_checker_queued"
+      "status": "upstream_checker_passed_awaiting_merge"
     },
     {
       "id": "riemannZeta.distinct_prop_lt.R1.H2",
       "pr": 12872,
-      "status": "open_checker_pending"
+      "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H1.R1.H2",
+  "root_current_target": "lower1182 H2 generic helpers, pending audit of newly competing PR13482; full assembly on hold",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [
     {
-      "problem": "upper1182 H2",
-      "run": 46076206844
+      "problem": "OeisA234360.conjecture_3",
+      "run": 46078555259
+    },
+    {
+      "problem": "prior lower1182 H2 PR13482 audit",
+      "run": 46079013555
     }
   ]
 }

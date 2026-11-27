@@ -59,3 +59,10 @@ Additional native-only neighborhood-capacity pruning reduces the same case to350
 ### Closed common-neighbor certificate
 
 `VerifiedHostOneCommon.lean` passed the kernel with exit0 in19.65seconds. It verifies that every triangle,4-clique,and5-clique in the23-vertex target host has at most8,5,and3common neighbors respectively. It also proves, with no finite-check assumptions, that the genuine12-vertex census example2216 has no injective adjacency-preserving map into that target: its vertices7,8,9form a triangle with9common neighbors. Every printed theorem uses only `propext`, `Classical.choice`, and `Quot.sound`. This is a verified component of the H3 obstruction framework, not a proof of the entire published H3 target. The receipt is `obstruction-verification-receipt.json`; the complete success log is `HostOneCommon.log`.
+
+
+### Closed K6 cross-edge certificate
+
+`VerifiedHostOneK6.lean` passed with exit0 in326.66seconds. The kernel checked a218-mask covering family of all6-cliques in the23-vertex host, then28groups of pair checks proving: two6-cliques intersecting in2vertices have at most10edges between their exclusive4-vertex parts. This is the cross-edge form of the39-edge bound on the10-vertex union. The file also gives closed no-injective-hom proofs for the genuine source examples1891and989, each with11such crossedges. All printed axioms are among `propext`, `Classical.choice`, and `Quot.sound`.
+
+Together with `VerifiedHostOneCommon.lean`, allthree original genuine nonembedding pilots are now verified by structural obstructions. The full published H3 theorem is still incomplete and uncounted. Native category checks show all283union-bound exclusions across the8order12allocations use this overlap-two condition, and all4420clique-count exclusions have an8-clique witness; individual final representative witnesses still require kernel checking. Receipts: `obstruction-verification-receipt.json` and `all-n12-obstruction-witness-categories.json`.

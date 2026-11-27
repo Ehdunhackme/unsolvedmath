@@ -1,0 +1,101 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:207:0: warning: Definition `cover_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:229:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:251:0: warning: Definition `chunk0_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:255:0: warning: Definition `chunk1_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:259:0: warning: Definition `chunk2_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:263:0: warning: Definition `chunk3_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:267:0: warning: Definition `chunk4_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:271:0: warning: Definition `chunk5_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:275:0: warning: Definition `chunk6_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:279:0: warning: Definition `chunk7_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:283:0: warning: Definition `chunk8_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:287:0: warning: Definition `chunk9_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:291:0: warning: Definition `chunk10_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:295:0: warning: Definition `chunk11_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:299:0: warning: Definition `chunk12_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:303:0: warning: Definition `chunk13_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:307:0: warning: Definition `chunk14_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:311:0: warning: Definition `chunk15_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:315:0: warning: Definition `chunk16_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:319:0: warning: Definition `chunk17_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:323:0: warning: Definition `chunk18_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:327:0: warning: Definition `chunk19_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:331:0: warning: Definition `chunk20_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:335:0: warning: Definition `chunk21_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:339:0: warning: Definition `chunk22_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:343:0: warning: Definition `chunk23_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:347:0: warning: Definition `chunk24_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:351:0: warning: Definition `chunk25_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:355:0: warning: Definition `chunk26_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:359:0: warning: Definition `chunk27_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:363:0: warning: Definition `listed_flatten` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneK6GroupedPilots.lean:399:0: warning: Definition `pair_checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'HostOneK6.pilot1891_no_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneK6.pilot989_no_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneK6.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 326.66 s

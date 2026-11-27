@@ -1,0 +1,109 @@
+{
+  "native_only": true,
+  "records": [
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        1,
+        5,
+        1,
+        5
+      ],
+      "representatives": 5,
+      "seconds": 0.1275010999997903,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 5 K8 5 UNIONBYOVERLAP 0 0 0 0 0 0\nBEFORE 0\nCROSS 0 from 0 to 0\nCROSS 1 from 0 to 0\nCROSS 2 from 0 to 0\nCROSS 3 from 0 to 0\nCROSS 4 from 0 to 0\nCROSS 5 from 0 to 0\nCROSS 6 from 0 to 0\nCROSS 7 from 0 to 0\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        2,
+        5,
+        0,
+        5
+      ],
+      "representatives": 10329,
+      "seconds": 0.6872581999996328,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 3000 K8 3000 UNIONBYOVERLAP 0 0 215 0 0 0\nBEFORE 821\nCROSS 0 from 821 to 821\nCROSS 1 from 821 to 777\nCROSS 2 from 777 to 777\nCROSS 3 from 777 to 678\nCROSS 4 from 678 to 678\nCROSS 5 from 678 to 583\nCROSS 6 from 583 to 522\nCROSS 7 from 522 to 522\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        3,
+        4,
+        0,
+        5
+      ],
+      "representatives": 606,
+      "seconds": 0.14490959999966435,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 126 K8 126 UNIONBYOVERLAP 0 0 0 0 0 0\nBEFORE 38\nCROSS 0 from 38 to 38\nCROSS 1 from 38 to 38\nCROSS 2 from 38 to 38\nCROSS 3 from 38 to 38\nCROSS 4 from 38 to 38\nCROSS 5 from 38 to 35\nCROSS 6 from 35 to 35\nCROSS 7 from 35 to 35\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        3,
+        5,
+        0,
+        4
+      ],
+      "representatives": 5,
+      "seconds": 0.11780450000151177,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 5 K8 5 UNIONBYOVERLAP 0 0 0 0 0 0\nBEFORE 0\nCROSS 0 from 0 to 0\nCROSS 1 from 0 to 0\nCROSS 2 from 0 to 0\nCROSS 3 from 0 to 0\nCROSS 4 from 0 to 0\nCROSS 5 from 0 to 0\nCROSS 6 from 0 to 0\nCROSS 7 from 0 to 0\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        4,
+        0,
+        4,
+        4
+      ],
+      "representatives": 1,
+      "seconds": 0.11962359999961336,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 1 K8 1 UNIONBYOVERLAP 0 0 0 0 0 0\nBEFORE 0\nCROSS 0 from 0 to 0\nCROSS 1 from 0 to 0\nCROSS 2 from 0 to 0\nCROSS 3 from 0 to 0\nCROSS 4 from 0 to 0\nCROSS 5 from 0 to 0\nCROSS 6 from 0 to 0\nCROSS 7 from 0 to 0\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "representatives": 1,
+      "seconds": 0.1163946999986365,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 1 K8 1 UNIONBYOVERLAP 0 0 0 0 0 0\nBEFORE 0\nCROSS 0 from 0 to 0\nCROSS 1 from 0 to 0\nCROSS 2 from 0 to 0\nCROSS 3 from 0 to 0\nCROSS 4 from 0 to 0\nCROSS 5 from 0 to 0\nCROSS 6 from 0 to 0\nCROSS 7 from 0 to 0\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        4,
+        2,
+        1,
+        5
+      ],
+      "representatives": 6,
+      "seconds": 0.12103300000308082,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 6 K8 6 UNIONBYOVERLAP 0 0 0 0 0 0\nBEFORE 0\nCROSS 0 from 0 to 0\nCROSS 1 from 0 to 0\nCROSS 2 from 0 to 0\nCROSS 3 from 0 to 0\nCROSS 4 from 0 to 0\nCROSS 5 from 0 to 0\nCROSS 6 from 0 to 0\nCROSS 7 from 0 to 0\n"
+    },
+    {
+      "native_only": true,
+      "allocation": [
+        0,
+        5,
+        1,
+        1,
+        5
+      ],
+      "representatives": 2686,
+      "seconds": 0.3142152000000351,
+      "stdout": "PROFILE 0 raw 847 allowed 64095 minimal_forbidden 264\nPROFILE 1 raw 1361 allowed 47557 minimal_forbidden 418\nPROFILE 2 raw 2344 allowed 51363 minimal_forbidden 1248\nPROFILE 3 raw 6457 allowed 59911 minimal_forbidden 192\nPROFILE 4 raw 3316 allowed 49511 minimal_forbidden 240\nPROFILE 5 raw 659 allowed 45767 minimal_forbidden 624\nPROFILE 6 raw 746 allowed 58751 minimal_forbidden 168\nPROFILE 7 raw 3998 allowed 61195 minimal_forbidden 360\nCOUNTBAD 1276 K8 1276 UNIONBYOVERLAP 0 0 68 0 0 0\nBEFORE 37\nCROSS 0 from 37 to 37\nCROSS 1 from 37 to 37\nCROSS 2 from 37 to 37\nCROSS 3 from 37 to 31\nCROSS 4 from 31 to 31\nCROSS 5 from 31 to 31\nCROSS 6 from 31 to 31\nCROSS 7 from 31 to 31\n"
+    }
+  ]
+}

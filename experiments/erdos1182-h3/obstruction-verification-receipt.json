@@ -1,5 +1,5 @@
 {
-  "status": "Generic bridges and closed common-neighbor host certificate verified; K6 numerical pair certificate pending",
+  "status": "Closed common-neighbor and K6 cross-edge host certificates verified, including allthree original concrete nonembedding pilots; fullH3 remains incomplete and uncounted",
   "verified": [
     {
       "file": "HostOneCommonParams.lean",
@@ -66,5 +66,27 @@
     "numeric_axioms": [
       "propext"
     ]
+  },
+  "closed_k6_certificate": {
+    "source": "VerifiedHostOneK6.lean",
+    "log": "HostOneK6GroupedPilots.log",
+    "exit_code": 0,
+    "elapsed_seconds": 326.66,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_sha256": "e87c2cc64e759d70c537c57cb18b8ece7a8c3150dbc60ceecaf805c7493e0dc5",
+    "source_lf_sha256": "d2437146ce351ed72f6e5d87b7437a4ef41e0dafc1d95e275097be989ec44311",
+    "log_sha256": "6e3546d16ce136454acf0f77181cd71fbe8f116e6801b4b30ae217bd91b5559c",
+    "covering_family_masks": 218,
+    "groups": 28,
+    "pair_bound": "Two6-cliques with intersection cardinality2 have at most10crossedges between their exclusive parts",
+    "closed_nonembedding_pilot_census_indices": [
+      1891,
+      989
+    ],
+    "scope": "No finite-check assumptions; complete finite host obstruction only, not entire published H3"
   }
 }

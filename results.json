@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T22:32:52.347272+00:00",
+  "updated_utc": "2026-11-27T22:50:48.463751+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -87,6 +87,27 @@
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076051287",
       "eligibility": "No exact candidate existed when work began. Our complete public candidate appeared2026-11-27T20:14:12Z (d034a65), before the later independent PR12188 at21:12:18Z. The first candidate needed computational optimization and import repair; only the current exact official acceptance is counted. No first-solver or site-acceptance claim.",
       "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12188",
+      "counted_for_ten": true
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
+      "classification": "independently completed published component formalization, unresolved when selected",
+      "mathematics": "Nine-vertex common-complement upper bound from the published finite small-values reduction",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2.lean",
+      "receipt": "receipts/erdos1182-h2-official/verdict.json",
+      "source_sha256": "a24f20dd3685b27f9b3c51af177319df4cef15aad094e680e85fe49cd1d6aba1",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checker_verdict": "accepted",
+      "site_accepted": false,
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076206844",
+      "eligibility": "No exact candidate existed when selected. Our full public candidate appeared2026-11-27T20:15:18Z (632eb00), before later independent PR12433 at21:37:19Z. The current source required evaluation optimization and explicit domain unfolding. PR12433 also has a successful upstream checker run. This is an independently completed component, with no first-solver claim.",
+      "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12433",
       "counted_for_ten": true
     }
   ],

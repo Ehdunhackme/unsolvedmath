@@ -6,7 +6,7 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 ## Current status
 
-**4/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately and remains zero. The registration service recovered: the verified padding and zeta components are now submitted as [PR12832](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832) and [PR12872](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872), pending the site checker.
+**5/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately and remains zero. The registration service recovered: the verified padding and zeta components are now submitted as [PR12832](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832) and [PR12872](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872), both now passing the upstream checker and awaiting merge.
 
 | Verified component | What was proved | Evidence |
 |---|---|---|
@@ -14,8 +14,9 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 | Polynomial-time padding, `DisjointNPPairs...R2.H2` | A complete finite Turing machine computes the published encoding with any two natural-coefficient polynomial unary paddings. | [Exact proof](proofs/DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2.lean), [official verdict](receipts/padding-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203) |
 | Finite zeta-kernel packing, `riemannZeta.distinct_prop_lt.R1.H2` | A sufficiently large finite real set in the stated interval admits linearly many units of positive kernel energy from disjoint bounded-diameter triples. | [Exact proof](proofs/riemannZeta.distinct_prop_lt.R1.H2.lean), [official verdict](receipts/zeta-packing-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767) |
 | Eight-vertex graph upper bound, `Erdos1182...R1.H2.R1.H2.R1.H1` | Every common complement pullback of the specified two fifteen-vertex triangle-free hosts has at most 20 edges. | [Exact proof](proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1.lean), [official verdict](receipts/erdos1182-h1-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076051287) |
+| Nine-vertex graph upper bound, `Erdos1182...R1.H2.R1.H2.R1.H2` | The exact nine-vertex upper-bound component for the specified host graphs. | [Exact proof](proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2.lean), [official verdict](receipts/erdos1182-h2-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076206844) |
 
-Our complete eight-vertex candidate was public before the later independent PR12188. The current optimized source is now verified; we make no first-solver claim, and upstream force-registration currently returns 404.
+Our complete eight- and nine-vertex candidates were public before the later independent PR12188 and PR12433. Both current optimized sources are verified. PR12433 also passed the upstream checker. We make no first-solver claim; upstream registration and acceptance are recorded separately.
 
 The independent Erdős423 transfer proof also passes the exact checker ([receipt](receipts/hofstadter-independent-official/verdict.json)), but an earlier exact proof (PR10785) also passed our audit ([prior-proof receipt](receipts/prior-423-official/verdict.json)), so it is excluded from the ten. An independent Kedlaya core is likewise excluded: the earlier exact proof passed the same audit ([receipt](receipts/prior-kedlaya-official/verdict.json)).
 

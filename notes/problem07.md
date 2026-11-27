@@ -1,78 +1,62 @@
-# Agent 07: products of cubes, fourth powers, and fifth powers
+# Agent 07 — polynomial-time padding transducer
 
-Target: `Erdos366.erdos_366.variants.weaker.R2.H2`.
+Target: `DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2`.
 
-Exact claim: for positive natural numbers a, b, c, the integer a^3 b^4 c^5 is 3-full: every prime factor p divides it to at least the third power.
+The complete polynomial-time theorem passed Lean 4.33.1 locally with the pinned repository's actual encoding and complexity definitions. The successful development check used narrow imports, exited 0, and reported exactly `[propext, Classical.choice, Quot.sound]` for `OMA.Padding.padding_polytime`. There was no `sorryAx`. The exact `OMA.solution` wrapper with the required reduction import still awaits the parent's hosted official check. No upstream acceptance or merge is claimed here.
 
-Status: complete candidate proof written; **not compiled or axiom-audited yet**. Shared Lean installation was still in progress when this draft was completed. There is no claim of a verified solution.
+This is a newly formalized component. The parent complete-disjoint-pair theorem was already proved in PR 7436 and is classified as a known result by the official checker. This work must not be described as a new resolution of an open parent conjecture.
 
-Candidate: `work/problem07/CubeFullCandidate.lean`.
+## Exact statement
 
-## Argument
+For any fixed binary program `code` and natural-coefficient polynomials `p` and `q`, the function
 
-A prime p dividing a^3 b^4 c^5 divides one of a, b, or c by primality and the prime-divides-power lemma. In the three cases, p^3 divides a^3, b^4, or c^5 respectively. That factor divides the full product. This proves the exact reduction hypothesis; positivity is not needed for this implication under the repository's definition of `Nat.Full`.
+```lean
+fun x : List Bool => delimit code ++ delimit x ++
+  List.replicate (p.eval x.length) true ++ [false] ++
+  List.replicate (q.eval x.length) true
+```
 
-The candidate uses the existing proved lemmas `Nat.mem_primeFactors`, `Nat.Prime.dvd_mul`, `Nat.Prime.dvd_of_dvd_pow`, `pow_dvd_pow_of_dvd`, `pow_dvd_pow_of_dvd_of_le`, and divisibility of a product. Their declarations were inspected in the pinned sources. The candidate contains no proof holes, new axioms, or `native_decide`.
+is polynomial-time computable under the catalogue's canonical bit encodings and finite TM2 machine definition.
 
-## Scope
+## Verified construction
 
-This is one component of the reduction authored by the contributors to Left to Solve. Proving it does **not** prove the existence of consecutive 3-full integers, which remains the difficult part of Erdős 366.
+The machine reads the canonical Boolean-list triples, saves the input in reverse, and counts its length in unary. Embedded Horner programs compute `q(n)` and then `p(n)` while a proved frame lemma preserves the saved input. It emits the unary suffixes and separators, restores the input while delimiting it, prepends the fixed program code, empties every work stack, resets its finite control state, and halts with the exact canonical output encoding.
 
-Sources:
-- https://lefttosolve.com/p/Erdos366.erdos_366.variants.weaker.R2.H2
-- https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/main/reductions/Erdos366.erdos_366.variants.weaker.R2.lean
-- https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjecturesForMathlib/Data/Nat/Full.lean
+The exact running-time formula is
 
-Next check: compile against the actual reduction module, then run the official checker and inspect transitive axioms. The parent coordinates the lease and submission.
+```text
+3*n + hornT(coeffs q,n,0) + hornT(coeffs p,n,0) + q(n) + p(n) + 9.
+```
 
-## Duplicate discovered before submission
+The proof represents this formula by a natural-coefficient polynomial and uses monotonicity to bound it by a polynomial in the canonically encoded input length. It proves computation time and the full halting configuration, not merely output size.
 
-The upstream proof repository already contains a merged proof of this exact step at `proofs/Erdos366.erdos_366.variants.weaker.R2.H2.lean`. The initial live solved-status snapshot was incomplete for reduction steps. This draft is therefore excluded from new-result counts and must not be submitted as a new solve. Agent 07 is selecting a replacement from the catalogue filtered against actual merged proof files.
+## Sources, checks, and hashes
 
-## Replacement screening
+Canonical exact-target candidate: `work/problem07/PaddingCandidate.lean` (about 76 KB, no `#print` command).
 
-- `Erdos727.erdos_727.variants.k_2.R1.H1` initially appeared absent in the checkout, but GitHub PR [8687](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8687) is already merged. Excluded; no candidate proof was written.
-- `Arxiv.2610.08796.exists_isPolyTime_bayesNash.R2.H2.R1.H3` has an already accepted pending proof in [PR 4793](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/4793). Excluded from new work.
-- Replacement selected: `DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2`. The live API reported `solved: false` and `solution: null`; no exact proof file or matching PR was found. The brief and API receipt are saved in the ignored work directory. A lease was not confirmed because the desk returned HTTP 500 to the parent.
+Canonical SHA256:
+`9e33314cd14025388c7a4e90912811d42393c05701b5a3d18a2b71bf04387410`
 
-## Replacement target and remaining obligation
+Successful narrow check: `work/problem07/CorePaddingCheck.lean`; log: `work/problem07/core-check-6.log`.
 
-For fixed binary program `code` and natural-coefficient polynomials p and q, construct in polynomial time the string
+Checked narrow-source SHA256:
+`2ab5d15f68a1f9b6c1d755cc9e5e43f02b48c08eb237b7a0fe0e789130f3532c`
 
-`delimit code ++ delimit x ++ replicate (p.eval x.length) true ++ [false] ++ replicate (q.eval x.length) true`.
+The official staged static gate previously returned `ok: true`, `errors: []`, and recognized the exact H2 target, required import, and `OMA.solution`. Final acceptance requires the hosted official compile and transitive axiom audit for the canonical file. The parent coordinates publication, lease maintenance, and submission. The canonical file is being held unchanged while that check is prepared.
 
-An auxiliary candidate `work/problem07/PaddingSizeLemma.lean` proves the raw and canonically encoded output lengths are polynomial in the input word length. **It is uncompiled, and it does not prove the target.** A polynomial output size is a necessary resource bound, not a computation-time certificate.
+The selected exact step was absent from merged proof files and matching pull requests when screened, and the live API reported `solved: false` and `solution: null`. A later active lead lease was confirmed; its local receipt is `D:\lefttosolve\work\lease-problem07.json`. Status must be checked again before submission.
 
-The missing obligation is an explicit finite TM2 transducer with a polynomial running-time bound: decode the canonical input-list encoding, copy/delimit the input, evaluate p and q on the unary length using fixed-degree loops, append the unary bounds, and emit the canonical output encoding. The pinned library supplies identity but does not expose enough ready-made list/unary-polynomial transducers to finish by a short lemma application.
+## Attribution
 
-The existing merged proof of the parent complete-pair theorem includes roughly 11,000 lines of Cook–Levin infrastructure, including unary arithmetic, polynomial Horner evaluation, bit encoders, and composition. Adapting and checking an appropriately attributed subset is a possible next route. The parent theorem already being proved does not automatically provide this separate padding-transducer statement.
+The generic execution traces, unary counter arithmetic, Horner evaluator, and stack embeddings were extracted from the already merged [PR 7436](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7436), authored by `stevenczp`. That construction credits Meta Platforms, Joshua Tan, Adam Kiezun, Metamate, and the Formal Conjectures Authors. The source's original copyright notices and complete Apache 2.0 license are preserved in the candidate.
 
-No new solve, formal reduction, or submission is claimed by agent 07.
+The parent proof constructs SAT encodings. It does not contain this exact padding-transducer theorem. The new work is the specific finite machine, the framed integration of its polynomial evaluators, its input/output phases, and the final complexity proof.
 
-## Padding transducer draft and attribution
+## Duplicate screening retained for audit
 
-The complete first candidate is now saved as `work/problem07/PaddingCandidate.lean`. It contains the exact `OMA.solution` declaration, but it is **not kernel checked**. A helper-only compilation attempt stopped before elaboration because the cache had not yet supplied `Batteries.olean`.
+- The first cube-full-product target `Erdos366.erdos_366.variants.weaker.R2.H2` already had a merged proof; its draft was excluded.
+- The factorial-cancellation target `Erdos727.erdos_727.variants.k_2.R1.H1` was already merged in [PR 8687](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8687); excluded.
+- The polynomial-time pairing target had an accepted pending proof in [PR 4793](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/4793); excluded.
+- A possible future list-length target from Erdos78 was found already merged in [PR 5079](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/5079); no new solve was claimed.
 
-Reusable infrastructure was found in the already merged [PR 7436](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7436), authored by `stevenczp`, for the parent complete-disjoint-pair theorem. Its Cook–Levin construction credits Meta Platforms, Joshua Tan, Adam Kiezun, Metamate, and the Formal Conjectures Authors. The candidate preserves the source attribution and Apache 2.0 license. It extracts unary-counter transfer, multiplication, polynomial Horner evaluation, exact execution traces, and stack embeddings. The parent proof builds SAT encodings and does not contain this exact padding-transducer theorem; it is not counted as our work.
-
-The new construction reads canonical Boolean-list triples, stores the input in reverse, and counts its length in unary. Two embedded Horner programs compute q(n) and p(n), while a frame lemma preserves the stored input. The machine emits the two unary suffixes in reverse construction order, restores the input while delimiting it, prepends the fixed code, empties all working stacks, and halts. The exact running-time formula is `3*n + hornT(coeffs q,n,0) + hornT(coeffs p,n,0) + q(n) + p(n) + 9`, which the candidate represents by a natural-coefficient polynomial.
-
-The smallest new bridge is `lift_run`: it transfers an existing counter-machine execution to the full machine while preserving the input and saved-input stacks. This bridge and all phase/composition lemmas are drafted. Remaining work is Lean elaboration repair, final kernel checking, and a transitive axiom audit. There is still no confirmed lease, submission, or verified new result.
-
-## Lease update
-
-The parent confirmed an active lead lease for the exact padding target; its receipt is saved at D:\lefttosolve\work\lease-problem07.json. The proof remains uncompiled, and no solve is claimed. A repeat exact-title GitHub PR search returned no existing pull request for this target.
-
-## First Lean elaboration pass
-
-After the shared Mathlib cache completed, a helper-only Lean 4.33.1 check (`-M 2500`) reached elaboration. It reported one error: `TM2Program.Run.zero` was out of scope in the extracted Horner proof. Restored the original `open MetaMathlibExt` in that namespace. The helper file still needs a successful rerun; an erroring pass is not a verified proof.
-
-The exact-target build remains pending. The shared `FormalConjecturesUtil` build encountered an operating-system allocation failure while launching Lean, and the helper process has exited to release its memory. The parent coordinates a serial retry. No candidate proof has yet passed a complete kernel check or axiom audit.
-
-## Full-import diagnostics and static gate
-
-The first complete check against the exact compiled reduction reached the new machine definitions and reported an automatic `Fintype` enumeration failure for `Counter`, a reserved-word collision on `stacks`, and consequent parsing/type-instance errors. The independent official static gate also rejected the label name `prefix`.
-
-The canonical candidate now uses an explicit five-element counter enumeration, `sview` for the stack map, `pre` for the label, and a reducible alphabet family (`abbrev Gamma`). Record layout and the module documentation were also repaired. The unmodified official staged lint subsequently returned `ok: true` and `errors: []`, recognizing the exact H2 target and `OMA.solution`. This is a static pass only; the repaired proof has not yet passed Lean. The checker classifies the parent as a known result, so any eventual success is a newly formalized component, not a new resolution of an open parent conjecture.
-
-`CorePaddingCheck.lean` is an ignored development copy with narrow imports of the actual pinned complexity/encoding definitions. It omits only the final reduction alias and adds an axiom print; it is intended to shorten repair iterations. Final acceptance must still check `PaddingCandidate.lean` against the exact reduction and official axiom gate.
+Development reused the single shared toolchain and cache. No extra installation, clone, or external submission was made by this agent.

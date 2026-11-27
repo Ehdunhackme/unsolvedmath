@@ -28,7 +28,6 @@ open Set
 
 namespace OMA.ZetaPacking
 
-set_option maxHeartbeats 800000
 
 noncomputable def c : ℝ := 1 / Real.sqrt 2
 
@@ -36,25 +35,31 @@ noncomputable def K (x : ℝ) : ℝ :=
   (Real.sinc (Real.pi * x - c) + Real.sinc (Real.pi * x + c)) /
     (2 * Real.sinc c)
 
+set_option maxHeartbeats 800000 in
 lemma c_pos : 0 < c := by unfold c; positivity
 
+set_option maxHeartbeats 800000 in
 lemma c_lt_one : c < 1 := by
   have hs : 0 < Real.sqrt 2 := by positivity
   have hs2 := Real.sq_sqrt (by norm_num : (0 : ℝ) ≤ 2)
   have hs1 : 1 < Real.sqrt 2 := by nlinarith
   exact (div_lt_one hs).2 hs1
 
+set_option maxHeartbeats 800000 in
 lemma c_lt_pi_half : c < Real.pi / 2 := by
   linarith [c_lt_one, Real.pi_gt_three]
 
+set_option maxHeartbeats 800000 in
 lemma cos_c_pos : 0 < Real.cos c :=
   Real.cos_pos_of_mem_Ioo ⟨by linarith [c_pos, Real.pi_pos], c_lt_pi_half⟩
 
+set_option maxHeartbeats 800000 in
 lemma sinc_c_pos : 0 < Real.sinc c := by
   rw [Real.sinc_of_ne_zero c_pos.ne']
   exact div_pos (Real.sin_pos_of_pos_of_lt_pi c_pos
     (by linarith [c_lt_pi_half, Real.pi_pos])) c_pos
 
+set_option maxHeartbeats 800000 in
 lemma sinc_mul (t : ℝ) : Real.sinc t * t = Real.sin t := by
   by_cases ht : t = 0
   · simp [ht]
@@ -62,9 +67,11 @@ lemma sinc_mul (t : ℝ) : Real.sinc t * t = Real.sin t := by
 
 noncomputable def beta : ℝ := c * Real.tan c
 
+set_option maxHeartbeats 800000 in
 lemma beta_pos : 0 < beta :=
   mul_pos c_pos (Real.tan_pos_of_pos_of_lt_pi_div_two c_pos c_lt_pi_half)
 
+set_option maxHeartbeats 800000 in
 lemma zero_equation {x : ℝ} (hx : K x = 0) :
     (Real.pi * x) * Real.sin (Real.pi * x) = beta * Real.cos (Real.pi * x) := by
   have hden : 2 * Real.sinc c ≠ 0 := ne_of_gt (mul_pos (by norm_num) sinc_c_pos)
@@ -87,6 +94,7 @@ lemma zero_equation {x : ℝ} (hx : K x = 0) :
   field_simp [cos_c_pos.ne']
   nlinarith [he]
 
+set_option maxHeartbeats 800000 in
 lemma zero_tan {x : ℝ} (hx : K x = 0) :
     Real.pi * x ≠ 0 ∧ Real.cos (Real.pi * x) ≠ 0 ∧
       Real.tan (Real.pi * x) = beta / (Real.pi * x) := by
@@ -107,6 +115,7 @@ lemma zero_tan {x : ℝ} (hx : K x = 0) :
   apply (div_eq_div_iff hc ht).2
   nlinarith [he]
 
+set_option maxHeartbeats 800000 in
 lemma tangent_add_cross (t s : ℝ) (hct : Real.cos t ≠ 0)
     (hcs : Real.cos s ≠ 0) (hcu : Real.cos (t+s) ≠ 0) :
     Real.tan t + Real.tan s = Real.tan (t+s)*(1-Real.tan t*Real.tan s) := by
@@ -114,6 +123,7 @@ lemma tangent_add_cross (t s : ℝ) (hct : Real.cos t ≠ 0)
   field_simp [hct, hcs, hcu]
   rw [Real.sin_add, Real.cos_add]
 
+set_option maxHeartbeats 800000 in
 lemma ratio_obstruction (t s b : ℝ) (hb : 0 < b)
     (ht : t ≠ 0) (hs : s ≠ 0) (hu : t+s ≠ 0)
     (he : b/t+b/s = b/(t+s)*(1-b/t*(b/s))) : False := by
@@ -123,6 +133,7 @@ lemma ratio_obstruction (t s b : ℝ) (hb : 0 < b)
   have hzq := (mul_eq_zero.mp hpoly).resolve_left hb.ne'
   nlinarith [sq_nonneg (t+s), sq_nonneg t, sq_nonneg s, sq_pos_of_pos hb]
 
+set_option maxHeartbeats 800000 in
 lemma no_three_zeros (x y : ℝ) : ¬ (K x = 0 ∧ K y = 0 ∧ K (x + y) = 0) := by
   rintro ⟨hx, hy, hz⟩
   obtain ⟨ht, hct, htan⟩ := zero_tan hx
@@ -133,11 +144,13 @@ lemma no_three_zeros (x y : ℝ) : ¬ (K x = 0 ∧ K y = 0 ∧ K (x + y) = 0) :=
   rw [htan, hsan, huan] at hadd
   exact ratio_obstruction _ _ _ beta_pos ht hs hu hadd
 
+set_option maxHeartbeats 800000 in
 lemma continuous_K : Continuous K := by
   unfold K
   exact ((Real.continuous_sinc.comp ((continuous_const.mul continuous_id).sub continuous_const)).add
     (Real.continuous_sinc.comp ((continuous_const.mul continuous_id).add continuous_const))).div_const _
 
+set_option maxHeartbeats 800000 in
 lemma energy_pos (x y : ℝ) : 0 < (K x)^2 + (K y)^2 + (K (x+y))^2 := by
   have hx := sq_nonneg (K x)
   have hy := sq_nonneg (K y)
@@ -149,6 +162,7 @@ lemma energy_pos (x y : ℝ) : 0 < (K x)^2 + (K y)^2 + (K (x+y))^2 := by
   have hz0 : K (x+y) = 0 := by nlinarith
   exact no_three_zeros x y ⟨hx0, hy0, hz0⟩
 
+set_option maxHeartbeats 800000 in
 lemma uniform_energy : ∃ η : ℝ, 0 < η ∧ ∀ u v w : ℝ,
     |u-v| ≤ 100 → |v-w| ≤ 100 →
       η ≤ (K (u-v))^2 + (K (v-w))^2 + (K (u-w))^2 := by
@@ -169,6 +183,7 @@ lemma uniform_energy : ∃ η : ℝ, 0 < η ∧ ∀ u v w : ℝ,
   simpa only [he] using hb
 
 /-- Group each fiber of a map into triples, losing at most two elements per fiber. -/
+set_option maxHeartbeats 800000 in
 lemma group_fibers {X B : Type*} [Fintype X] [Fintype B] (f : X → B) :
     ∃ (n : ℕ) (q : Fin n → Fin 3 → X),
       Function.Injective (fun p : Fin n × Fin 3 => q p.1 p.2) ∧
@@ -218,6 +233,7 @@ lemma group_fibers {X B : Type*} [Fintype X] [Fintype B] (f : X → B) :
   · intro i j k
     exact (hf _ _).trans (hf _ _).symm
 
+set_option maxHeartbeats 800000 in
 lemma pack_interval (Y : Finset ℝ) (a : ℝ) (hm : 100 ≤ Y.card)
     (hY : ∀ y ∈ Y, a ≤ y ∧ y ≤ a+4*Y.card) :
     ∃ (n : ℕ) (x : Fin n → Fin 3 → ℝ),
@@ -258,6 +274,7 @@ lemma pack_interval (Y : Finset ℝ) (a : ℝ) (hm : 100 ≤ Y.card)
     dsimp [B] at hcount
     omega
 
+set_option maxHeartbeats 800000 in
 theorem packing :
     ∃ b : ℝ, 0 < b ∧ ∃ M : ℕ, ∀ (Y : Finset ℝ) (a : ℝ), M ≤ Y.card →
       (∀ y ∈ Y, a ≤ y ∧ y ≤ a+4*Y.card) →
@@ -286,5 +303,6 @@ end OMA.ZetaPacking
 
 
 
+set_option maxHeartbeats 800000 in
 theorem OMA.solution : OMA.R_riemannZeta_distinct_prop_lt_R1.H2 :=
   OMA.ZetaPacking.packing

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T18:34:03.341817+00:00",
+  "updated_utc": "2026-11-27T18:48:53.0714476Z",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 0,
   "agents_created": 10,
@@ -7,9 +7,9 @@
   "assignments": [
     {
       "agent": "problem01",
-      "target": "Erdos332.erdos_332",
-      "status": "draft_unchecked",
-      "note": "New active lease; positive-upper-density sufficient condition requires kernel audit and human review."
+      "target": "Green5.green_5.variants.kedlaya.R1.H2",
+      "status": "proof_in_progress",
+      "note": "Unresolved published product-free-subset component, with finite-counting proof plan. Site desk returns404; no lease. Earlier Erdos332 density draft excluded as known."
     },
     {
       "agent": "problem02",
@@ -32,8 +32,8 @@
     {
       "agent": "problem05",
       "target": "OeisA135508.conjecture.R2.H1",
-      "status": "in_progress",
-      "note": "Cubic prime-entry bound unresolved; qualitative eventual-divisibility helper drafted, not counted."
+      "status": "searching_unresolved_component",
+      "note": "Quantitative recurrence target remains open; screening current reductions against prior PRs."
     },
     {
       "agent": "problem06",
@@ -44,8 +44,8 @@
     {
       "agent": "problem07",
       "target": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
-      "status": "draft_unchecked",
-      "note": "Active lease; explicit TM2 padding-transducer candidate. Component only; helpers attributed to prior work."
+      "status": "compiler_repair",
+      "note": "Initial helper compilation reported one namespace error, now edited. Exact full target and axiom audit pending."
     },
     {
       "agent": "problem08",

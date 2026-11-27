@@ -1,6 +1,6 @@
 # Problem 01 — Erdős 332
 
-Status: two complete candidate source drafts, not compiled or kernel-checked. No solved claim.
+Status: draft formalization of an already-known sufficient condition; not compiled or kernel-checked. This result is excluded from the count of genuinely unresolved targets, even if Lean verification succeeds.
 
 - Target: `Erdos332.erdos_332` in `FormalConjectures.ErdosProblems.«332»`.
 - Pinned upstream: `9097e2f90e66d2f6244209cb1c07f7120d17ec53`.
@@ -9,6 +9,12 @@ Status: two complete candidate source drafts, not compiled or kernel-checked. No
 - Parent owns the lease and heartbeat. Neither candidate has been submitted.
 
 The target is a value-answer problem asking for sufficient conditions on a set A of natural numbers so that D(A), the integer differences occurring infinitely often between members of A, has bounded gaps. The proposed condition is explicit and does not invoke the target, D(A), choice, or an infimum. A human must still decide whether the condition answers the site's original question; a verified classical sufficient-condition result must not be advertised as a new resolution of a broader open problem.
+
+## Source attribution and eligibility
+
+The Erdős problem page explicitly credits Prikry, Tijdeman, Stewart, and others for positive-density sufficient conditions. The primary paper is C. L. Stewart and R. Tijdeman, *On Infinite-Difference Sets*, Canadian Journal of Mathematics 31(5) (1979), 897–910, DOI [10.4153/CJM-1979-085-6](https://doi.org/10.4153/CJM-1979-085-6). See Theorems 1–2 and their finite-translate covering argument. An [author-hosted PDF](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/on_infinitedifference_sets.pdf) is available. The [Erdős 332 source page](https://www.erdosproblems.com/332) is explicit that positive density is already known to suffice.
+
+Accordingly, this candidate is a formalization of a classical partial result, not a solution of an unresolved mathematical question. It must not be counted among the user's requested genuinely unresolved targets or represented as solving the entire Erdős 332 problem. Keep it as attributed, verified supporting work if compilation succeeds, then pivot to an eligible unresolved component.
 
 ## Main sufficient condition
 

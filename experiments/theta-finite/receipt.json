@@ -1,0 +1,21 @@
+{
+  "status": "native_only_not_a_Lean_result",
+  "target": "Arxiv.2501.03234.conjecture_4_3.R1.H1",
+  "all_primes_checked": 9148,
+  "range": "3119 < p < 100000",
+  "minimum_margin": 105,
+  "minimum_rows": [
+    [
+      4139,
+      2,
+      12522
+    ]
+  ],
+  "elapsed_s": 301.25069415400003,
+  "original_driver_sha256": "613424c9db91605733f136ef7374a5961aefd5ac7816f9da4b40bedfc54a74cb",
+  "published_driver_change": "Only source/output paths made relative to the script for portability. Arithmetic unchanged.",
+  "identity_source": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/7053",
+  "identity_author": "steveDOTdigital",
+  "kernel_pilot": "45-second timeout at p99991; no acceptance",
+  "counted": false
+}

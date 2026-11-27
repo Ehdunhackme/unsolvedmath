@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T23:37:37.988792+00:00",
+  "updated_utc": "2026-11-27T23:38:57.821730+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 5,
   "agents_created": 20,
@@ -148,8 +148,10 @@
   "official_checks_active": [
     {
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
-      "status": "dispatch_pending",
-      "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a"
+      "status": "in_progress",
+      "run": 46083556594,
+      "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
+      "candidate_sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b"
     }
   ],
   "submitted_reductions": [
@@ -160,5 +162,6 @@
       "counted": false
     }
   ],
-  "oeis234360_status": "Fullcandidate rejected at30-minute limit; uncounted, receipt preserved, lease released note60124."
+  "oeis234360_status": "Fullcandidate rejected at30-minute limit; uncounted, receipt preserved, lease released note60124.",
+  "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence."
 }

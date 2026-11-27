@@ -56,7 +56,9 @@ def visit(relative):
         if module in modules:
             visit(modules[module])
 
-target = args.problem
+is_reduction = re.fullmatch(r'.+\.R\d{1,2}', args.problem) is not None
+folder = 'reductions' if is_reduction else 'proofs'
+target = args.problem.rsplit('.R', 1)[0] if is_reduction else args.problem
 while True:
     match = re.fullmatch(r'(.+)\.R(\d{1,2})\.H([1-4])', target)
     if not match:
@@ -65,7 +67,7 @@ while True:
     target = match[1]
 if (repo / 'statements' / f'{target}.lean').exists():
     visit(f'statements/{target}.lean')
-submission = stage / 'proofs' / f'{args.problem}.lean'
+submission = stage / folder / f'{args.problem}.lean'
 submission.parent.mkdir(exist_ok=True)
 shutil.copyfile(args.source, submission)
 for module in re.findall(r'^import\s+(\S+)', submission.read_text(), re.M):
@@ -114,7 +116,7 @@ env['OMA_FULL_COMPILER_LOG'] = str(out / 'compiler-full.log')
     'compiler_arguments_modified': False,
     'purpose': 'Retain complete stdout/stderr in addition to the official truncated verdict log',
 }, indent=2) + '\n')
-result = subprocess.run(['bash', 'tools/check.sh', f'proofs/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
+result = subprocess.run(['bash', 'tools/check.sh', f'{folder}/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
 if (out / 'verdict.json').exists():
     verdict = json.loads((out / 'verdict.json').read_text())
     print(json.dumps(verdict, indent=2), flush=True)

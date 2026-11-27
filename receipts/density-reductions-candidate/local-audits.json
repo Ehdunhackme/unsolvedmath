@@ -1,0 +1,34 @@
+[
+  {
+    "order": 11,
+    "source": "H3Order11DensityReduction.lean",
+    "source_sha256": "7bd09de72fab05fea71c93fe1acdb6ca312986136a07db852ef72613b06b1d67",
+    "bytes": 7355,
+    "audit": "H3Order11DensityReductionAudit.lean",
+    "audit_sha256": "bfa99633ffeef506b74823d415a786dea02f786ea1d8ec0e2852c1f4069e91e4",
+    "exit_code": 0,
+    "log": "H3Order11DensityReductionAudit.log",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "status": "reduction only; not a solved component"
+  },
+  {
+    "order": 12,
+    "source": "H3Order12DensityReduction.lean",
+    "source_sha256": "fdf74cbdbdfb4ebe466931a121f82062e22cd7e007f8fce512f04fd4b75ef10e",
+    "bytes": 8301,
+    "audit": "H3Order12DensityReductionAudit.lean",
+    "audit_sha256": "ae92c44e3fad0f6ae9eb1abe9c16f66f6904bfabbd27318ae2054dbd6c804d6c",
+    "exit_code": 0,
+    "log": "H3Order12DensityReductionAudit.log",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "status": "reduction only; not a solved component"
+  }
+]

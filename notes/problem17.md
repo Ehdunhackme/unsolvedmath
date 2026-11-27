@@ -125,6 +125,12 @@ The first combined run reached the configured 2.6 GB interpreter limit in A02404
 
 The replacement's last-parent feasibility check passed in9.195seconds, exit0, with only propext (`Order10LastParentPilot.lean` and its receipt). This checks one genuine parent and all35 of its missing-edge extensions, not complete coverage. Removing7,519bytes of unused decoder and strict-list helper definitions gives a proposed33,534byte `Order10Core.lean` and76,414byte full `Order10Orbit.lean`; the next full pass will validate this compact prefix together with all numerical blocks. Mathematical interfaces and all checked data are unchanged.
 
+### Complete order-10 orbit coverage verified
+
+The final `Order10Orbit.lean` passed the complete local Lean run with exit0 in39.1678934seconds. All three allocation classes are now closed proofs:1,479 raw extensions,134 generator entries and200 representatives across all layers. Each `packedCoverage` theorem gives an actual vertex permutation preserving the base graph, and each `graph_adj_iff` theorem identifies the remaining graph with the literal-row computation. All six main theorems use only propext, Classical.choice, and Quot.sound. The compact generic prefix passed in this same run.
+
+The frozen source is76,414bytes, SHA256 `57c6a2622b2a1c775ade8f6f483f1630bb6beea8f8ec1da735370991d8ddb508`. `Order10Orbit.log`, `.metrics.json`, and `.verification.json` preserve the clean verdict, timing and complete axiom outputs. `Order10Core.lean` and `Order10OrbitBody.lean` are exact portions of that source for the final concatenated submission; agent14 will scope options and remove audit commands in the submission copy. No original verified source was changed after recording the result. This completes our order-10 coverage obligation, but remains an uncounted helper until the rejecting-host proofs and exact published target pass their final gate.
+
 ### Order-11 feasibility profile
 
 `profile-order11.py` decodes all seven existing order-11 packets and reuses agent12's native graph-obstruction profiler. The bounded run completed in12.803 seconds: all2,926 final representatives were rejected by nine already-saved triangle-free hosts of order21, with zero unknown searches. There are36,780 raw orbit extensions, versus14,116 twin-pruned extensions. Allocation02405 dominates, with2,150 final representatives and27,612 raw extensions.

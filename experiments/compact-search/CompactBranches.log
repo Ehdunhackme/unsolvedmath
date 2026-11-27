@@ -1,0 +1,16 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/work/CompactBranches.lean:58:36: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [available, Nat.testBit_xor, hx, Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/d/lefttosolve/work/CompactBranches.lean:139:4: warning: Try `simp at hbit` instead of `simpa using hbit`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/CompactBranches.lean:251:40: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'EmbeddingDFS.bitSearch_false_of_known_children' depends on axioms: [propext, Quot.sound]
+'EmbeddingDFS.bitSearch_false_of_certified_children' depends on axioms: [propext, Quot.sound]

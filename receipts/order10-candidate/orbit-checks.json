@@ -1,0 +1,84 @@
+{
+  "status": "Lean verified deletion-orbit coverage and exact graph-row bridge; uncounted helper",
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\Order10Orbit.lean",
+  "source_sha256": "57c6a2622b2a1c775ade8f6f483f1630bb6beea8f8ec1da735370991d8ddb508",
+  "source_bytes": 76414,
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "exit_code": 0,
+  "wall_seconds": 39.1678934,
+  "output_file": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\Order10Orbit.log",
+  "axioms": {
+    "Order10Orbit.A02404.allGenerators": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A02404.checkedLayer0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A02404.checkedLayer1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A02404.checkedLayer2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A02404.packedCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A02404.graph_adj_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A03304.allGenerators": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A03304.checkedLayer0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A03304.checkedLayer1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A03304.packedCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A03304.graph_adj_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A04114.allGenerators": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A04114.checkedLayer0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A04114.checkedLayer1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A04114.packedCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Order10Orbit.A04114.graph_adj_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "numerical_checker": "decide +kernel; separately checked generator and parent blocks",
+  "source_generation": "generate-order10-orbits.py; original native data are replayed but never trusted by the formal proof"
+}

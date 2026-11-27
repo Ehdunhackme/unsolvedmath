@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T23:38:57.821730+00:00",
+  "updated_utc": "2026-11-27T23:46:22.028174+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 5,
   "agents_created": 20,
@@ -143,7 +143,7 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "Complete order10 upper-bound candidate frozen and lint clean; exact hosted audit about to dispatch. Root independently checks theta-sum finite range in checker role; native results do not count.",
+  "root_current_target": "Complete order10 copied-target audit passed locally in265.78s; official exact audit46083556594 running. Natural order11/12 base-density reductions in development; no new count. Theta checker lease released after native evidence shared note61717.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [
     {

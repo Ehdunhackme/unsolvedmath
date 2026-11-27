@@ -1,0 +1,77 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/work/CompactSearch72.lean:58:36: warning: This simp argument is unused:
+  Nat.testBit_two_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [available, Nat.testBit_xor, hx, Ne.symm hne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:139:4: warning: Try `simp at hbit` instead of `simpa using hbit`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:251:40: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+'EmbeddingDFS.bitSearch_false_of_known_children' depends on axioms: [propext, Quot.sound]
+'EmbeddingDFS.bitSearch_false_of_certified_children' depends on axioms: [propext, Quot.sound]
+/mnt/d/lefttosolve/work/CompactSearch72.lean:331:0: warning: Definition `ok0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:336:0: warning: Definition `ok1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:341:0: warning: Definition `ok2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:346:0: warning: Definition `ok3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:351:0: warning: Definition `ok4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:356:0: warning: Definition `ok5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:361:0: warning: Definition `ok6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:366:0: warning: Definition `ok7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:371:0: warning: Definition `ok8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:376:0: warning: Definition `ok9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:381:0: warning: Definition `ok10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:386:0: warning: Definition `ok11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:391:0: warning: Definition `ok12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:396:0: warning: Definition `ok13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:401:0: warning: Definition `ok14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:406:0: warning: Definition `ok15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:411:0: warning: Definition `ok16` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:416:0: warning: Definition `ok17` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:421:0: warning: Definition `ok18` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/work/CompactSearch72.lean:426:0: warning: Definition `ok19` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Order10Search72.no_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]

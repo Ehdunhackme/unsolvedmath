@@ -6,5 +6,8 @@
   "bytes": 494323,
   "reduction_pr": 14217,
   "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
-  "note": "All source hypotheses discharged. Full combined exact audit pending; local component passes are not a complete result."
+  "note": "All source hypotheses discharged. Full combined exact audit pending; local component passes are not a complete result.",
+  "local_combined_status": "passed_copied_target",
+  "official_run": 46083556594,
+  "official_status": "in_progress"
 }

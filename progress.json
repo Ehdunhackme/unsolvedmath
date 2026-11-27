@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T21:49:43.359494+00:00",
+  "updated_utc": "2026-11-27T22:04:55.857435+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
   "agents_created": 20,
@@ -74,8 +74,8 @@
     {
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
-      "status": "closed_standalone_verified_official_pending",
-      "note": "Full copied exactH1 passed Lean in658.27s with only permitted axioms, all numerical certificates closed. Official import audit pending; no added count. Later competing PR12188 was submitted after our first public candidate."
+      "status": "closed_standalone_passed_official_repair",
+      "note": "Full standalone exactH1 passed in658.27s, but official run46072803029 rejected with a compiler error hidden by the truncated log. Diagnosing exact-import difference; no added count."
     },
     {
       "agent": "problem13",
@@ -86,8 +86,8 @@
     {
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "official_compact_audit_running",
-      "note": "CompactH2 candidate passes lint, exact parameterized wrapper and full small pilot. Official audit46071357845 running. H3 allocation-normalization bridge drafted separately."
+      "status": "official_compact_audit_repair",
+      "note": "OfficialH2 run46071357845 rejected:96 baseDomain certificates lacked explicit unfolding. Minimal fix isolated successfully; full closed recheck pending. H3 allocation helper passed separately."
     },
     {
       "agent": "problem15",
@@ -105,7 +105,7 @@
       "agent": "problem17",
       "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
       "status": "graph_certificate_bridge_development",
-      "note": "Generic orbit coverage and clique-intersection transport are Lean-verified and published as uncounted helpers. Exact host clique enumeration is being optimized; finalH3 obstruction certificates remain pending."
+      "note": "Generic orbit and clique-intersection helpers plus exact12-clique host certificate are Lean-verified. Working on packed orbit coverage; H3 still incomplete."
     },
     {
       "agent": "problem18",
@@ -130,5 +130,18 @@
   "component_lemmas_count": true,
   "eligible_lean_verified_results": 3,
   "site_accepted_results": 0,
-  "requested_subagents": 20
+  "requested_subagents": 20,
+  "upstream_submissions": [
+    {
+      "id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
+      "pr": 12832,
+      "status": "open_checker_queued"
+    },
+    {
+      "id": "riemannZeta.distinct_prop_lt.R1.H2",
+      "pr": 12872,
+      "status": "open_checker_pending"
+    }
+  ],
+  "root_current_target": "Erdos692.erdos_692.variants.cambie_local_maxima.R1.H2"
 }

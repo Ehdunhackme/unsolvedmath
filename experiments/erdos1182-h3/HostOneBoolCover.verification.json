@@ -1,0 +1,54 @@
+{
+  "status": "Lean verified concrete host certificate; reusable uncounted component of the H3 proof",
+  "source": "HostOneBoolCover.lean",
+  "source_sha256": "99bbccd665886d4eadafd25ec725e7d051e386fbab3cc0af7bddbfd2cda62c70",
+  "source_bytes": 10050,
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "exit_code": 0,
+  "wall_seconds": 7.5735868,
+  "successful_tool_chunk": "6ada72",
+  "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 30 bash /mnt/d/lefttosolve/work/run-lean-direct.sh -j1 -M2600 /mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean",
+  "output_file": "HostOneBoolCover-output.txt",
+  "axioms": {
+    "BoolCliqueCover.complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HostOneCliques.checked": [
+      "propext"
+    ],
+    "HostOneCliques.exactly_twelve": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HostOneCliques.host_triangle_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HostOneCliques.pair_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HostOneCliques.host_eq_published": [
+      "propext",
+      "Quot.sound"
+    ],
+    "HostOneCliques.published_pair_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "HostOneCliques.published_triangle_free": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "style_warnings": "Proof-valued defs are used to serialize closed numeric checks; Lean emits defProp style warnings. No proof errors or nonstandard axioms.",
+  "original_source_sha256": "6eeb034c8c46251fbd1cf5d57ca10575884307546045070b95b011344eebf286",
+  "normalization": "Only CRLF-to-LF normalization for Git publication"
+}

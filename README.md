@@ -6,7 +6,7 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 ## Current status
 
-**3/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately; it is currently zero because registration/submission endpoints are unavailable.
+**3/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately and remains zero. The registration service recovered: the verified padding and zeta components are now submitted as [PR12832](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832) and [PR12872](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872), pending the site checker.
 
 | Verified component | What was proved | Evidence |
 |---|---|---|

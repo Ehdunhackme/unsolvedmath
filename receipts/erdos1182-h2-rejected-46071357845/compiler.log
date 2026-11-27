@@ -1,0 +1,88 @@
+ command.
+OMASubmission_2997.lean:3940:127: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {2, 3} tailTwelve 9 d0_12._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3943:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 2, 3} tailTwelve 9 d0_13._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3946:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {1, 2, 3} tailTwelve 9 d0_14._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3949:131: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 1, 2, 3} tailTwelve 9 d0_15._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3952:125: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {4} tailTwelve 9 d0_16._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3955:127: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 4} tailTwelve 9 d0_17._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3958:127: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {1, 4} tailTwelve 9 d0_18._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3961:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 1, 4} tailTwelve 9 d0_19._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3964:127: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {2, 4} tailTwelve 9 d0_20._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3967:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 2, 4} tailTwelve 9 d0_21._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3970:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {1, 2, 4} tailTwelve 9 d0_22._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3973:131: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 1, 2, 4} tailTwelve 9 d0_23._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3976:127: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {3, 4} tailTwelve 9 d0_24._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3979:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 3, 4} tailTwelve 9 d0_25._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3982:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {1, 3, 4} tailTwelve 9 d0_26._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3985:131: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 1, 3, 4} tailTwelve 9 d0_27._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3988:129: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {2, 3, 4} tailTwelve 9 d0_28._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3991:131: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 2, 3, 4} tailTwelve 9 d0_29._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3994:131: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {1, 2, 3, 4} tailTwelve 9 d0_30._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3997:133: error: failed to synthesize
+  Decidable (baseDomain (CH 2) 8 (AP 2) vertexKey look2 (partDomain {0, 1, 2, 3, 4} tailTwelve 9 d0_31._proof_1))
+
+Hint: Additional diagnostic information may be available using the `set_option diagnostics true` command.
+OMASubmission_2997.lean:3998:0: warning: Definition `places2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2997.lean:4039:0: warning: Definition `data2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'OMA.solution' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]

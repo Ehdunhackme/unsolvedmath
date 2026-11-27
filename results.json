@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T20:03:41.003939+00:00",
+  "updated_utc": "2026-11-27T22:04:55.857435+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -39,10 +39,11 @@
       ],
       "checker_verdict": "accepted",
       "site_accepted": false,
-      "lease": "5140f7c7-6edd-4bfd-8564-d3913deabd71; renewal HTTP500",
+      "lease": "84eeaf91-936e-4573-bf24-b0cdf72dfdaa; renewed and released as submitted",
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203",
       "eligibility": "No prior exact or equivalent padding-transducer proof found; reused machine helpers are attributed separately.",
-      "counted_for_ten": true
+      "counted_for_ten": true,
+      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832"
     },
     {
       "id": "riemannZeta.distinct_prop_lt.R1.H2",
@@ -60,10 +61,11 @@
       ],
       "checker_verdict": "accepted",
       "site_accepted": false,
-      "lease": "unavailable: desk HTTP500",
+      "lease": "2c3b4f59-5aac-477d-b418-5b71659bb666; force-registration granted and released as submitted",
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767",
       "eligibility": "Reduction PR9109 explicitly left H2 open. Scoped source inspection found no exact or equivalent prior proof; exact-ID PR query refreshed after successful audit returned zero. Related stronger zeta bounds are separately attributed.",
-      "counted_for_ten": true
+      "counted_for_ten": true,
+      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872"
     }
   ],
   "independent_exact_proofs_excluded": [

@@ -8,6 +8,7 @@ import hashlib
 import json
 import os
 import re
+import shlex
 import shutil
 import subprocess
 from pathlib import Path
@@ -88,6 +89,31 @@ manifest = {
 }
 (out / 'inputs.json').write_text(json.dumps(manifest, indent=2) + '\n')
 env = dict(os.environ, OMA_FC=str(args.fc.resolve()))
+# The official verdict retains only the last 6000 characters. Preserve the
+# complete compiler output externally without changing checker sources,
+# compiler arguments, output seen by the checker, or its exit status.
+real_lake = shutil.which('lake')
+if real_lake is None:
+    raise SystemExit('lake is not available on PATH')
+diagnostic_bin = stage / 'diagnostic-bin'
+diagnostic_bin.mkdir(exist_ok=True)
+wrapper = diagnostic_bin / 'lake'
+wrapper.write_text(
+    '#!/usr/bin/env bash\n'
+    'set -o pipefail\n'
+    + shlex.quote(real_lake) + ' "$@" 2>&1 | tee -a "$OMA_FULL_COMPILER_LOG"\n'
+    'exit "${PIPESTATUS[0]}"\n'
+)
+wrapper.chmod(0o755)
+env['PATH'] = str(diagnostic_bin) + os.pathsep + env['PATH']
+env['OMA_FULL_COMPILER_LOG'] = str(out / 'compiler-full.log')
+(out / 'diagnostic-capture.json').write_text(json.dumps({
+    'executable': real_lake,
+    'wrapper_sha256': digest(wrapper),
+    'checker_modified': False,
+    'compiler_arguments_modified': False,
+    'purpose': 'Retain complete stdout/stderr in addition to the official truncated verdict log',
+}, indent=2) + '\n')
 result = subprocess.run(['bash', 'tools/check.sh', f'proofs/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
 if (out / 'verdict.json').exists():
     verdict = json.loads((out / 'verdict.json').read_text())

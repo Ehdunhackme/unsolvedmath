@@ -1,8 +1,38 @@
-# Agent 17: certificates for the Erdős 1 nine-element bound
+# Agent 17: finite certificates and deletion-orbit coverage
 
 Target: `Erdos1.erdos_1.variants.least_N_9.R2.H1`.
 
-**Status: no complete proof and no countable result.** Work continues on certificate verification. New files are confined to `work/problem17`; agent 11's sources are unchanged. No installs, commits, pushes, leases, or additional agents.
+**Status: no complete published component proof and no countable result.** The generic deletion-orbit coverage and transport theorems, and the concrete order-23 host clique certificate below, are Lean verified. New files are confined to `work/problem17`; agent 11's sources are unchanged. No installs, commits, pushes, leases, or additional agents.
+
+## Verified generic deletion-orbit bridge
+
+`DeletionOrbit.lean` provides three reusable theorems:
+
+- `coverage_up_to`: if every one-edge extension of every representative maps to the next layer by an allowed permutation, every deletion set of cardinality at most the final layer is represented.
+- `extension_via_stabilizer`: it suffices to check one missing edge from each orbit of permutations fixing the current deletion set. This supports the parent's twin pruning.
+- `property_of_representatives`: a permutation-invariant property of the remaining edge set transfers from the representatives to every deletion set of the specified cardinality.
+
+The action is a monoid homomorphism into edge permutations, so its acting monoid can be the subgroup of color-preserving vertex permutations. Preservation of the allowed edge set is an explicit hypothesis. Finset induction and permutation composition prove coverage. All three theorems compiled in 2.47 seconds and audited to exactly `propext`, `Classical.choice`, and `Quot.sound`; see `DeletionOrbit.log`. No concrete representative table or graph obstruction is asserted by these generic results.
+
+`CliqueIntersection.lean` also passed Lean in 2.38 seconds with exactly the allowed three axioms. It proves that an injective adjacency-preserving map preserves clique sizes, distinctness, and intersection cardinalities. Consequently, two distinct K7s meeting in at least four vertices cannot map into a graph whose distinct K7s meet in at most three. Its finite-family adapter reduces the target bound to a complete list of K7s and the pair checks. Verification receipts record the exact source hashes and successful command-output provenance.
+
+## Verified order-23 host certificate
+
+`HostOneBoolCover.lean` passed the complete local Lean check in 7.57 seconds. It proves that host 1 from the native H3 family is triangle-free, its complement has exactly twelve K7s, and every two distinct K7s intersect in at most three vertices. It also proves equality with the site's row-major upper-triangle mask encoding and exports the triangle-free and pair-bound results for that encoding. The approximately 10 KB source and captured log are paired with `HostOneBoolCover.verification.json`, which records the source hash, command, timing, and theorem-specific axiom audit. Every audit uses only the permitted standard axioms.
+
+The successful numeric checker returns a Boolean and stores only natural numbers, lists, and the host-row array during evaluation. It covers 2,902 clique prefixes and checks leaf membership in twelve literal vertex lists. `BoolCliqueCover.complete` proves that every actual clique reaches an accepted leaf; finite checks establish the listed sets are themselves cliques and verify their intersection bound. The earlier Finset and list-of-Finset enumerators had verified generic completeness theorems but exceeded the 2 GB numeric-check limit. Their unverified concrete files are superseded by the successful Boolean certificate.
+
+These are reusable host and transport facts for H3. They do not yet prove the complete published H3 obstruction-family target; representative coverage, final obstructions, and target assembly remain separate obligations.
+
+## Erdős 1182 graph-SAT feasibility pilot
+
+Target: `Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3`.
+
+The hardest order-12 balanced-C5 allocation `(5,0,5,0,2)` has 56 allowed edges and needs a bound below 50. The pilot requires a 50-edge graph to embed in the complements of the circulant host with mask 5570730 and the seven hosts in agent 12's native family receipt. The matrix encoding uses 4,160 variables and 114,933 clauses (2.01 MB). It returned UNKNOWN after 600.05 seconds, with 195.84 MB peak RSS. Adding the necessary per-host image-density bound of at most 16 host edges returned UNKNOWN after 600.04 seconds, with 224.79 MB peak RSS. Adding a checked native K8 exclusion and host-twin symmetry instead returned UNKNOWN after 120.05 seconds. No proof files were generated for these unresolved runs.
+
+An easier allocation `(4,0,4,0,4)` has exactly 50 allowed edges. Sorting interchangeable source vertices independently in each host gives UNSAT in 0.53 CPU seconds. Its trimmed pure-RUP trace has 6,919 additions and 487,000 bytes, but this is only a native SAT certificate with no formal math-to-CNF bridge. It is also unnecessarily large: this graph contains K8, while the first HoG host has independence number seven. A native exact independent-set enumeration visits only 2,902 sets for that host. The difficult-case SAT pilot therefore does not presently offer a compact full proof; the parent's colored deletion-orbit route is more promising.
+
+Later fixed-graph pilots reinforced that assessment. Two complete trimmed traces were 3.80 MB and 1.59 MB, but those input graphs were subsequently found to contain K8 and were already covered by the clique prefilter. One corrected graph with no K8 and six K7s hit a 2.048 MB raw trace cap before a complete SAT proof. This incomplete raw size is not a lower bound on a possible trimmed proof. All six large pilot traces were removed with hashes in `graph-trace-cleanup-receipt.json`, freeing 19.9 MB. The parent then found the much smaller two-K7 intersection obstruction, which also excludes this corrected graph.
 
 ## Mathematical target and attribution
 
@@ -28,9 +58,10 @@ Primary source: https://www.researchgate.net/publication/220576238_Newman_polyno
 The existing Lean runtime includes CaDiCaL at `/var/tmp/lefttosolve-runtime/lean/bin/cadical`; no solver was installed. `encode_sat.py` is an exploratory custom binary encoding. A known nine-element set at maximum 161 satisfies every circuit clause except the upper-bound-151 clause. This is a native sanity check, not a formal encoding proof.
 
 - Whole target: UNKNOWN after 120 s. Incomplete 39.2 MB LRAT and DIMACS were removed with hashes retained in `sat-run-receipt.json`.
-- Fixed largest values 151 and 150: UNKNOWN after 600.04 s, 597.31 CPU s, 84.33 MB peak RSS; no proof was requested. Small log and reproducible DIMACS retained.
+- Fixed largest values 151 and 150: UNKNOWN after 600.04 s, 597.31 CPU s, 84.33 MB peak RSS; no proof was requested. The log and generator are retained.
 - Fixed largest values 148 and 100: custom encoding UNSAT in 8.69 s without proof. Raw LRAT 17.0 MB; dependency closure 6.7 MB. Original raw proof removed with a hash receipt.
 - Lean core BV encoding of 148/100: 265,741 variables, 796,997 clauses, 14.5 MB DIMACS; UNSAT in 20.01 CPU s without proof. Proof run: 21.36 CPU s, 53.75 wall s, 199.73 MB RSS; raw LRAT 22.85 MB. Dependency closure has 46,198 pure RUP additions, 3.08 MB; renumbered closure is 2.88 MB.
+- A different barrel-shift subset-sum encoding of 151/150, with 129,480 variables and 394,327 clauses, returned UNKNOWN after 600.06 wall seconds and 596.69 CPU seconds, with 110.94 MB peak RSS. A known maximum-161 witness satisfies its clauses and yields exactly 512 subset sums; this is a native encoding sanity check only.
 
 The core native LRAT checker validates both the original proof and the renumbered trimmed proof. **Trimming must renumber clause IDs and hints** because Lean's compact checker appends clauses and ignores explicit IDs. The unrenumbered trimmed stream fails that checker.
 
@@ -48,6 +79,6 @@ The native core result therefore cannot be counted or submitted as a finished th
 
 `PlainRUP.lean` contains an independently written transparent RUP checker and its soundness theorem, using only Mathlib imports. All recursion is structural. `PlainRUP.checkProof_sound` was Lean verified and audits to exactly the allowed three axioms. A small contradictory-CNF example passes `decide +kernel`.
 
-For a real certificate test, `encode_rup_data.py` extracts only the 42,725 initial clauses used by the core proof and consistently renames its 30,160 variables and all clause references. It emits 46,198 additions as packed natural-number data in `RUPData.lean` (~4.8 MB). The first validation load timed out at 60 s before a result. The declarations have now been split to reduce elaboration cost; a retry is pending. This is still a SAT checker experiment, not a proof of H1 or of its mathematical encoding.
+For a real certificate test, `encode_rup_data.py` extracts only the 42,725 initial clauses used by the core proof and consistently renames its 30,160 variables and all clause references. It emits 46,198 additions as packed natural-number data (~4.8 MB). The first validation load timed out at 60 s before a result. An independent native checker validated all steps in 2.68 seconds, but that is not a Lean theorem. The official 512 KiB source cap makes this generated file ineligible, so the bulky generated copy was removed with its hash retained. This remains a SAT checker experiment, not a proof of H1 or its mathematical encoding.
 
-All bulky raw proofs have reproducibility/hash receipts; the current retained artifacts are below 40 MB. The parent controls the shared Lean compiler slot and final publication.
+Completed or superseded large experiments have reproducibility/hash receipts. `space-cleanup-receipt.json` records removal of nine generated files totaling 42.3 MB; retained artifacts were 32.9 MB immediately afterward. The parent controls the shared Lean compiler slot and final publication.

@@ -1,0 +1,27 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+'BoolCliqueCover.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean:93:0: warning: Definition `checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'HostOneCliques.checked' depends on axioms: [propext]
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean:129:0: warning: Definition `pair_check` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean:156:0: warning: Definition `checked_triangles` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean:194:0: warning: Definition `listed_maps` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean:198:0: warning: Definition `listed_good` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem17/HostOneBoolCover.lean:240:0: warning: Definition `host_eq_published` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'HostOneCliques.exactly_twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCliques.host_triangle_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCliques.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCliques.host_eq_published' depends on axioms: [propext, Quot.sound]
+'HostOneCliques.published_pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCliques.published_triangle_free' depends on axioms: [propext, Classical.choice, Quot.sound]

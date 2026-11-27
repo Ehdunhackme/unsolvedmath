@@ -1,0 +1,68 @@
+name: Verify exact Lean target
+run-name: "Lean audit: ${{ inputs.problem }}"
+on:
+  workflow_dispatch:
+    inputs:
+      problem:
+        description: Exact published target ID
+        required: true
+        type: string
+      checker_commit:
+        description: Pinned open-math-agents commit (40 hex characters)
+        required: true
+        default: '7030dae25b6c9f2db6050843bcd565062b4f0824'
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: lean-audit-${{ inputs.problem }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      PROBLEM: ${{ inputs.problem }}
+      CHECKER_COMMIT: ${{ inputs.checker_commit }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Fetch pinned checker and Formal Conjectures
+        run: |
+          set -euo pipefail
+          [[ "$CHECKER_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$PROBLEM" =~ ^[A-Za-z0-9_.-]+$ ]]
+          test -f "candidates/$PROBLEM.lean"
+          git init -q "$RUNNER_TEMP/checker"
+          git -C "$RUNNER_TEMP/checker" remote add origin https://github.com/GuillaumeBAUD-coder/open-math-agents
+          git -C "$RUNNER_TEMP/checker" fetch -q --depth 1 origin "$CHECKER_COMMIT"
+          git -C "$RUNNER_TEMP/checker" checkout -q FETCH_HEAD
+          FC_COMMIT=$(python3 -c 'import json,os; print(json.load(open(os.environ["RUNNER_TEMP"]+"/checker/data/catalog.json"))["meta"]["upstreamCommit"])')
+          test "$FC_COMMIT" = '9097e2f90e66d2f6244209cb1c07f7120d17ec53'
+          git init -q "$RUNNER_TEMP/fc"
+          git -C "$RUNNER_TEMP/fc" remote add origin https://github.com/google-deepmind/formal-conjectures
+          git -C "$RUNNER_TEMP/fc" fetch -q --depth 1 origin "$FC_COMMIT"
+          git -C "$RUNNER_TEMP/fc" checkout -q FETCH_HEAD
+      - name: Install pinned Lean and obtain Mathlib cache
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/3cc76985a1becb3c03cd65c1c5007e6f186ae474/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          cd "$RUNNER_TEMP/fc"
+          "$HOME/.elan/bin/lake" exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = '0df444a360eaa60ab8c11dca51a86af692955474'
+      - name: Compile exact target and audit transitive axioms
+        run: |
+          python3 tools/verify.py --problem "$PROBLEM" --source "candidates/$PROBLEM.lean" \
+            --checker "$RUNNER_TEMP/checker" --fc "$RUNNER_TEMP/fc" \
+            --stage "$RUNNER_TEMP/stage" --output "$RUNNER_TEMP/receipt"
+      - name: Preserve compact verification receipt
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: lean-verdict
+          path: ${{ runner.temp }}/receipt
+          retention-days: 7
+          if-no-files-found: warn

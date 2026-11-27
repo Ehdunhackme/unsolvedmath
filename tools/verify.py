@@ -1,0 +1,95 @@
+"""Run the unmodified Left to Solve checker on exact pinned dependencies.
+
+Only the target's transitive source imports are staged. No Lean declaration or
+checker content is rewritten. The receipt records every staged input's SHA256.
+"""
+import argparse
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+parser = argparse.ArgumentParser()
+parser.add_argument('--problem', required=True)
+parser.add_argument('--source', type=Path, required=True)
+parser.add_argument('--checker', type=Path, required=True)
+parser.add_argument('--fc', type=Path, required=True)
+parser.add_argument('--stage', type=Path, required=True)
+parser.add_argument('--output', type=Path, required=True)
+args = parser.parse_args()
+if not re.fullmatch(r"[A-Za-z0-9_.'-]+", args.problem):
+    raise SystemExit('Invalid problem ID')
+repo, stage, out = args.checker.resolve(), args.stage.resolve(), args.output.resolve()
+stage.mkdir(parents=True, exist_ok=True)
+out.mkdir(parents=True, exist_ok=True)
+copied = {}
+
+def digest(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+def copy(relative):
+    source, target = repo / relative, stage / relative
+    target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(source, target)
+    copied[relative] = digest(source)
+    return source
+
+for name in ['check.sh', 'lint.py', 'oma_audit.lean']:
+    copy('tools/' + name)
+for name in ['catalog.json', 'extra.json', 'extra2.json', 'extra3.json.gz']:
+    if (repo / 'data' / name).exists():
+        copy('data/' + name)
+modules = {}
+for directory, prefix in [('reductions', 'OMAReductions.R_'), ('statements', 'OMAStatements.S_')]:
+    for path in (repo / directory).glob('*.lean'):
+        modules[prefix + re.sub('[^A-Za-z0-9]', '_', path.stem)] = f'{directory}/{path.name}'
+
+def visit(relative):
+    if relative in copied:
+        return
+    source = copy(relative)
+    for module in re.findall(r'^import\s+(\S+)', source.read_text(), re.M):
+        if module in modules:
+            visit(modules[module])
+
+target = args.problem
+while True:
+    match = re.fullmatch(r'(.+)\.R(\d{1,2})\.H([1-4])', target)
+    if not match:
+        break
+    visit(f'reductions/{match[1]}.R{match[2]}.lean')
+    target = match[1]
+if (repo / 'statements' / f'{target}.lean').exists():
+    visit(f'statements/{target}.lean')
+submission = stage / 'proofs' / f'{args.problem}.lean'
+submission.parent.mkdir(exist_ok=True)
+shutil.copyfile(args.source, submission)
+for module in re.findall(r'^import\s+(\S+)', submission.read_text(), re.M):
+    if module in modules:
+        visit(modules[module])
+
+def git_head(path):
+    return subprocess.check_output(['git', '-C', str(path), 'rev-parse', 'HEAD'], text=True).strip()
+
+manifest = {
+    'problem': args.problem,
+    'checker_repository': 'https://github.com/GuillaumeBAUD-coder/open-math-agents',
+    'checker_commit': git_head(repo),
+    'formal_conjectures_commit': git_head(args.fc),
+    'mathlib_commit': git_head(args.fc / '.lake/packages/mathlib'),
+    'sources_sha256': copied,
+    'submission_sha256': digest(submission),
+    'repository_commit': os.environ.get('GITHUB_SHA'),
+    'run_url': 'https://github.com/' + os.environ.get('GITHUB_REPOSITORY', '') + '/actions/runs/' + os.environ.get('GITHUB_RUN_ID', ''),
+}
+(out / 'inputs.json').write_text(json.dumps(manifest, indent=2) + '\n')
+env = dict(os.environ, OMA_FC=str(args.fc.resolve()))
+result = subprocess.run(['bash', 'tools/check.sh', f'proofs/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
+if (out / 'verdict.json').exists():
+    verdict = json.loads((out / 'verdict.json').read_text())
+    print(json.dumps(verdict, indent=2), flush=True)
+    (out / 'compiler.log').write_text(verdict.get('log', '') + '\n')
+raise SystemExit(result.returncode)

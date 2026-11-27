@@ -1,0 +1,15 @@
+{
+  "status": "checker_reporting_fault",
+  "counted": false,
+  "run": 46083556594,
+  "submission_sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b",
+  "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
+  "compiler_log_bytes": 230063,
+  "observed_final_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "failure": "tools/check.sh passed its compiler exit-code gate and reached the axiom parser, but invoking python3 with the 230063-byte log as one argument failed: Argument list too long. verdict.json is empty. No accepted checker verdict was produced.",
+  "repair": "Change proposition-valued def declarations to theorem declarations to eliminate defProp warnings, without modifying checker code or proof statements."
+}

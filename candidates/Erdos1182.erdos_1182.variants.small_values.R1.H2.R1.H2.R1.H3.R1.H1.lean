@@ -327,7 +327,7 @@ lemma balanced_capacity : ∀ t : Fin 3, ∀ i : Fin 5,
 def allocationLists : Fin 3 → Finset (Fin 5 → Fin 6) := ![{![0,2,4,0,4],![0,3,3,0,4],![0,4,1,1,4]},{![0,1,4,1,5],![0,2,4,0,5],![0,2,5,0,4],![0,3,2,1,5],![0,3,3,0,5],![0,3,4,0,4],![0,4,1,1,5]},{![0,1,5,1,5],![0,2,5,0,5],![0,3,4,0,5],![0,3,5,0,4],![0,4,0,4,4],![0,4,1,2,5],![0,4,2,1,5],![0,5,1,1,5]}]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allocationCheck10 : AllocationCheck 10 34 (capacities 0) (allocationLists 0) := by
+theorem allocationCheck10 : AllocationCheck 10 34 (capacities 0) (allocationLists 0) := by
   decide +kernel
 
 end Problem14.H3
@@ -1180,25 +1180,25 @@ def sourceRows (k j u : Nat) : Nat := DeletionRows.remaining 10 (fun v => baseRo
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 56 8 0 = true := by decide +kernel
+theorem allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 56 8 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 56 8 1 = true := by decide +kernel
+theorem allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 56 8 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 56 8 2 = true := by decide +kernel
+theorem allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 56 8 2 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 56 8 3 = true := by decide +kernel
+theorem allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 56 8 3 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 56 8 4 = true := by decide +kernel
+theorem allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 56 8 4 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock5 : CheckedBlocks.block (generatorChecker) 56 8 5 = true := by decide +kernel
+theorem allGeneratorsBlock5 : CheckedBlocks.block (generatorChecker) 56 8 5 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock6 : CheckedBlocks.block (generatorChecker) 56 8 6 = true := by decide +kernel
+theorem allGeneratorsBlock6 : CheckedBlocks.block (generatorChecker) 56 8 6 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem allGenerators : (List.range 56).all (generatorChecker) = true := by
@@ -1214,14 +1214,14 @@ theorem allGenerators : (List.range 56).all (generatorChecker) = true := by
   · exact allGeneratorsBlock6
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel
+theorem checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedGenerators : NumericPermutations.checkGenerators 10 edgeCount generatorCount pairs values actions = true :=
   Bool.and_eq_true_iff.mpr ⟨checkedEdges, allGenerators⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel
+theorem checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer0 : (List.range 1).all (parentChecker 0) = true := by
@@ -1231,10 +1231,10 @@ theorem checkedLayer0 : (List.range 1).all (parentChecker 0) = true := by
   · exact checkedLayer0Block0
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel
+theorem checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel
+theorem checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer1 : (List.range 5).all (parentChecker 1) = true := by
@@ -1245,76 +1245,76 @@ theorem checkedLayer1 : (List.range 5).all (parentChecker 1) = true := by
   · exact checkedLayer1Block1
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block0 : CheckedBlocks.block (parentChecker 2) 24 1 0 = true := by decide +kernel
+theorem checkedLayer2Block0 : CheckedBlocks.block (parentChecker 2) 24 1 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block1 : CheckedBlocks.block (parentChecker 2) 24 1 1 = true := by decide +kernel
+theorem checkedLayer2Block1 : CheckedBlocks.block (parentChecker 2) 24 1 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block2 : CheckedBlocks.block (parentChecker 2) 24 1 2 = true := by decide +kernel
+theorem checkedLayer2Block2 : CheckedBlocks.block (parentChecker 2) 24 1 2 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block3 : CheckedBlocks.block (parentChecker 2) 24 1 3 = true := by decide +kernel
+theorem checkedLayer2Block3 : CheckedBlocks.block (parentChecker 2) 24 1 3 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block4 : CheckedBlocks.block (parentChecker 2) 24 1 4 = true := by decide +kernel
+theorem checkedLayer2Block4 : CheckedBlocks.block (parentChecker 2) 24 1 4 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block5 : CheckedBlocks.block (parentChecker 2) 24 1 5 = true := by decide +kernel
+theorem checkedLayer2Block5 : CheckedBlocks.block (parentChecker 2) 24 1 5 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block6 : CheckedBlocks.block (parentChecker 2) 24 1 6 = true := by decide +kernel
+theorem checkedLayer2Block6 : CheckedBlocks.block (parentChecker 2) 24 1 6 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block7 : CheckedBlocks.block (parentChecker 2) 24 1 7 = true := by decide +kernel
+theorem checkedLayer2Block7 : CheckedBlocks.block (parentChecker 2) 24 1 7 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block8 : CheckedBlocks.block (parentChecker 2) 24 1 8 = true := by decide +kernel
+theorem checkedLayer2Block8 : CheckedBlocks.block (parentChecker 2) 24 1 8 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block9 : CheckedBlocks.block (parentChecker 2) 24 1 9 = true := by decide +kernel
+theorem checkedLayer2Block9 : CheckedBlocks.block (parentChecker 2) 24 1 9 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block10 : CheckedBlocks.block (parentChecker 2) 24 1 10 = true := by decide +kernel
+theorem checkedLayer2Block10 : CheckedBlocks.block (parentChecker 2) 24 1 10 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block11 : CheckedBlocks.block (parentChecker 2) 24 1 11 = true := by decide +kernel
+theorem checkedLayer2Block11 : CheckedBlocks.block (parentChecker 2) 24 1 11 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block12 : CheckedBlocks.block (parentChecker 2) 24 1 12 = true := by decide +kernel
+theorem checkedLayer2Block12 : CheckedBlocks.block (parentChecker 2) 24 1 12 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block13 : CheckedBlocks.block (parentChecker 2) 24 1 13 = true := by decide +kernel
+theorem checkedLayer2Block13 : CheckedBlocks.block (parentChecker 2) 24 1 13 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block14 : CheckedBlocks.block (parentChecker 2) 24 1 14 = true := by decide +kernel
+theorem checkedLayer2Block14 : CheckedBlocks.block (parentChecker 2) 24 1 14 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block15 : CheckedBlocks.block (parentChecker 2) 24 1 15 = true := by decide +kernel
+theorem checkedLayer2Block15 : CheckedBlocks.block (parentChecker 2) 24 1 15 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block16 : CheckedBlocks.block (parentChecker 2) 24 1 16 = true := by decide +kernel
+theorem checkedLayer2Block16 : CheckedBlocks.block (parentChecker 2) 24 1 16 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block17 : CheckedBlocks.block (parentChecker 2) 24 1 17 = true := by decide +kernel
+theorem checkedLayer2Block17 : CheckedBlocks.block (parentChecker 2) 24 1 17 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block18 : CheckedBlocks.block (parentChecker 2) 24 1 18 = true := by decide +kernel
+theorem checkedLayer2Block18 : CheckedBlocks.block (parentChecker 2) 24 1 18 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block19 : CheckedBlocks.block (parentChecker 2) 24 1 19 = true := by decide +kernel
+theorem checkedLayer2Block19 : CheckedBlocks.block (parentChecker 2) 24 1 19 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block20 : CheckedBlocks.block (parentChecker 2) 24 1 20 = true := by decide +kernel
+theorem checkedLayer2Block20 : CheckedBlocks.block (parentChecker 2) 24 1 20 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block21 : CheckedBlocks.block (parentChecker 2) 24 1 21 = true := by decide +kernel
+theorem checkedLayer2Block21 : CheckedBlocks.block (parentChecker 2) 24 1 21 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block22 : CheckedBlocks.block (parentChecker 2) 24 1 22 = true := by decide +kernel
+theorem checkedLayer2Block22 : CheckedBlocks.block (parentChecker 2) 24 1 22 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer2Block23 : CheckedBlocks.block (parentChecker 2) 24 1 23 = true := by decide +kernel
+theorem checkedLayer2Block23 : CheckedBlocks.block (parentChecker 2) 24 1 23 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer2 : (List.range 24).all (parentChecker 2) = true := by
@@ -1369,7 +1369,7 @@ theorem packedCoverage (d : Finset (Sym2 (Fin 10)))
     (by decide) pairs values actions count layer witness checkedGenerators closedCoverage d hd hk
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def validLayersChecked : (List.range (depth+1)).all (fun k =>
+theorem validLayersChecked : (List.range (depth+1)).all (fun k =>
     (List.range (count k)).all (fun j => valid edgeCount (layer k j))) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -1379,10 +1379,10 @@ theorem layer_index_bound (k j : Nat) (hk : k ≤ depth) (hj : j < count k) :
   exact (valid_iff _ _).mp (List.all_eq_true.mp h j (List.mem_range.mpr hj))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel
+theorem checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel
+theorem checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem baseRow_value (u : Nat) (hu : u < 10) :
@@ -1486,19 +1486,19 @@ def sourceRows (k j u : Nat) : Nat := DeletionRows.remaining 10 (fun v => baseRo
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel
+theorem allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel
+theorem allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel
+theorem allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel
+theorem allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel
+theorem allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem allGenerators : (List.range 39).all (generatorChecker) = true := by
@@ -1512,14 +1512,14 @@ theorem allGenerators : (List.range 39).all (generatorChecker) = true := by
   · exact allGeneratorsBlock4
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel
+theorem checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedGenerators : NumericPermutations.checkGenerators 10 edgeCount generatorCount pairs values actions = true :=
   Bool.and_eq_true_iff.mpr ⟨checkedEdges, allGenerators⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel
+theorem checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer0 : (List.range 1).all (parentChecker 0) = true := by
@@ -1529,10 +1529,10 @@ theorem checkedLayer0 : (List.range 1).all (parentChecker 0) = true := by
   · exact checkedLayer0Block0
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel
+theorem checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel
+theorem checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer1 : (List.range 5).all (parentChecker 1) = true := by
@@ -1564,7 +1564,7 @@ theorem packedCoverage (d : Finset (Sym2 (Fin 10)))
     (by decide) pairs values actions count layer witness checkedGenerators closedCoverage d hd hk
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def validLayersChecked : (List.range (depth+1)).all (fun k =>
+theorem validLayersChecked : (List.range (depth+1)).all (fun k =>
     (List.range (count k)).all (fun j => valid edgeCount (layer k j))) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -1574,10 +1574,10 @@ theorem layer_index_bound (k j : Nat) (hk : k ≤ depth) (hj : j < count k) :
   exact (valid_iff _ _).mp (List.all_eq_true.mp h j (List.mem_range.mpr hj))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel
+theorem checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel
+theorem checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem baseRow_value (u : Nat) (hu : u < 10) :
@@ -1682,19 +1682,19 @@ def sourceRows (k j u : Nat) : Nat := DeletionRows.remaining 10 (fun v => baseRo
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel
+theorem allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel
+theorem allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel
+theorem allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel
+theorem allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel
+theorem allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem allGenerators : (List.range 39).all (generatorChecker) = true := by
@@ -1708,14 +1708,14 @@ theorem allGenerators : (List.range 39).all (generatorChecker) = true := by
   · exact allGeneratorsBlock4
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel
+theorem checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedGenerators : NumericPermutations.checkGenerators 10 edgeCount generatorCount pairs values actions = true :=
   Bool.and_eq_true_iff.mpr ⟨checkedEdges, allGenerators⟩
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel
+theorem checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer0 : (List.range 1).all (parentChecker 0) = true := by
@@ -1725,10 +1725,10 @@ theorem checkedLayer0 : (List.range 1).all (parentChecker 0) = true := by
   · exact checkedLayer0Block0
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel
+theorem checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel
+theorem checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem checkedLayer1 : (List.range 5).all (parentChecker 1) = true := by
@@ -1760,7 +1760,7 @@ theorem packedCoverage (d : Finset (Sym2 (Fin 10)))
     (by decide) pairs values actions count layer witness checkedGenerators closedCoverage d hd hk
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def validLayersChecked : (List.range (depth+1)).all (fun k =>
+theorem validLayersChecked : (List.range (depth+1)).all (fun k =>
     (List.range (count k)).all (fun j => valid edgeCount (layer k j))) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
@@ -1770,10 +1770,10 @@ theorem layer_index_bound (k j : Nat) (hk : k ≤ depth) (hj : j < count k) :
   exact (valid_iff _ _).mp (List.all_eq_true.mp h j (List.mem_range.mpr hj))
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel
+theorem checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel
+theorem checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
 theorem baseRow_value (u : Nat) (hu : u < 10) :
@@ -2107,7 +2107,7 @@ theorem common_bound_of_checked (k bound : Nat)
   exact hc.trans hbound
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checked4 : BoolCliqueCover.check rawAdj (accept 3) 4 (List.range 19) [] = true := by
+theorem checked4 : BoolCliqueCover.check rawAdj (accept 3) 4 (List.range 19) [] = true := by
   decide +kernel
 
 theorem bound4 (s : Finset (Fin 19)) (hs : target.IsNClique 4 s) :
@@ -2115,7 +2115,7 @@ theorem bound4 (s : Finset (Fin 19)) (hs : target.IsNClique 4 s) :
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def checked5 : BoolCliqueCover.check rawAdj (accept 1) 5 (List.range 19) [] = true := by
+theorem checked5 : BoolCliqueCover.check rawAdj (accept 1) 5 (List.range 19) [] = true := by
   decide +kernel
 
 theorem bound5 (s : Finset (Fin 19)) (hs : target.IsNClique 5 s) :
@@ -2129,11 +2129,11 @@ instance : DecidableRel host.Adj := fun i j =>
   inferInstanceAs (Decidable ((targetᶜ).Adj i j))
 
 set_option maxRecDepth 100000 in
-def checked_triangles :
+theorem checked_triangles :
     BoolCliqueCover.check rawHostAdj (fun _ => false) 3 (List.range 19) [] = true := by
   decide +kernel
 
-def edge_check : ∀ i j : Fin 19, host.Adj i j → rawHostAdj i.val j.val = true := by
+theorem edge_check : ∀ i j : Fin 19, host.Adj i j → rawHostAdj i.val j.val = true := by
   decide +kernel
 
 theorem host_edges (v w : Nat) (h : (host.map Fin.valEmbedding).Adj v w) :
@@ -2169,11 +2169,11 @@ instance : DecidableRel hostOther.Adj := fun i j =>
 
 def rawOtherAdj (v w : Nat) : Bool := (originalRowsOther.getD v 0).testBit w
 set_option maxRecDepth 100000 in
-def checked_other_triangles :
+theorem checked_other_triangles :
     BoolCliqueCover.check rawOtherAdj (fun _ => false) 3 (List.range 19) [] = true := by
   decide +kernel
 
-def other_edge_check : ∀ i j : Fin 19, hostOther.Adj i j → rawOtherAdj i.val j.val = true := by
+theorem other_edge_check : ∀ i j : Fin 19, hostOther.Adj i j → rawOtherAdj i.val j.val = true := by
   decide +kernel
 
 theorem other_host_edges (v w : Nat) (h : (hostOther.map Fin.valEmbedding).Adj v w) :
@@ -2201,13 +2201,13 @@ instance (mask : Nat) : DecidableRel (encoded mask).Adj := fun i j =>
   inferInstanceAs (Decidable (i ≠ j ∧ mask.testBit ((min i j).val*19+(max i j).val) = true))
 def mask0 : Nat := 58280081588215833825809426976908018284710095956426369088135680073876544451713796438080
 
-def encoded0_eq : host = encoded mask0 := by
+theorem encoded0_eq : host = encoded mask0 := by
   have h : ∀ i j : Fin 19, host.Adj i j ↔ (encoded mask0).Adj i j := by decide +kernel
   ext i j
   exact h i j
 def mask1 : Nat := 12222239170092908889127253311949034132647618607214953492547000784645901871293095398160665856
 
-def encoded1_eq : hostOther = encoded mask1 := by
+theorem encoded1_eq : hostOther = encoded mask1 := by
   have h : ∀ i j : Fin 19, hostOther.Adj i j ↔ (encoded mask1).Adj i j := by decide +kernel
   ext i j
   exact h i j
@@ -2515,62 +2515,62 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(7,248), (3,248), (5,248), (2,248), (0,62200), (1,62200), (6,248)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 7 st0 = false := by
+theorem ok0 : bitSearch source target 19 7 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(7,244), (3,244), (5,244), (2,244), (0,62196), (1,62196), (6,244)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 7 st1 = false := by
+theorem ok1 : bitSearch source target 19 7 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(7,12908), (3,12908), (5,12908), (2,12908), (0,62188), (1,62188), (6,12908)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 7 st2 = false := by
+theorem ok2 : bitSearch source target 19 7 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(7,49820), (3,49820), (5,49820), (2,49820), (0,62172), (1,62172), (6,49820)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 7 st3 = false := by
+theorem ok3 : bitSearch source target 19 7 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(7,12828), (3,12828), (5,12828), (2,12828), (0,62140), (1,62140), (6,12828)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 7 st4 = false := by
+theorem ok4 : bitSearch source target 19 7 st4 = false := by
   decide +kernel
 def st5 : List (Nat × Nat) := [(7,49708), (3,49708), (5,49708), (2,49708), (0,62076), (1,62076), (6,49708)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 7 st5 = false := by
+theorem ok5 : bitSearch source target 19 7 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(7,61680), (3,61680), (5,61680), (2,61680), (0,61692), (1,61692), (6,61680)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 7 st6 = false := by
+theorem ok6 : bitSearch source target 19 7 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(7,57936), (3,57936), (5,57936), (2,57936), (0,58108), (1,58108), (6,57936)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 7 st7 = false := by
+theorem ok7 : bitSearch source target 19 7 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(7,53840), (3,53840), (5,53840), (2,53840), (0,54012), (1,54012), (6,53840)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 7 st8 = false := by
+theorem ok8 : bitSearch source target 19 7 st8 = false := by
   decide +kernel
 def st9 : List (Nat × Nat) := [(7,45728), (3,45728), (5,45728), (2,45728), (0,45820), (1,45820), (6,45728)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 7 st9 = false := by
+theorem ok9 : bitSearch source target 19 7 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(7,29344), (3,29344), (5,29344), (2,29344), (0,29436), (1,29436), (6,29344)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 7 st10 = false := by
+theorem ok10 : bitSearch source target 19 7 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(4,62204), (7,62204), (3,62204), (5,62204), (2,62204), (0,62204), (1,62204), (6,62204)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 8 st11 = false := by
+theorem ok11 : bitSearch source target 19 8 st11 = false := by
   refine bitSearch_false_of_branches source target 19 7 4 62204 [(7,62204), (3,62204), (5,62204), (2,62204), (0,62204), (1,62204), (6,62204)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -2631,52 +2631,52 @@ def ok11 : bitSearch source target 19 8 st11 = false := by
 def st12 : List (Nat × Nat) := [(4,62190), (7,12910), (3,12910), (5,12910), (2,12910), (0,12910), (1,12910), (6,12910)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 8 st12 = false := by
+theorem ok12 : bitSearch source target 19 8 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(4,62174), (7,49822), (3,49822), (5,49822), (2,49822), (0,49822), (1,49822), (6,49822)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 8 st13 = false := by
+theorem ok13 : bitSearch source target 19 8 st13 = false := by
   decide +kernel
 def st14 : List (Nat × Nat) := [(4,62142), (7,12830), (3,12830), (5,12830), (2,12830), (0,12830), (1,12830), (6,12830)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 8 st14 = false := by
+theorem ok14 : bitSearch source target 19 8 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(4,62078), (7,49710), (3,49710), (5,49710), (2,49710), (0,49710), (1,49710), (6,49710)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 8 st15 = false := by
+theorem ok15 : bitSearch source target 19 8 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(4,61694), (7,61682), (3,61682), (5,61682), (2,61682), (0,61682), (1,61682), (6,61682)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 8 st16 = false := by
+theorem ok16 : bitSearch source target 19 8 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(4,58110), (7,57938), (3,57938), (5,57938), (2,57938), (0,57938), (1,57938), (6,57938)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 8 st17 = false := by
+theorem ok17 : bitSearch source target 19 8 st17 = false := by
   decide +kernel
 def st18 : List (Nat × Nat) := [(4,54014), (7,53842), (3,53842), (5,53842), (2,53842), (0,53842), (1,53842), (6,53842)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 8 st18 = false := by
+theorem ok18 : bitSearch source target 19 8 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(4,45822), (7,45730), (3,45730), (5,45730), (2,45730), (0,45730), (1,45730), (6,45730)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 8 st19 = false := by
+theorem ok19 : bitSearch source target 19 8 st19 = false := by
   decide +kernel
 def st20 : List (Nat × Nat) := [(4,29438), (7,29346), (3,29346), (5,29346), (2,29346), (0,29346), (1,29346), (6,29346)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok20 : bitSearch source target 19 8 st20 = false := by
+theorem ok20 : bitSearch source target 19 8 st20 = false := by
   decide +kernel
 def st21 : List (Nat × Nat) := [(8,62206), (4,62206), (7,62206), (3,62206), (5,62206), (2,62206), (0,62206), (1,62206), (6,62206)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok21 : bitSearch source target 19 9 st21 = false := by
+theorem ok21 : bitSearch source target 19 9 st21 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 62206 [(4,62206), (7,62206), (3,62206), (5,62206), (2,62206), (0,62206), (1,62206), (6,62206)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -2734,52 +2734,52 @@ def ok21 : bitSearch source target 19 9 st21 = false := by
 def st22 : List (Nat × Nat) := [(4,62189), (7,12909), (3,12909), (5,12909), (2,12909), (0,12909), (1,12909), (6,12909)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok22 : bitSearch source target 19 8 st22 = false := by
+theorem ok22 : bitSearch source target 19 8 st22 = false := by
   decide +kernel
 def st23 : List (Nat × Nat) := [(4,62173), (7,49821), (3,49821), (5,49821), (2,49821), (0,49821), (1,49821), (6,49821)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok23 : bitSearch source target 19 8 st23 = false := by
+theorem ok23 : bitSearch source target 19 8 st23 = false := by
   decide +kernel
 def st24 : List (Nat × Nat) := [(4,62141), (7,12829), (3,12829), (5,12829), (2,12829), (0,12829), (1,12829), (6,12829)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok24 : bitSearch source target 19 8 st24 = false := by
+theorem ok24 : bitSearch source target 19 8 st24 = false := by
   decide +kernel
 def st25 : List (Nat × Nat) := [(4,62077), (7,49709), (3,49709), (5,49709), (2,49709), (0,49709), (1,49709), (6,49709)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok25 : bitSearch source target 19 8 st25 = false := by
+theorem ok25 : bitSearch source target 19 8 st25 = false := by
   decide +kernel
 def st26 : List (Nat × Nat) := [(4,61693), (7,61681), (3,61681), (5,61681), (2,61681), (0,61681), (1,61681), (6,61681)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok26 : bitSearch source target 19 8 st26 = false := by
+theorem ok26 : bitSearch source target 19 8 st26 = false := by
   decide +kernel
 def st27 : List (Nat × Nat) := [(4,58109), (7,57937), (3,57937), (5,57937), (2,57937), (0,57937), (1,57937), (6,57937)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok27 : bitSearch source target 19 8 st27 = false := by
+theorem ok27 : bitSearch source target 19 8 st27 = false := by
   decide +kernel
 def st28 : List (Nat × Nat) := [(4,54013), (7,53841), (3,53841), (5,53841), (2,53841), (0,53841), (1,53841), (6,53841)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok28 : bitSearch source target 19 8 st28 = false := by
+theorem ok28 : bitSearch source target 19 8 st28 = false := by
   decide +kernel
 def st29 : List (Nat × Nat) := [(4,45821), (7,45729), (3,45729), (5,45729), (2,45729), (0,45729), (1,45729), (6,45729)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok29 : bitSearch source target 19 8 st29 = false := by
+theorem ok29 : bitSearch source target 19 8 st29 = false := by
   decide +kernel
 def st30 : List (Nat × Nat) := [(4,29437), (7,29345), (3,29345), (5,29345), (2,29345), (0,29345), (1,29345), (6,29345)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok30 : bitSearch source target 19 8 st30 = false := by
+theorem ok30 : bitSearch source target 19 8 st30 = false := by
   decide +kernel
 def st31 : List (Nat × Nat) := [(8,62205), (4,62205), (7,62205), (3,62205), (5,62205), (2,62205), (0,62205), (1,62205), (6,62205)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok31 : bitSearch source target 19 9 st31 = false := by
+theorem ok31 : bitSearch source target 19 9 st31 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 62205 [(4,62205), (7,62205), (3,62205), (5,62205), (2,62205), (0,62205), (1,62205), (6,62205)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -2837,62 +2837,62 @@ def ok31 : bitSearch source target 19 9 st31 = false := by
 def st32 : List (Nat × Nat) := [(7,242), (3,242), (5,242), (2,242), (0,462066), (1,462066), (6,242)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok32 : bitSearch source target 19 7 st32 = false := by
+theorem ok32 : bitSearch source target 19 7 st32 = false := by
   decide +kernel
 def st33 : List (Nat × Nat) := [(7,241), (3,241), (5,241), (2,241), (0,462065), (1,462065), (6,241)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok33 : bitSearch source target 19 7 st33 = false := by
+theorem ok33 : bitSearch source target 19 7 st33 = false := by
   decide +kernel
 def st34 : List (Nat × Nat) := [(7,197731), (3,197731), (5,197731), (2,197731), (0,462051), (1,462051), (6,197731)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok34 : bitSearch source target 19 7 st34 = false := by
+theorem ok34 : bitSearch source target 19 7 st34 = false := by
   decide +kernel
 def st35 : List (Nat × Nat) := [(7,265363), (3,265363), (5,265363), (2,265363), (0,462035), (1,462035), (6,265363)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok35 : bitSearch source target 19 7 st35 = false := by
+theorem ok35 : bitSearch source target 19 7 st35 = false := by
   decide +kernel
 def st36 : List (Nat × Nat) := [(7,197651), (3,197651), (5,197651), (2,197651), (0,462003), (1,462003), (6,197651)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok36 : bitSearch source target 19 7 st36 = false := by
+theorem ok36 : bitSearch source target 19 7 st36 = false := by
   decide +kernel
 def st37 : List (Nat × Nat) := [(7,265251), (3,265251), (5,265251), (2,265251), (0,461939), (1,461939), (6,265251)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok37 : bitSearch source target 19 7 st37 = false := by
+theorem ok37 : bitSearch source target 19 7 st37 = false := by
   decide +kernel
 def st38 : List (Nat × Nat) := [(7,461040), (3,461040), (5,461040), (2,461040), (0,461043), (1,461043), (6,461040)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok38 : bitSearch source target 19 7 st38 = false := by
+theorem ok38 : bitSearch source target 19 7 st38 = false := by
   decide +kernel
 def st39 : List (Nat × Nat) := [(7,459936), (3,459936), (5,459936), (2,459936), (0,460019), (1,460019), (6,459936)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok39 : bitSearch source target 19 7 st39 = false := by
+theorem ok39 : bitSearch source target 19 7 st39 = false := by
   decide +kernel
 def st40 : List (Nat × Nat) := [(7,396368), (3,396368), (5,396368), (2,396368), (0,396531), (1,396531), (6,396368)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok40 : bitSearch source target 19 7 st40 = false := by
+theorem ok40 : bitSearch source target 19 7 st40 = false := by
   decide +kernel
 def st41 : List (Nat × Nat) := [(7,330832), (3,330832), (5,330832), (2,330832), (0,330995), (1,330995), (6,330832)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok41 : bitSearch source target 19 7 st41 = false := by
+theorem ok41 : bitSearch source target 19 7 st41 = false := by
   decide +kernel
 def st42 : List (Nat × Nat) := [(7,199840), (3,199840), (5,199840), (2,199840), (0,199923), (1,199923), (6,199840)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok42 : bitSearch source target 19 7 st42 = false := by
+theorem ok42 : bitSearch source target 19 7 st42 = false := by
   decide +kernel
 def st43 : List (Nat × Nat) := [(4,462067), (7,462067), (3,462067), (5,462067), (2,462067), (0,462067), (1,462067), (6,462067)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok43 : bitSearch source target 19 8 st43 = false := by
+theorem ok43 : bitSearch source target 19 8 st43 = false := by
   refine bitSearch_false_of_branches source target 19 7 4 462067 [(7,462067), (3,462067), (5,462067), (2,462067), (0,462067), (1,462067), (6,462067)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -2953,52 +2953,52 @@ def ok43 : bitSearch source target 19 8 st43 = false := by
 def st44 : List (Nat × Nat) := [(4,462059), (7,197739), (3,197739), (5,197739), (2,197739), (0,197739), (1,197739), (6,197739)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok44 : bitSearch source target 19 8 st44 = false := by
+theorem ok44 : bitSearch source target 19 8 st44 = false := by
   decide +kernel
 def st45 : List (Nat × Nat) := [(4,462043), (7,265371), (3,265371), (5,265371), (2,265371), (0,265371), (1,265371), (6,265371)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok45 : bitSearch source target 19 8 st45 = false := by
+theorem ok45 : bitSearch source target 19 8 st45 = false := by
   decide +kernel
 def st46 : List (Nat × Nat) := [(4,462011), (7,197659), (3,197659), (5,197659), (2,197659), (0,197659), (1,197659), (6,197659)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok46 : bitSearch source target 19 8 st46 = false := by
+theorem ok46 : bitSearch source target 19 8 st46 = false := by
   decide +kernel
 def st47 : List (Nat × Nat) := [(4,461947), (7,265259), (3,265259), (5,265259), (2,265259), (0,265259), (1,265259), (6,265259)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok47 : bitSearch source target 19 8 st47 = false := by
+theorem ok47 : bitSearch source target 19 8 st47 = false := by
   decide +kernel
 def st48 : List (Nat × Nat) := [(4,461051), (7,461048), (3,461048), (5,461048), (2,461048), (0,461048), (1,461048), (6,461048)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok48 : bitSearch source target 19 8 st48 = false := by
+theorem ok48 : bitSearch source target 19 8 st48 = false := by
   decide +kernel
 def st49 : List (Nat × Nat) := [(4,460027), (7,459944), (3,459944), (5,459944), (2,459944), (0,459944), (1,459944), (6,459944)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok49 : bitSearch source target 19 8 st49 = false := by
+theorem ok49 : bitSearch source target 19 8 st49 = false := by
   decide +kernel
 def st50 : List (Nat × Nat) := [(4,396539), (7,396376), (3,396376), (5,396376), (2,396376), (0,396376), (1,396376), (6,396376)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok50 : bitSearch source target 19 8 st50 = false := by
+theorem ok50 : bitSearch source target 19 8 st50 = false := by
   decide +kernel
 def st51 : List (Nat × Nat) := [(4,331003), (7,330840), (3,330840), (5,330840), (2,330840), (0,330840), (1,330840), (6,330840)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok51 : bitSearch source target 19 8 st51 = false := by
+theorem ok51 : bitSearch source target 19 8 st51 = false := by
   decide +kernel
 def st52 : List (Nat × Nat) := [(4,199931), (7,199848), (3,199848), (5,199848), (2,199848), (0,199848), (1,199848), (6,199848)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok52 : bitSearch source target 19 8 st52 = false := by
+theorem ok52 : bitSearch source target 19 8 st52 = false := by
   decide +kernel
 def st53 : List (Nat × Nat) := [(8,462075), (4,462075), (7,462075), (3,462075), (5,462075), (2,462075), (0,462075), (1,462075), (6,462075)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok53 : bitSearch source target 19 9 st53 = false := by
+theorem ok53 : bitSearch source target 19 9 st53 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 462075 [(4,462075), (7,462075), (3,462075), (5,462075), (2,462075), (0,462075), (1,462075), (6,462075)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3056,52 +3056,52 @@ def ok53 : bitSearch source target 19 9 st53 = false := by
 def st54 : List (Nat × Nat) := [(4,462055), (7,197735), (3,197735), (5,197735), (2,197735), (0,197735), (1,197735), (6,197735)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok54 : bitSearch source target 19 8 st54 = false := by
+theorem ok54 : bitSearch source target 19 8 st54 = false := by
   decide +kernel
 def st55 : List (Nat × Nat) := [(4,462039), (7,265367), (3,265367), (5,265367), (2,265367), (0,265367), (1,265367), (6,265367)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok55 : bitSearch source target 19 8 st55 = false := by
+theorem ok55 : bitSearch source target 19 8 st55 = false := by
   decide +kernel
 def st56 : List (Nat × Nat) := [(4,462007), (7,197655), (3,197655), (5,197655), (2,197655), (0,197655), (1,197655), (6,197655)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok56 : bitSearch source target 19 8 st56 = false := by
+theorem ok56 : bitSearch source target 19 8 st56 = false := by
   decide +kernel
 def st57 : List (Nat × Nat) := [(4,461943), (7,265255), (3,265255), (5,265255), (2,265255), (0,265255), (1,265255), (6,265255)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok57 : bitSearch source target 19 8 st57 = false := by
+theorem ok57 : bitSearch source target 19 8 st57 = false := by
   decide +kernel
 def st58 : List (Nat × Nat) := [(4,461047), (7,461044), (3,461044), (5,461044), (2,461044), (0,461044), (1,461044), (6,461044)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok58 : bitSearch source target 19 8 st58 = false := by
+theorem ok58 : bitSearch source target 19 8 st58 = false := by
   decide +kernel
 def st59 : List (Nat × Nat) := [(4,460023), (7,459940), (3,459940), (5,459940), (2,459940), (0,459940), (1,459940), (6,459940)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok59 : bitSearch source target 19 8 st59 = false := by
+theorem ok59 : bitSearch source target 19 8 st59 = false := by
   decide +kernel
 def st60 : List (Nat × Nat) := [(4,396535), (7,396372), (3,396372), (5,396372), (2,396372), (0,396372), (1,396372), (6,396372)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok60 : bitSearch source target 19 8 st60 = false := by
+theorem ok60 : bitSearch source target 19 8 st60 = false := by
   decide +kernel
 def st61 : List (Nat × Nat) := [(4,330999), (7,330836), (3,330836), (5,330836), (2,330836), (0,330836), (1,330836), (6,330836)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok61 : bitSearch source target 19 8 st61 = false := by
+theorem ok61 : bitSearch source target 19 8 st61 = false := by
   decide +kernel
 def st62 : List (Nat × Nat) := [(4,199927), (7,199844), (3,199844), (5,199844), (2,199844), (0,199844), (1,199844), (6,199844)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok62 : bitSearch source target 19 8 st62 = false := by
+theorem ok62 : bitSearch source target 19 8 st62 = false := by
   decide +kernel
 def st63 : List (Nat × Nat) := [(8,462071), (4,462071), (7,462071), (3,462071), (5,462071), (2,462071), (0,462071), (1,462071), (6,462071)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok63 : bitSearch source target 19 9 st63 = false := by
+theorem ok63 : bitSearch source target 19 9 st63 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 462071 [(4,462071), (7,462071), (3,462071), (5,462071), (2,462071), (0,462071), (1,462071), (6,462071)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3159,52 +3159,52 @@ def ok63 : bitSearch source target 19 9 st63 = false := by
 def st64 : List (Nat × Nat) := [(4,210542), (7,12910), (3,12910), (5,12910), (2,12910), (0,12910), (1,12910), (6,12910)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok64 : bitSearch source target 19 8 st64 = false := by
+theorem ok64 : bitSearch source target 19 8 st64 = false := by
   decide +kernel
 def st65 : List (Nat × Nat) := [(4,210541), (7,12909), (3,12909), (5,12909), (2,12909), (0,12909), (1,12909), (6,12909)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok65 : bitSearch source target 19 8 st65 = false := by
+theorem ok65 : bitSearch source target 19 8 st65 = false := by
   decide +kernel
 def st66 : List (Nat × Nat) := [(4,210539), (7,197739), (3,197739), (5,197739), (2,197739), (0,197739), (1,197739), (6,197739)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok66 : bitSearch source target 19 8 st66 = false := by
+theorem ok66 : bitSearch source target 19 8 st66 = false := by
   decide +kernel
 def st67 : List (Nat × Nat) := [(4,210535), (7,197735), (3,197735), (5,197735), (2,197735), (0,197735), (1,197735), (6,197735)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok67 : bitSearch source target 19 8 st67 = false := by
+theorem ok67 : bitSearch source target 19 8 st67 = false := by
   decide +kernel
 def st68 : List (Nat × Nat) := [(4,210479), (7,210447), (3,210447), (5,210447), (2,210447), (0,210447), (1,210447), (6,210447)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok68 : bitSearch source target 19 8 st68 = false := by
+theorem ok68 : bitSearch source target 19 8 st68 = false := by
   decide +kernel
 def st69 : List (Nat × Nat) := [(4,206447), (7,205379), (3,205379), (5,205379), (2,205379), (0,205379), (1,205379), (6,205379)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok69 : bitSearch source target 19 8 st69 = false := by
+theorem ok69 : bitSearch source target 19 8 st69 = false := by
   decide +kernel
 def st70 : List (Nat × Nat) := [(4,202351), (7,201283), (3,201283), (5,201283), (2,201283), (0,201283), (1,201283), (6,201283)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok70 : bitSearch source target 19 8 st70 = false := by
+theorem ok70 : bitSearch source target 19 8 st70 = false := by
   decide +kernel
 def st71 : List (Nat × Nat) := [(4,145007), (7,144460), (3,144460), (5,144460), (2,144460), (0,144460), (1,144460), (6,144460)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok71 : bitSearch source target 19 8 st71 = false := by
+theorem ok71 : bitSearch source target 19 8 st71 = false := by
   decide +kernel
 def st72 : List (Nat × Nat) := [(4,79471), (7,78924), (3,78924), (5,78924), (2,78924), (0,78924), (1,78924), (6,78924)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok72 : bitSearch source target 19 8 st72 = false := by
+theorem ok72 : bitSearch source target 19 8 st72 = false := by
   decide +kernel
 def st73 : List (Nat × Nat) := [(8,210543), (4,210543), (7,210543), (3,210543), (5,210543), (2,210543), (0,210543), (1,210543), (6,210543)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok73 : bitSearch source target 19 9 st73 = false := by
+theorem ok73 : bitSearch source target 19 9 st73 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 210543 [(4,210543), (7,210543), (3,210543), (5,210543), (2,210543), (0,210543), (1,210543), (6,210543)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3259,52 +3259,52 @@ def ok73 : bitSearch source target 19 9 st73 = false := by
 def st74 : List (Nat × Nat) := [(4,315038), (7,49822), (3,49822), (5,49822), (2,49822), (0,49822), (1,49822), (6,49822)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok74 : bitSearch source target 19 8 st74 = false := by
+theorem ok74 : bitSearch source target 19 8 st74 = false := by
   decide +kernel
 def st75 : List (Nat × Nat) := [(4,315037), (7,49821), (3,49821), (5,49821), (2,49821), (0,49821), (1,49821), (6,49821)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok75 : bitSearch source target 19 8 st75 = false := by
+theorem ok75 : bitSearch source target 19 8 st75 = false := by
   decide +kernel
 def st76 : List (Nat × Nat) := [(4,315035), (7,265371), (3,265371), (5,265371), (2,265371), (0,265371), (1,265371), (6,265371)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok76 : bitSearch source target 19 8 st76 = false := by
+theorem ok76 : bitSearch source target 19 8 st76 = false := by
   decide +kernel
 def st77 : List (Nat × Nat) := [(4,315031), (7,265367), (3,265367), (5,265367), (2,265367), (0,265367), (1,265367), (6,265367)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok77 : bitSearch source target 19 8 st77 = false := by
+theorem ok77 : bitSearch source target 19 8 st77 = false := by
   decide +kernel
 def st78 : List (Nat × Nat) := [(4,314911), (7,314895), (3,314895), (5,314895), (2,314895), (0,314895), (1,314895), (6,314895)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok78 : bitSearch source target 19 8 st78 = false := by
+theorem ok78 : bitSearch source target 19 8 st78 = false := by
   decide +kernel
 def st79 : List (Nat × Nat) := [(4,312991), (7,312460), (3,312460), (5,312460), (2,312460), (0,312460), (1,312460), (6,312460)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok79 : bitSearch source target 19 8 st79 = false := by
+theorem ok79 : bitSearch source target 19 8 st79 = false := by
   decide +kernel
 def st80 : List (Nat × Nat) := [(4,298655), (7,297603), (3,297603), (5,297603), (2,297603), (0,297603), (1,297603), (6,297603)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok80 : bitSearch source target 19 8 st80 = false := by
+theorem ok80 : bitSearch source target 19 8 st80 = false := by
   decide +kernel
 def st81 : List (Nat × Nat) := [(4,282271), (7,281219), (3,281219), (5,281219), (2,281219), (0,281219), (1,281219), (6,281219)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok81 : bitSearch source target 19 8 st81 = false := by
+theorem ok81 : bitSearch source target 19 8 st81 = false := by
   decide +kernel
 def st82 : List (Nat × Nat) := [(4,52895), (7,52364), (3,52364), (5,52364), (2,52364), (0,52364), (1,52364), (6,52364)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok82 : bitSearch source target 19 8 st82 = false := by
+theorem ok82 : bitSearch source target 19 8 st82 = false := by
   decide +kernel
 def st83 : List (Nat × Nat) := [(8,315039), (4,315039), (7,315039), (3,315039), (5,315039), (2,315039), (0,315039), (1,315039), (6,315039)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok83 : bitSearch source target 19 9 st83 = false := by
+theorem ok83 : bitSearch source target 19 9 st83 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 315039 [(4,315039), (7,315039), (3,315039), (5,315039), (2,315039), (0,315039), (1,315039), (6,315039)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3359,52 +3359,52 @@ def ok83 : bitSearch source target 19 9 st83 = false := by
 def st84 : List (Nat × Nat) := [(4,210718), (7,12830), (3,12830), (5,12830), (2,12830), (0,12830), (1,12830), (6,12830)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok84 : bitSearch source target 19 8 st84 = false := by
+theorem ok84 : bitSearch source target 19 8 st84 = false := by
   decide +kernel
 def st85 : List (Nat × Nat) := [(4,210717), (7,12829), (3,12829), (5,12829), (2,12829), (0,12829), (1,12829), (6,12829)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok85 : bitSearch source target 19 8 st85 = false := by
+theorem ok85 : bitSearch source target 19 8 st85 = false := by
   decide +kernel
 def st86 : List (Nat × Nat) := [(4,210715), (7,197659), (3,197659), (5,197659), (2,197659), (0,197659), (1,197659), (6,197659)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok86 : bitSearch source target 19 8 st86 = false := by
+theorem ok86 : bitSearch source target 19 8 st86 = false := by
   decide +kernel
 def st87 : List (Nat × Nat) := [(4,210711), (7,197655), (3,197655), (5,197655), (2,197655), (0,197655), (1,197655), (6,197655)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok87 : bitSearch source target 19 8 st87 = false := by
+theorem ok87 : bitSearch source target 19 8 st87 = false := by
   decide +kernel
 def st88 : List (Nat × Nat) := [(4,210703), (7,210447), (3,210447), (5,210447), (2,210447), (0,210447), (1,210447), (6,210447)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok88 : bitSearch source target 19 8 st88 = false := by
+theorem ok88 : bitSearch source target 19 8 st88 = false := by
   decide +kernel
 def st89 : List (Nat × Nat) := [(4,206623), (7,205587), (3,205587), (5,205587), (2,205587), (0,205587), (1,205587), (6,205587)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok89 : bitSearch source target 19 8 st89 = false := by
+theorem ok89 : bitSearch source target 19 8 st89 = false := by
   decide +kernel
 def st90 : List (Nat × Nat) := [(4,202527), (7,201491), (3,201491), (5,201491), (2,201491), (0,201491), (1,201491), (6,201491)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok90 : bitSearch source target 19 8 st90 = false := by
+theorem ok90 : bitSearch source target 19 8 st90 = false := by
   decide +kernel
 def st91 : List (Nat × Nat) := [(4,145183), (7,144668), (3,144668), (5,144668), (2,144668), (0,144668), (1,144668), (6,144668)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok91 : bitSearch source target 19 8 st91 = false := by
+theorem ok91 : bitSearch source target 19 8 st91 = false := by
   decide +kernel
 def st92 : List (Nat × Nat) := [(4,79647), (7,79132), (3,79132), (5,79132), (2,79132), (0,79132), (1,79132), (6,79132)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok92 : bitSearch source target 19 8 st92 = false := by
+theorem ok92 : bitSearch source target 19 8 st92 = false := by
   decide +kernel
 def st93 : List (Nat × Nat) := [(8,210719), (4,210719), (7,210719), (3,210719), (5,210719), (2,210719), (0,210719), (1,210719), (6,210719)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok93 : bitSearch source target 19 9 st93 = false := by
+theorem ok93 : bitSearch source target 19 9 st93 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 210719 [(4,210719), (7,210719), (3,210719), (5,210719), (2,210719), (0,210719), (1,210719), (6,210719)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3459,52 +3459,52 @@ def ok93 : bitSearch source target 19 9 st93 = false := by
 def st94 : List (Nat × Nat) := [(4,315182), (7,49710), (3,49710), (5,49710), (2,49710), (0,49710), (1,49710), (6,49710)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok94 : bitSearch source target 19 8 st94 = false := by
+theorem ok94 : bitSearch source target 19 8 st94 = false := by
   decide +kernel
 def st95 : List (Nat × Nat) := [(4,315181), (7,49709), (3,49709), (5,49709), (2,49709), (0,49709), (1,49709), (6,49709)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok95 : bitSearch source target 19 8 st95 = false := by
+theorem ok95 : bitSearch source target 19 8 st95 = false := by
   decide +kernel
 def st96 : List (Nat × Nat) := [(4,315179), (7,265259), (3,265259), (5,265259), (2,265259), (0,265259), (1,265259), (6,265259)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok96 : bitSearch source target 19 8 st96 = false := by
+theorem ok96 : bitSearch source target 19 8 st96 = false := by
   decide +kernel
 def st97 : List (Nat × Nat) := [(4,315175), (7,265255), (3,265255), (5,265255), (2,265255), (0,265255), (1,265255), (6,265255)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok97 : bitSearch source target 19 8 st97 = false := by
+theorem ok97 : bitSearch source target 19 8 st97 = false := by
   decide +kernel
 def st98 : List (Nat × Nat) := [(4,315151), (7,314895), (3,314895), (5,314895), (2,314895), (0,314895), (1,314895), (6,314895)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok98 : bitSearch source target 19 8 st98 = false := by
+theorem ok98 : bitSearch source target 19 8 st98 = false := by
   decide +kernel
 def st99 : List (Nat × Nat) := [(4,313135), (7,312620), (3,312620), (5,312620), (2,312620), (0,312620), (1,312620), (6,312620)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok99 : bitSearch source target 19 8 st99 = false := by
+theorem ok99 : bitSearch source target 19 8 st99 = false := by
   decide +kernel
 def st100 : List (Nat × Nat) := [(4,298799), (7,297763), (3,297763), (5,297763), (2,297763), (0,297763), (1,297763), (6,297763)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok100 : bitSearch source target 19 8 st100 = false := by
+theorem ok100 : bitSearch source target 19 8 st100 = false := by
   decide +kernel
 def st101 : List (Nat × Nat) := [(4,282415), (7,281379), (3,281379), (5,281379), (2,281379), (0,281379), (1,281379), (6,281379)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok101 : bitSearch source target 19 8 st101 = false := by
+theorem ok101 : bitSearch source target 19 8 st101 = false := by
   decide +kernel
 def st102 : List (Nat × Nat) := [(4,53039), (7,52524), (3,52524), (5,52524), (2,52524), (0,52524), (1,52524), (6,52524)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok102 : bitSearch source target 19 8 st102 = false := by
+theorem ok102 : bitSearch source target 19 8 st102 = false := by
   decide +kernel
 def st103 : List (Nat × Nat) := [(8,315183), (4,315183), (7,315183), (3,315183), (5,315183), (2,315183), (0,315183), (1,315183), (6,315183)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok103 : bitSearch source target 19 9 st103 = false := by
+theorem ok103 : bitSearch source target 19 9 st103 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 315183 [(4,315183), (7,315183), (3,315183), (5,315183), (2,315183), (0,315183), (1,315183), (6,315183)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3559,42 +3559,42 @@ def ok103 : bitSearch source target 19 9 st103 = false := by
 def st104 : List (Nat × Nat) := [(8,523968), (4,523968), (7,523968), (3,523968), (5,523968), (2,523968), (0,523968), (1,523968), (6,523968)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok104 : bitSearch source target 19 9 st104 = false := by
+theorem ok104 : bitSearch source target 19 9 st104 = false := by
   decide +kernel
 def st105 : List (Nat × Nat) := [(4,61938), (7,61682), (3,61682), (5,61682), (2,61682), (0,61682), (1,61682), (6,61682)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok105 : bitSearch source target 19 8 st105 = false := by
+theorem ok105 : bitSearch source target 19 8 st105 = false := by
   decide +kernel
 def st106 : List (Nat × Nat) := [(4,61937), (7,61681), (3,61681), (5,61681), (2,61681), (0,61681), (1,61681), (6,61681)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok106 : bitSearch source target 19 8 st106 = false := by
+theorem ok106 : bitSearch source target 19 8 st106 = false := by
   decide +kernel
 def st107 : List (Nat × Nat) := [(4,57843), (7,57683), (3,57683), (5,57683), (2,57683), (0,57683), (1,57683), (6,57683)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok107 : bitSearch source target 19 8 st107 = false := by
+theorem ok107 : bitSearch source target 19 8 st107 = false := by
   decide +kernel
 def st108 : List (Nat × Nat) := [(4,53747), (7,53587), (3,53587), (5,53587), (2,53587), (0,53587), (1,53587), (6,53587)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok108 : bitSearch source target 19 8 st108 = false := by
+theorem ok108 : bitSearch source target 19 8 st108 = false := by
   decide +kernel
 def st109 : List (Nat × Nat) := [(4,45555), (7,45475), (3,45475), (5,45475), (2,45475), (0,45475), (1,45475), (6,45475)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok109 : bitSearch source target 19 8 st109 = false := by
+theorem ok109 : bitSearch source target 19 8 st109 = false := by
   decide +kernel
 def st110 : List (Nat × Nat) := [(4,29171), (7,29091), (3,29091), (5,29091), (2,29091), (0,29091), (1,29091), (6,29091)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok110 : bitSearch source target 19 8 st110 = false := by
+theorem ok110 : bitSearch source target 19 8 st110 = false := by
   decide +kernel
 def st111 : List (Nat × Nat) := [(8,61939), (4,61939), (7,61939), (3,61939), (5,61939), (2,61939), (0,61939), (1,61939), (6,61939)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok111 : bitSearch source target 19 9 st111 = false := by
+theorem ok111 : bitSearch source target 19 9 st111 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 61939 [(4,61939), (7,61939), (3,61939), (5,61939), (2,61939), (0,61939), (1,61939), (6,61939)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3640,37 +3640,37 @@ def ok111 : bitSearch source target 19 9 st111 = false := by
 def st112 : List (Nat × Nat) := [(4,461304), (7,461048), (3,461048), (5,461048), (2,461048), (0,461048), (1,461048), (6,461048)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok112 : bitSearch source target 19 8 st112 = false := by
+theorem ok112 : bitSearch source target 19 8 st112 = false := by
   decide +kernel
 def st113 : List (Nat × Nat) := [(4,461300), (7,461044), (3,461044), (5,461044), (2,461044), (0,461044), (1,461044), (6,461044)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok113 : bitSearch source target 19 8 st113 = false := by
+theorem ok113 : bitSearch source target 19 8 st113 = false := by
   decide +kernel
 def st114 : List (Nat × Nat) := [(4,459260), (7,459180), (3,459180), (5,459180), (2,459180), (0,459180), (1,459180), (6,459180)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok114 : bitSearch source target 19 8 st114 = false := by
+theorem ok114 : bitSearch source target 19 8 st114 = false := by
   decide +kernel
 def st115 : List (Nat × Nat) := [(4,395772), (7,395612), (3,395612), (5,395612), (2,395612), (0,395612), (1,395612), (6,395612)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok115 : bitSearch source target 19 8 st115 = false := by
+theorem ok115 : bitSearch source target 19 8 st115 = false := by
   decide +kernel
 def st116 : List (Nat × Nat) := [(4,330236), (7,330076), (3,330076), (5,330076), (2,330076), (0,330076), (1,330076), (6,330076)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok116 : bitSearch source target 19 8 st116 = false := by
+theorem ok116 : bitSearch source target 19 8 st116 = false := by
   decide +kernel
 def st117 : List (Nat × Nat) := [(4,199164), (7,199084), (3,199084), (5,199084), (2,199084), (0,199084), (1,199084), (6,199084)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok117 : bitSearch source target 19 8 st117 = false := by
+theorem ok117 : bitSearch source target 19 8 st117 = false := by
   decide +kernel
 def st118 : List (Nat × Nat) := [(8,461308), (4,461308), (7,461308), (3,461308), (5,461308), (2,461308), (0,461308), (1,461308), (6,461308)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok118 : bitSearch source target 19 9 st118 = false := by
+theorem ok118 : bitSearch source target 19 9 st118 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 461308 [(4,461308), (7,461308), (3,461308), (5,461308), (2,461308), (0,461308), (1,461308), (6,461308)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3716,42 +3716,42 @@ def ok118 : bitSearch source target 19 9 st118 = false := by
 def st119 : List (Nat × Nat) := [(4,509352), (7,459944), (3,459944), (5,459944), (2,459944), (0,459944), (1,459944), (6,459944)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok119 : bitSearch source target 19 8 st119 = false := by
+theorem ok119 : bitSearch source target 19 8 st119 = false := by
   decide +kernel
 def st120 : List (Nat × Nat) := [(4,509348), (7,459940), (3,459940), (5,459940), (2,459940), (0,459940), (1,459940), (6,459940)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok120 : bitSearch source target 19 8 st120 = false := by
+theorem ok120 : bitSearch source target 19 8 st120 = false := by
   decide +kernel
 def st121 : List (Nat × Nat) := [(4,509324), (7,312460), (3,312460), (5,312460), (2,312460), (0,312460), (1,312460), (6,312460)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok121 : bitSearch source target 19 8 st121 = false := by
+theorem ok121 : bitSearch source target 19 8 st121 = false := by
   decide +kernel
 def st122 : List (Nat × Nat) := [(4,509228), (7,312620), (3,312620), (5,312620), (2,312620), (0,312620), (1,312620), (6,312620)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok122 : bitSearch source target 19 8 st122 = false := by
+theorem ok122 : bitSearch source target 19 8 st122 = false := by
   decide +kernel
 def st123 : List (Nat × Nat) := [(4,509100), (7,509056), (3,509056), (5,509056), (2,509056), (0,509056), (1,509056), (6,509056)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok123 : bitSearch source target 19 8 st123 = false := by
+theorem ok123 : bitSearch source target 19 8 st123 = false := by
   decide +kernel
 def st124 : List (Nat × Nat) := [(4,508332), (7,459180), (3,459180), (5,459180), (2,459180), (0,459180), (1,459180), (6,459180)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok124 : bitSearch source target 19 8 st124 = false := by
+theorem ok124 : bitSearch source target 19 8 st124 = false := by
   decide +kernel
 def st125 : List (Nat × Nat) := [(4,247212), (7,247212), (3,247212), (5,247212), (2,247212), (0,247212), (1,247212), (6,247212)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok125 : bitSearch source target 19 8 st125 = false := by
+theorem ok125 : bitSearch source target 19 8 st125 = false := by
   decide +kernel
 def st126 : List (Nat × Nat) := [(8,509356), (4,509356), (7,509356), (3,509356), (5,509356), (2,509356), (0,509356), (1,509356), (6,509356)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok126 : bitSearch source target 19 9 st126 = false := by
+theorem ok126 : bitSearch source target 19 9 st126 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 509356 [(4,509356), (7,509356), (3,509356), (5,509356), (2,509356), (0,509356), (1,509356), (6,509356)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3800,42 +3800,42 @@ def ok126 : bitSearch source target 19 9 st126 = false := by
 def st127 : List (Nat × Nat) := [(4,254802), (7,57938), (3,57938), (5,57938), (2,57938), (0,57938), (1,57938), (6,57938)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok127 : bitSearch source target 19 8 st127 = false := by
+theorem ok127 : bitSearch source target 19 8 st127 = false := by
   decide +kernel
 def st128 : List (Nat × Nat) := [(4,254801), (7,57937), (3,57937), (5,57937), (2,57937), (0,57937), (1,57937), (6,57937)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok128 : bitSearch source target 19 8 st128 = false := by
+theorem ok128 : bitSearch source target 19 8 st128 = false := by
   decide +kernel
 def st129 : List (Nat × Nat) := [(4,254787), (7,205379), (3,205379), (5,205379), (2,205379), (0,205379), (1,205379), (6,205379)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok129 : bitSearch source target 19 8 st129 = false := by
+theorem ok129 : bitSearch source target 19 8 st129 = false := by
   decide +kernel
 def st130 : List (Nat × Nat) := [(4,254739), (7,205587), (3,205587), (5,205587), (2,205587), (0,205587), (1,205587), (6,205587)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok130 : bitSearch source target 19 8 st130 = false := by
+theorem ok130 : bitSearch source target 19 8 st130 = false := by
   decide +kernel
 def st131 : List (Nat × Nat) := [(4,254547), (7,254528), (3,254528), (5,254528), (2,254528), (0,254528), (1,254528), (6,254528)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok131 : bitSearch source target 19 8 st131 = false := by
+theorem ok131 : bitSearch source target 19 8 st131 = false := by
   decide +kernel
 def st132 : List (Nat × Nat) := [(4,254291), (7,57683), (3,57683), (5,57683), (2,57683), (0,57683), (1,57683), (6,57683)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok132 : bitSearch source target 19 8 st132 = false := by
+theorem ok132 : bitSearch source target 19 8 st132 = false := by
   decide +kernel
 def st133 : List (Nat × Nat) := [(4,246611), (7,246611), (3,246611), (5,246611), (2,246611), (0,246611), (1,246611), (6,246611)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok133 : bitSearch source target 19 8 st133 = false := by
+theorem ok133 : bitSearch source target 19 8 st133 = false := by
   decide +kernel
 def st134 : List (Nat × Nat) := [(8,254803), (4,254803), (7,254803), (3,254803), (5,254803), (2,254803), (0,254803), (1,254803), (6,254803)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok134 : bitSearch source target 19 9 st134 = false := by
+theorem ok134 : bitSearch source target 19 9 st134 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 254803 [(4,254803), (7,254803), (3,254803), (5,254803), (2,254803), (0,254803), (1,254803), (6,254803)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3884,37 +3884,37 @@ def ok134 : bitSearch source target 19 9 st134 = false := by
 def st135 : List (Nat × Nat) := [(4,250706), (7,53842), (3,53842), (5,53842), (2,53842), (0,53842), (1,53842), (6,53842)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok135 : bitSearch source target 19 8 st135 = false := by
+theorem ok135 : bitSearch source target 19 8 st135 = false := by
   decide +kernel
 def st136 : List (Nat × Nat) := [(4,250705), (7,53841), (3,53841), (5,53841), (2,53841), (0,53841), (1,53841), (6,53841)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok136 : bitSearch source target 19 8 st136 = false := by
+theorem ok136 : bitSearch source target 19 8 st136 = false := by
   decide +kernel
 def st137 : List (Nat × Nat) := [(4,250691), (7,201283), (3,201283), (5,201283), (2,201283), (0,201283), (1,201283), (6,201283)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok137 : bitSearch source target 19 8 st137 = false := by
+theorem ok137 : bitSearch source target 19 8 st137 = false := by
   decide +kernel
 def st138 : List (Nat × Nat) := [(4,250643), (7,201491), (3,201491), (5,201491), (2,201491), (0,201491), (1,201491), (6,201491)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok138 : bitSearch source target 19 8 st138 = false := by
+theorem ok138 : bitSearch source target 19 8 st138 = false := by
   decide +kernel
 def st139 : List (Nat × Nat) := [(4,250451), (7,250432), (3,250432), (5,250432), (2,250432), (0,250432), (1,250432), (6,250432)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok139 : bitSearch source target 19 8 st139 = false := by
+theorem ok139 : bitSearch source target 19 8 st139 = false := by
   decide +kernel
 def st140 : List (Nat × Nat) := [(4,250195), (7,53587), (3,53587), (5,53587), (2,53587), (0,53587), (1,53587), (6,53587)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok140 : bitSearch source target 19 8 st140 = false := by
+theorem ok140 : bitSearch source target 19 8 st140 = false := by
   decide +kernel
 def st141 : List (Nat × Nat) := [(8,250707), (4,250707), (7,250707), (3,250707), (5,250707), (2,250707), (0,250707), (1,250707), (6,250707)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok141 : bitSearch source target 19 9 st141 = false := by
+theorem ok141 : bitSearch source target 19 9 st141 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 250707 [(4,250707), (7,250707), (3,250707), (5,250707), (2,250707), (0,250707), (1,250707), (6,250707)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -3963,42 +3963,42 @@ def ok141 : bitSearch source target 19 9 st141 = false := by
 def st142 : List (Nat × Nat) := [(4,310178), (7,45730), (3,45730), (5,45730), (2,45730), (0,45730), (1,45730), (6,45730)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok142 : bitSearch source target 19 8 st142 = false := by
+theorem ok142 : bitSearch source target 19 8 st142 = false := by
   decide +kernel
 def st143 : List (Nat × Nat) := [(4,310177), (7,45729), (3,45729), (5,45729), (2,45729), (0,45729), (1,45729), (6,45729)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok143 : bitSearch source target 19 8 st143 = false := by
+theorem ok143 : bitSearch source target 19 8 st143 = false := by
   decide +kernel
 def st144 : List (Nat × Nat) := [(4,310147), (7,297603), (3,297603), (5,297603), (2,297603), (0,297603), (1,297603), (6,297603)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok144 : bitSearch source target 19 8 st144 = false := by
+theorem ok144 : bitSearch source target 19 8 st144 = false := by
   decide +kernel
 def st145 : List (Nat × Nat) := [(4,310051), (7,297763), (3,297763), (5,297763), (2,297763), (0,297763), (1,297763), (6,297763)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok145 : bitSearch source target 19 8 st145 = false := by
+theorem ok145 : bitSearch source target 19 8 st145 = false := by
   decide +kernel
 def st146 : List (Nat × Nat) := [(4,309923), (7,309888), (3,309888), (5,309888), (2,309888), (0,309888), (1,309888), (6,309888)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok146 : bitSearch source target 19 8 st146 = false := by
+theorem ok146 : bitSearch source target 19 8 st146 = false := by
   decide +kernel
 def st147 : List (Nat × Nat) := [(4,309667), (7,45475), (3,45475), (5,45475), (2,45475), (0,45475), (1,45475), (6,45475)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok147 : bitSearch source target 19 8 st147 = false := by
+theorem ok147 : bitSearch source target 19 8 st147 = false := by
   decide +kernel
 def st148 : List (Nat × Nat) := [(4,277411), (7,277411), (3,277411), (5,277411), (2,277411), (0,277411), (1,277411), (6,277411)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok148 : bitSearch source target 19 8 st148 = false := by
+theorem ok148 : bitSearch source target 19 8 st148 = false := by
   decide +kernel
 def st149 : List (Nat × Nat) := [(8,310179), (4,310179), (7,310179), (3,310179), (5,310179), (2,310179), (0,310179), (1,310179), (6,310179)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok149 : bitSearch source target 19 9 st149 = false := by
+theorem ok149 : bitSearch source target 19 9 st149 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 310179 [(4,310179), (7,310179), (3,310179), (5,310179), (2,310179), (0,310179), (1,310179), (6,310179)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4047,37 +4047,37 @@ def ok149 : bitSearch source target 19 9 st149 = false := by
 def st150 : List (Nat × Nat) := [(4,293794), (7,29346), (3,29346), (5,29346), (2,29346), (0,29346), (1,29346), (6,29346)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok150 : bitSearch source target 19 8 st150 = false := by
+theorem ok150 : bitSearch source target 19 8 st150 = false := by
   decide +kernel
 def st151 : List (Nat × Nat) := [(4,293793), (7,29345), (3,29345), (5,29345), (2,29345), (0,29345), (1,29345), (6,29345)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok151 : bitSearch source target 19 8 st151 = false := by
+theorem ok151 : bitSearch source target 19 8 st151 = false := by
   decide +kernel
 def st152 : List (Nat × Nat) := [(4,293763), (7,281219), (3,281219), (5,281219), (2,281219), (0,281219), (1,281219), (6,281219)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok152 : bitSearch source target 19 8 st152 = false := by
+theorem ok152 : bitSearch source target 19 8 st152 = false := by
   decide +kernel
 def st153 : List (Nat × Nat) := [(4,293667), (7,281379), (3,281379), (5,281379), (2,281379), (0,281379), (1,281379), (6,281379)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok153 : bitSearch source target 19 8 st153 = false := by
+theorem ok153 : bitSearch source target 19 8 st153 = false := by
   decide +kernel
 def st154 : List (Nat × Nat) := [(4,293539), (7,293504), (3,293504), (5,293504), (2,293504), (0,293504), (1,293504), (6,293504)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok154 : bitSearch source target 19 8 st154 = false := by
+theorem ok154 : bitSearch source target 19 8 st154 = false := by
   decide +kernel
 def st155 : List (Nat × Nat) := [(4,293283), (7,29091), (3,29091), (5,29091), (2,29091), (0,29091), (1,29091), (6,29091)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok155 : bitSearch source target 19 8 st155 = false := by
+theorem ok155 : bitSearch source target 19 8 st155 = false := by
   decide +kernel
 def st156 : List (Nat × Nat) := [(8,293795), (4,293795), (7,293795), (3,293795), (5,293795), (2,293795), (0,293795), (1,293795), (6,293795)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok156 : bitSearch source target 19 9 st156 = false := by
+theorem ok156 : bitSearch source target 19 9 st156 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 293795 [(4,293795), (7,293795), (3,293795), (5,293795), (2,293795), (0,293795), (1,293795), (6,293795)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4126,42 +4126,42 @@ def ok156 : bitSearch source target 19 9 st156 = false := by
 def st157 : List (Nat × Nat) := [(4,408920), (7,396376), (3,396376), (5,396376), (2,396376), (0,396376), (1,396376), (6,396376)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok157 : bitSearch source target 19 8 st157 = false := by
+theorem ok157 : bitSearch source target 19 8 st157 = false := by
   decide +kernel
 def st158 : List (Nat × Nat) := [(4,408916), (7,396372), (3,396372), (5,396372), (2,396372), (0,396372), (1,396372), (6,396372)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok158 : bitSearch source target 19 8 st158 = false := by
+theorem ok158 : bitSearch source target 19 8 st158 = false := by
   decide +kernel
 def st159 : List (Nat × Nat) := [(4,408908), (7,144460), (3,144460), (5,144460), (2,144460), (0,144460), (1,144460), (6,144460)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok159 : bitSearch source target 19 8 st159 = false := by
+theorem ok159 : bitSearch source target 19 8 st159 = false := by
   decide +kernel
 def st160 : List (Nat × Nat) := [(4,408860), (7,144668), (3,144668), (5,144668), (2,144668), (0,144668), (1,144668), (6,144668)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok160 : bitSearch source target 19 8 st160 = false := by
+theorem ok160 : bitSearch source target 19 8 st160 = false := by
   decide +kernel
 def st161 : List (Nat × Nat) := [(4,408668), (7,408640), (3,408640), (5,408640), (2,408640), (0,408640), (1,408640), (6,408640)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok161 : bitSearch source target 19 8 st161 = false := by
+theorem ok161 : bitSearch source target 19 8 st161 = false := by
   decide +kernel
 def st162 : List (Nat × Nat) := [(4,407900), (7,395612), (3,395612), (5,395612), (2,395612), (0,395612), (1,395612), (6,395612)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok162 : bitSearch source target 19 8 st162 = false := by
+theorem ok162 : bitSearch source target 19 8 st162 = false := by
   decide +kernel
 def st163 : List (Nat × Nat) := [(4,277852), (7,277852), (3,277852), (5,277852), (2,277852), (0,277852), (1,277852), (6,277852)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok163 : bitSearch source target 19 8 st163 = false := by
+theorem ok163 : bitSearch source target 19 8 st163 = false := by
   decide +kernel
 def st164 : List (Nat × Nat) := [(8,408924), (4,408924), (7,408924), (3,408924), (5,408924), (2,408924), (0,408924), (1,408924), (6,408924)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok164 : bitSearch source target 19 9 st164 = false := by
+theorem ok164 : bitSearch source target 19 9 st164 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 408924 [(4,408924), (7,408924), (3,408924), (5,408924), (2,408924), (0,408924), (1,408924), (6,408924)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4210,37 +4210,37 @@ def ok164 : bitSearch source target 19 9 st164 = false := by
 def st165 : List (Nat × Nat) := [(4,343384), (7,330840), (3,330840), (5,330840), (2,330840), (0,330840), (1,330840), (6,330840)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok165 : bitSearch source target 19 8 st165 = false := by
+theorem ok165 : bitSearch source target 19 8 st165 = false := by
   decide +kernel
 def st166 : List (Nat × Nat) := [(4,343380), (7,330836), (3,330836), (5,330836), (2,330836), (0,330836), (1,330836), (6,330836)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok166 : bitSearch source target 19 8 st166 = false := by
+theorem ok166 : bitSearch source target 19 8 st166 = false := by
   decide +kernel
 def st167 : List (Nat × Nat) := [(4,343372), (7,78924), (3,78924), (5,78924), (2,78924), (0,78924), (1,78924), (6,78924)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok167 : bitSearch source target 19 8 st167 = false := by
+theorem ok167 : bitSearch source target 19 8 st167 = false := by
   decide +kernel
 def st168 : List (Nat × Nat) := [(4,343324), (7,79132), (3,79132), (5,79132), (2,79132), (0,79132), (1,79132), (6,79132)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok168 : bitSearch source target 19 8 st168 = false := by
+theorem ok168 : bitSearch source target 19 8 st168 = false := by
   decide +kernel
 def st169 : List (Nat × Nat) := [(4,343132), (7,343104), (3,343104), (5,343104), (2,343104), (0,343104), (1,343104), (6,343104)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok169 : bitSearch source target 19 8 st169 = false := by
+theorem ok169 : bitSearch source target 19 8 st169 = false := by
   decide +kernel
 def st170 : List (Nat × Nat) := [(4,342364), (7,330076), (3,330076), (5,330076), (2,330076), (0,330076), (1,330076), (6,330076)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok170 : bitSearch source target 19 8 st170 = false := by
+theorem ok170 : bitSearch source target 19 8 st170 = false := by
   decide +kernel
 def st171 : List (Nat × Nat) := [(8,343388), (4,343388), (7,343388), (3,343388), (5,343388), (2,343388), (0,343388), (1,343388), (6,343388)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok171 : bitSearch source target 19 9 st171 = false := by
+theorem ok171 : bitSearch source target 19 9 st171 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 343388 [(4,343388), (7,343388), (3,343388), (5,343388), (2,343388), (0,343388), (1,343388), (6,343388)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4289,37 +4289,37 @@ def ok171 : bitSearch source target 19 9 st171 = false := by
 def st172 : List (Nat × Nat) := [(4,249256), (7,199848), (3,199848), (5,199848), (2,199848), (0,199848), (1,199848), (6,199848)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok172 : bitSearch source target 19 8 st172 = false := by
+theorem ok172 : bitSearch source target 19 8 st172 = false := by
   decide +kernel
 def st173 : List (Nat × Nat) := [(4,249252), (7,199844), (3,199844), (5,199844), (2,199844), (0,199844), (1,199844), (6,199844)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok173 : bitSearch source target 19 8 st173 = false := by
+theorem ok173 : bitSearch source target 19 8 st173 = false := by
   decide +kernel
 def st174 : List (Nat × Nat) := [(4,249228), (7,52364), (3,52364), (5,52364), (2,52364), (0,52364), (1,52364), (6,52364)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok174 : bitSearch source target 19 8 st174 = false := by
+theorem ok174 : bitSearch source target 19 8 st174 = false := by
   decide +kernel
 def st175 : List (Nat × Nat) := [(4,249132), (7,52524), (3,52524), (5,52524), (2,52524), (0,52524), (1,52524), (6,52524)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok175 : bitSearch source target 19 8 st175 = false := by
+theorem ok175 : bitSearch source target 19 8 st175 = false := by
   decide +kernel
 def st176 : List (Nat × Nat) := [(4,249004), (7,248960), (3,248960), (5,248960), (2,248960), (0,248960), (1,248960), (6,248960)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok176 : bitSearch source target 19 8 st176 = false := by
+theorem ok176 : bitSearch source target 19 8 st176 = false := by
   decide +kernel
 def st177 : List (Nat × Nat) := [(4,248236), (7,199084), (3,199084), (5,199084), (2,199084), (0,199084), (1,199084), (6,199084)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok177 : bitSearch source target 19 8 st177 = false := by
+theorem ok177 : bitSearch source target 19 8 st177 = false := by
   decide +kernel
 def st178 : List (Nat × Nat) := [(8,249260), (4,249260), (7,249260), (3,249260), (5,249260), (2,249260), (0,249260), (1,249260), (6,249260)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok178 : bitSearch source target 19 9 st178 = false := by
+theorem ok178 : bitSearch source target 19 9 st178 = false := by
   refine bitSearch_false_of_branches source target 19 8 8 249260 [(4,249260), (7,249260), (3,249260), (5,249260), (2,249260), (0,249260), (1,249260), (6,249260)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4368,7 +4368,7 @@ def ok178 : bitSearch source target 19 9 st178 = false := by
 def st179 : List (Nat × Nat) := [(9,524287), (8,524287), (4,524287), (7,524287), (3,524287), (5,524287), (2,524287), (0,524287), (1,524287), (6,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok179 : bitSearch source target 19 10 st179 = false := by
+theorem ok179 : bitSearch source target 19 10 st179 = false := by
   refine bitSearch_false_of_branches source target 19 9 9 524287 [(8,524287), (4,524287), (7,524287), (3,524287), (5,524287), (2,524287), (0,524287), (1,524287), (6,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4479,102 +4479,102 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(7,524286), (8,493502), (1,493502), (0,493502), (9,493502), (5,493502), (2,493502), (4,493502), (3,493502)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 9 st0 = false := by
+theorem ok0 : bitSearch source target 19 9 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(7,524285), (8,505981), (1,505981), (0,505981), (9,505981), (5,505981), (2,505981), (4,505981), (3,505981)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 9 st1 = false := by
+theorem ok1 : bitSearch source target 19 9 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(7,524283), (8,64443), (1,64443), (0,64443), (9,64443), (5,64443), (2,64443), (4,64443), (3,64443)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 9 st2 = false := by
+theorem ok2 : bitSearch source target 19 9 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(7,524279), (8,292727), (1,292727), (0,292727), (9,292727), (5,292727), (2,292727), (4,292727), (3,292727)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 9 st3 = false := by
+theorem ok3 : bitSearch source target 19 9 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(7,524271), (8,159471), (1,159471), (0,159471), (9,159471), (5,159471), (2,159471), (4,159471), (3,159471)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 9 st4 = false := by
+theorem ok4 : bitSearch source target 19 9 st4 = false := by
   decide +kernel
 def st5 : List (Nat × Nat) := [(7,524255), (8,89567), (1,89567), (0,89567), (9,89567), (5,89567), (2,89567), (4,89567), (3,89567)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 9 st5 = false := by
+theorem ok5 : bitSearch source target 19 9 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(7,524223), (8,490554), (1,490554), (0,490554), (9,490554), (5,490554), (2,490554), (4,490554), (3,490554)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 9 st6 = false := by
+theorem ok6 : bitSearch source target 19 9 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(7,524159), (8,249653), (1,249653), (0,249653), (9,249653), (5,249653), (2,249653), (4,249653), (3,249653)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 9 st7 = false := by
+theorem ok7 : bitSearch source target 19 9 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(7,524031), (8,382637), (1,382637), (0,382637), (9,382637), (5,382637), (2,382637), (4,382637), (3,382637)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 9 st8 = false := by
+theorem ok8 : bitSearch source target 19 9 st8 = false := by
   decide +kernel
 def st9 : List (Nat × Nat) := [(7,523775), (8,451997), (1,451997), (0,451997), (9,451997), (5,451997), (2,451997), (4,451997), (3,451997)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 9 st9 = false := by
+theorem ok9 : bitSearch source target 19 9 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(7,523263), (8,476153), (1,476153), (0,476153), (9,476153), (5,476153), (2,476153), (4,476153), (3,476153)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 9 st10 = false := by
+theorem ok10 : bitSearch source target 19 9 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(7,522239), (8,258294), (1,258294), (0,258294), (9,258294), (5,258294), (2,258294), (4,258294), (3,258294)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 9 st11 = false := by
+theorem ok11 : bitSearch source target 19 9 st11 = false := by
   decide +kernel
 def st12 : List (Nat × Nat) := [(7,520191), (8,387438), (1,387438), (0,387438), (9,387438), (5,387438), (2,387438), (4,387438), (3,387438)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 9 st12 = false := by
+theorem ok12 : bitSearch source target 19 9 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(7,516095), (8,449118), (1,449118), (0,449118), (9,449118), (5,449118), (2,449118), (4,449118), (3,449118)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 9 st13 = false := by
+theorem ok13 : bitSearch source target 19 9 st13 = false := by
   decide +kernel
 def st14 : List (Nat × Nat) := [(7,507903), (8,16380), (1,16380), (0,16380), (9,16380), (5,16380), (2,16380), (4,16380), (3,16380)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 9 st14 = false := by
+theorem ok14 : bitSearch source target 19 9 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(7,491519), (8,473991), (1,473991), (0,473991), (9,473991), (5,473991), (2,473991), (4,473991), (3,473991)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 9 st15 = false := by
+theorem ok15 : bitSearch source target 19 9 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(7,458751), (8,433635), (1,433635), (0,433635), (9,433635), (5,433635), (2,433635), (4,433635), (3,433635)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 9 st16 = false := by
+theorem ok16 : bitSearch source target 19 9 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(7,393215), (8,372435), (1,372435), (0,372435), (9,372435), (5,372435), (2,372435), (4,372435), (3,372435)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 9 st17 = false := by
+theorem ok17 : bitSearch source target 19 9 st17 = false := by
   decide +kernel
 def st18 : List (Nat × Nat) := [(7,262143), (8,243531), (1,243531), (0,243531), (9,243531), (5,243531), (2,243531), (4,243531), (3,243531)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 9 st18 = false := by
+theorem ok18 : bitSearch source target 19 9 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(6,524287), (7,524287), (8,524287), (1,524287), (0,524287), (9,524287), (5,524287), (2,524287), (4,524287), (3,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 10 st19 = false := by
+theorem ok19 : bitSearch source target 19 10 st19 = false := by
   refine bitSearch_false_of_branches source target 19 9 6 524287 [(7,524287), (8,524287), (1,524287), (0,524287), (9,524287), (5,524287), (2,524287), (4,524287), (3,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4685,102 +4685,102 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(8,524286), (9,493502), (6,493502), (0,493502), (5,493502), (4,493502), (1,493502), (3,493502), (2,493502)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 9 st0 = false := by
+theorem ok0 : bitSearch source target 19 9 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(8,524285), (9,505981), (6,505981), (0,505981), (5,505981), (4,505981), (1,505981), (3,505981), (2,505981)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 9 st1 = false := by
+theorem ok1 : bitSearch source target 19 9 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(8,524283), (9,64443), (6,64443), (0,64443), (5,64443), (4,64443), (1,64443), (3,64443), (2,64443)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 9 st2 = false := by
+theorem ok2 : bitSearch source target 19 9 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(8,524279), (9,292727), (6,292727), (0,292727), (5,292727), (4,292727), (1,292727), (3,292727), (2,292727)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 9 st3 = false := by
+theorem ok3 : bitSearch source target 19 9 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(8,524271), (9,159471), (6,159471), (0,159471), (5,159471), (4,159471), (1,159471), (3,159471), (2,159471)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 9 st4 = false := by
+theorem ok4 : bitSearch source target 19 9 st4 = false := by
   decide +kernel
 def st5 : List (Nat × Nat) := [(8,524255), (9,89567), (6,89567), (0,89567), (5,89567), (4,89567), (1,89567), (3,89567), (2,89567)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 9 st5 = false := by
+theorem ok5 : bitSearch source target 19 9 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(8,524223), (9,490554), (6,490554), (0,490554), (5,490554), (4,490554), (1,490554), (3,490554), (2,490554)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 9 st6 = false := by
+theorem ok6 : bitSearch source target 19 9 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(8,524159), (9,249653), (6,249653), (0,249653), (5,249653), (4,249653), (1,249653), (3,249653), (2,249653)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 9 st7 = false := by
+theorem ok7 : bitSearch source target 19 9 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(8,524031), (9,382637), (6,382637), (0,382637), (5,382637), (4,382637), (1,382637), (3,382637), (2,382637)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 9 st8 = false := by
+theorem ok8 : bitSearch source target 19 9 st8 = false := by
   decide +kernel
 def st9 : List (Nat × Nat) := [(8,523775), (9,451997), (6,451997), (0,451997), (5,451997), (4,451997), (1,451997), (3,451997), (2,451997)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 9 st9 = false := by
+theorem ok9 : bitSearch source target 19 9 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(8,523263), (9,476153), (6,476153), (0,476153), (5,476153), (4,476153), (1,476153), (3,476153), (2,476153)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 9 st10 = false := by
+theorem ok10 : bitSearch source target 19 9 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(8,522239), (9,258294), (6,258294), (0,258294), (5,258294), (4,258294), (1,258294), (3,258294), (2,258294)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 9 st11 = false := by
+theorem ok11 : bitSearch source target 19 9 st11 = false := by
   decide +kernel
 def st12 : List (Nat × Nat) := [(8,520191), (9,387438), (6,387438), (0,387438), (5,387438), (4,387438), (1,387438), (3,387438), (2,387438)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 9 st12 = false := by
+theorem ok12 : bitSearch source target 19 9 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(8,516095), (9,449118), (6,449118), (0,449118), (5,449118), (4,449118), (1,449118), (3,449118), (2,449118)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 9 st13 = false := by
+theorem ok13 : bitSearch source target 19 9 st13 = false := by
   decide +kernel
 def st14 : List (Nat × Nat) := [(8,507903), (9,16380), (6,16380), (0,16380), (5,16380), (4,16380), (1,16380), (3,16380), (2,16380)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 9 st14 = false := by
+theorem ok14 : bitSearch source target 19 9 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(8,491519), (9,473991), (6,473991), (0,473991), (5,473991), (4,473991), (1,473991), (3,473991), (2,473991)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 9 st15 = false := by
+theorem ok15 : bitSearch source target 19 9 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(8,458751), (9,433635), (6,433635), (0,433635), (5,433635), (4,433635), (1,433635), (3,433635), (2,433635)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 9 st16 = false := by
+theorem ok16 : bitSearch source target 19 9 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(8,393215), (9,372435), (6,372435), (0,372435), (5,372435), (4,372435), (1,372435), (3,372435), (2,372435)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 9 st17 = false := by
+theorem ok17 : bitSearch source target 19 9 st17 = false := by
   decide +kernel
 def st18 : List (Nat × Nat) := [(8,262143), (9,243531), (6,243531), (0,243531), (5,243531), (4,243531), (1,243531), (3,243531), (2,243531)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 9 st18 = false := by
+theorem ok18 : bitSearch source target 19 9 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(7,524287), (8,524287), (9,524287), (6,524287), (0,524287), (5,524287), (4,524287), (1,524287), (3,524287), (2,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 10 st19 = false := by
+theorem ok19 : bitSearch source target 19 10 st19 = false := by
   refine bitSearch_false_of_branches source target 19 9 7 524287 [(8,524287), (9,524287), (6,524287), (0,524287), (5,524287), (4,524287), (1,524287), (3,524287), (2,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4891,27 +4891,27 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(6,62204), (2,62204), (5,62204), (4,62204), (3,62204), (0,62204), (1,62204), (7,62204)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 8 st0 = false := by
+theorem ok0 : bitSearch source target 19 8 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(6,12910), (2,12910), (5,12910), (4,12910), (3,12910), (0,12910), (1,12910), (7,12910)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 8 st1 = false := by
+theorem ok1 : bitSearch source target 19 8 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(6,49822), (2,49822), (5,49822), (4,49822), (3,49822), (0,49822), (1,49822), (7,49822)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 8 st2 = false := by
+theorem ok2 : bitSearch source target 19 8 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(6,61682), (2,61682), (5,61682), (4,61682), (3,61682), (0,61682), (1,61682), (7,61682)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 8 st3 = false := by
+theorem ok3 : bitSearch source target 19 8 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(9,524286), (6,62206), (2,62206), (5,62206), (4,62206), (3,62206), (0,62206), (1,62206), (7,62206)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 9 st4 = false := by
+theorem ok4 : bitSearch source target 19 9 st4 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524286 [(6,62206), (2,62206), (5,62206), (4,62206), (3,62206), (0,62206), (1,62206), (7,62206)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -4951,22 +4951,22 @@ def ok4 : bitSearch source target 19 9 st4 = false := by
 def st5 : List (Nat × Nat) := [(6,12909), (2,12909), (5,12909), (4,12909), (3,12909), (0,12909), (1,12909), (7,12909)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 8 st5 = false := by
+theorem ok5 : bitSearch source target 19 8 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(6,49821), (2,49821), (5,49821), (4,49821), (3,49821), (0,49821), (1,49821), (7,49821)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 8 st6 = false := by
+theorem ok6 : bitSearch source target 19 8 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(6,61681), (2,61681), (5,61681), (4,61681), (3,61681), (0,61681), (1,61681), (7,61681)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 8 st7 = false := by
+theorem ok7 : bitSearch source target 19 8 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(9,524285), (6,62205), (2,62205), (5,62205), (4,62205), (3,62205), (0,62205), (1,62205), (7,62205)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 9 st8 = false := by
+theorem ok8 : bitSearch source target 19 9 st8 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524285 [(6,62205), (2,62205), (5,62205), (4,62205), (3,62205), (0,62205), (1,62205), (7,62205)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5006,27 +5006,27 @@ def ok8 : bitSearch source target 19 9 st8 = false := by
 def st9 : List (Nat × Nat) := [(6,462067), (2,462067), (5,462067), (4,462067), (3,462067), (0,462067), (1,462067), (7,462067)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 8 st9 = false := by
+theorem ok9 : bitSearch source target 19 8 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(6,197739), (2,197739), (5,197739), (4,197739), (3,197739), (0,197739), (1,197739), (7,197739)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 8 st10 = false := by
+theorem ok10 : bitSearch source target 19 8 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(6,265371), (2,265371), (5,265371), (4,265371), (3,265371), (0,265371), (1,265371), (7,265371)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 8 st11 = false := by
+theorem ok11 : bitSearch source target 19 8 st11 = false := by
   decide +kernel
 def st12 : List (Nat × Nat) := [(6,461048), (2,461048), (5,461048), (4,461048), (3,461048), (0,461048), (1,461048), (7,461048)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 8 st12 = false := by
+theorem ok12 : bitSearch source target 19 8 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(9,524283), (6,462075), (2,462075), (5,462075), (4,462075), (3,462075), (0,462075), (1,462075), (7,462075)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 9 st13 = false := by
+theorem ok13 : bitSearch source target 19 9 st13 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524283 [(6,462075), (2,462075), (5,462075), (4,462075), (3,462075), (0,462075), (1,462075), (7,462075)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5066,22 +5066,22 @@ def ok13 : bitSearch source target 19 9 st13 = false := by
 def st14 : List (Nat × Nat) := [(6,197735), (2,197735), (5,197735), (4,197735), (3,197735), (0,197735), (1,197735), (7,197735)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 8 st14 = false := by
+theorem ok14 : bitSearch source target 19 8 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(6,265367), (2,265367), (5,265367), (4,265367), (3,265367), (0,265367), (1,265367), (7,265367)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 8 st15 = false := by
+theorem ok15 : bitSearch source target 19 8 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(6,461044), (2,461044), (5,461044), (4,461044), (3,461044), (0,461044), (1,461044), (7,461044)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 8 st16 = false := by
+theorem ok16 : bitSearch source target 19 8 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(9,524279), (6,462071), (2,462071), (5,462071), (4,462071), (3,462071), (0,462071), (1,462071), (7,462071)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 9 st17 = false := by
+theorem ok17 : bitSearch source target 19 9 st17 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524279 [(6,462071), (2,462071), (5,462071), (4,462071), (3,462071), (0,462071), (1,462071), (7,462071)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5121,12 +5121,12 @@ def ok17 : bitSearch source target 19 9 st17 = false := by
 def st18 : List (Nat × Nat) := [(6,210447), (2,210447), (5,210447), (4,210447), (3,210447), (0,210447), (1,210447), (7,210447)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 8 st18 = false := by
+theorem ok18 : bitSearch source target 19 8 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(9,524271), (6,210543), (2,210543), (5,210543), (4,210543), (3,210543), (0,210543), (1,210543), (7,210543)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 9 st19 = false := by
+theorem ok19 : bitSearch source target 19 9 st19 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524271 [(6,210543), (2,210543), (5,210543), (4,210543), (3,210543), (0,210543), (1,210543), (7,210543)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5169,12 +5169,12 @@ def ok19 : bitSearch source target 19 9 st19 = false := by
 def st20 : List (Nat × Nat) := [(6,314895), (2,314895), (5,314895), (4,314895), (3,314895), (0,314895), (1,314895), (7,314895)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok20 : bitSearch source target 19 8 st20 = false := by
+theorem ok20 : bitSearch source target 19 8 st20 = false := by
   decide +kernel
 def st21 : List (Nat × Nat) := [(9,524255), (6,315039), (2,315039), (5,315039), (4,315039), (3,315039), (0,315039), (1,315039), (7,315039)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok21 : bitSearch source target 19 9 st21 = false := by
+theorem ok21 : bitSearch source target 19 9 st21 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524255 [(6,315039), (2,315039), (5,315039), (4,315039), (3,315039), (0,315039), (1,315039), (7,315039)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5217,27 +5217,27 @@ def ok21 : bitSearch source target 19 9 st21 = false := by
 def st22 : List (Nat × Nat) := [(6,205587), (2,205587), (5,205587), (4,205587), (3,205587), (0,205587), (1,205587), (7,205587)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok22 : bitSearch source target 19 8 st22 = false := by
+theorem ok22 : bitSearch source target 19 8 st22 = false := by
   decide +kernel
 def st23 : List (Nat × Nat) := [(6,201491), (2,201491), (5,201491), (4,201491), (3,201491), (0,201491), (1,201491), (7,201491)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok23 : bitSearch source target 19 8 st23 = false := by
+theorem ok23 : bitSearch source target 19 8 st23 = false := by
   decide +kernel
 def st24 : List (Nat × Nat) := [(6,144668), (2,144668), (5,144668), (4,144668), (3,144668), (0,144668), (1,144668), (7,144668)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok24 : bitSearch source target 19 8 st24 = false := by
+theorem ok24 : bitSearch source target 19 8 st24 = false := by
   decide +kernel
 def st25 : List (Nat × Nat) := [(6,79132), (2,79132), (5,79132), (4,79132), (3,79132), (0,79132), (1,79132), (7,79132)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok25 : bitSearch source target 19 8 st25 = false := by
+theorem ok25 : bitSearch source target 19 8 st25 = false := by
   decide +kernel
 def st26 : List (Nat × Nat) := [(9,524223), (6,210719), (2,210719), (5,210719), (4,210719), (3,210719), (0,210719), (1,210719), (7,210719)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok26 : bitSearch source target 19 9 st26 = false := by
+theorem ok26 : bitSearch source target 19 9 st26 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524223 [(6,210719), (2,210719), (5,210719), (4,210719), (3,210719), (0,210719), (1,210719), (7,210719)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5280,27 +5280,27 @@ def ok26 : bitSearch source target 19 9 st26 = false := by
 def st27 : List (Nat × Nat) := [(6,312620), (2,312620), (5,312620), (4,312620), (3,312620), (0,312620), (1,312620), (7,312620)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok27 : bitSearch source target 19 8 st27 = false := by
+theorem ok27 : bitSearch source target 19 8 st27 = false := by
   decide +kernel
 def st28 : List (Nat × Nat) := [(6,297763), (2,297763), (5,297763), (4,297763), (3,297763), (0,297763), (1,297763), (7,297763)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok28 : bitSearch source target 19 8 st28 = false := by
+theorem ok28 : bitSearch source target 19 8 st28 = false := by
   decide +kernel
 def st29 : List (Nat × Nat) := [(6,281379), (2,281379), (5,281379), (4,281379), (3,281379), (0,281379), (1,281379), (7,281379)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok29 : bitSearch source target 19 8 st29 = false := by
+theorem ok29 : bitSearch source target 19 8 st29 = false := by
   decide +kernel
 def st30 : List (Nat × Nat) := [(6,52524), (2,52524), (5,52524), (4,52524), (3,52524), (0,52524), (1,52524), (7,52524)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok30 : bitSearch source target 19 8 st30 = false := by
+theorem ok30 : bitSearch source target 19 8 st30 = false := by
   decide +kernel
 def st31 : List (Nat × Nat) := [(9,524159), (6,315183), (2,315183), (5,315183), (4,315183), (3,315183), (0,315183), (1,315183), (7,315183)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok31 : bitSearch source target 19 9 st31 = false := by
+theorem ok31 : bitSearch source target 19 9 st31 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 524159 [(6,315183), (2,315183), (5,315183), (4,315183), (3,315183), (0,315183), (1,315183), (7,315183)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5343,32 +5343,32 @@ def ok31 : bitSearch source target 19 9 st31 = false := by
 def st32 : List (Nat × Nat) := [(9,524031), (6,523968), (2,523968), (5,523968), (4,523968), (3,523968), (0,523968), (1,523968), (7,523968)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok32 : bitSearch source target 19 9 st32 = false := by
+theorem ok32 : bitSearch source target 19 9 st32 = false := by
   decide +kernel
 def st33 : List (Nat × Nat) := [(6,57683), (2,57683), (5,57683), (4,57683), (3,57683), (0,57683), (1,57683), (7,57683)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok33 : bitSearch source target 19 8 st33 = false := by
+theorem ok33 : bitSearch source target 19 8 st33 = false := by
   decide +kernel
 def st34 : List (Nat × Nat) := [(6,53587), (2,53587), (5,53587), (4,53587), (3,53587), (0,53587), (1,53587), (7,53587)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok34 : bitSearch source target 19 8 st34 = false := by
+theorem ok34 : bitSearch source target 19 8 st34 = false := by
   decide +kernel
 def st35 : List (Nat × Nat) := [(6,45475), (2,45475), (5,45475), (4,45475), (3,45475), (0,45475), (1,45475), (7,45475)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok35 : bitSearch source target 19 8 st35 = false := by
+theorem ok35 : bitSearch source target 19 8 st35 = false := by
   decide +kernel
 def st36 : List (Nat × Nat) := [(6,29091), (2,29091), (5,29091), (4,29091), (3,29091), (0,29091), (1,29091), (7,29091)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok36 : bitSearch source target 19 8 st36 = false := by
+theorem ok36 : bitSearch source target 19 8 st36 = false := by
   decide +kernel
 def st37 : List (Nat × Nat) := [(9,523775), (6,61939), (2,61939), (5,61939), (4,61939), (3,61939), (0,61939), (1,61939), (7,61939)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok37 : bitSearch source target 19 9 st37 = false := by
+theorem ok37 : bitSearch source target 19 9 st37 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 523775 [(6,61939), (2,61939), (5,61939), (4,61939), (3,61939), (0,61939), (1,61939), (7,61939)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5414,27 +5414,27 @@ def ok37 : bitSearch source target 19 9 st37 = false := by
 def st38 : List (Nat × Nat) := [(6,459180), (2,459180), (5,459180), (4,459180), (3,459180), (0,459180), (1,459180), (7,459180)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok38 : bitSearch source target 19 8 st38 = false := by
+theorem ok38 : bitSearch source target 19 8 st38 = false := by
   decide +kernel
 def st39 : List (Nat × Nat) := [(6,395612), (2,395612), (5,395612), (4,395612), (3,395612), (0,395612), (1,395612), (7,395612)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok39 : bitSearch source target 19 8 st39 = false := by
+theorem ok39 : bitSearch source target 19 8 st39 = false := by
   decide +kernel
 def st40 : List (Nat × Nat) := [(6,330076), (2,330076), (5,330076), (4,330076), (3,330076), (0,330076), (1,330076), (7,330076)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok40 : bitSearch source target 19 8 st40 = false := by
+theorem ok40 : bitSearch source target 19 8 st40 = false := by
   decide +kernel
 def st41 : List (Nat × Nat) := [(6,199084), (2,199084), (5,199084), (4,199084), (3,199084), (0,199084), (1,199084), (7,199084)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok41 : bitSearch source target 19 8 st41 = false := by
+theorem ok41 : bitSearch source target 19 8 st41 = false := by
   decide +kernel
 def st42 : List (Nat × Nat) := [(9,523263), (6,461308), (2,461308), (5,461308), (4,461308), (3,461308), (0,461308), (1,461308), (7,461308)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok42 : bitSearch source target 19 9 st42 = false := by
+theorem ok42 : bitSearch source target 19 9 st42 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 523263 [(6,461308), (2,461308), (5,461308), (4,461308), (3,461308), (0,461308), (1,461308), (7,461308)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5480,12 +5480,12 @@ def ok42 : bitSearch source target 19 9 st42 = false := by
 def st43 : List (Nat × Nat) := [(6,247212), (2,247212), (5,247212), (4,247212), (3,247212), (0,247212), (1,247212), (7,247212)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok43 : bitSearch source target 19 8 st43 = false := by
+theorem ok43 : bitSearch source target 19 8 st43 = false := by
   decide +kernel
 def st44 : List (Nat × Nat) := [(9,522239), (6,509356), (2,509356), (5,509356), (4,509356), (3,509356), (0,509356), (1,509356), (7,509356)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok44 : bitSearch source target 19 9 st44 = false := by
+theorem ok44 : bitSearch source target 19 9 st44 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 522239 [(6,509356), (2,509356), (5,509356), (4,509356), (3,509356), (0,509356), (1,509356), (7,509356)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5522,12 +5522,12 @@ def ok44 : bitSearch source target 19 9 st44 = false := by
 def st45 : List (Nat × Nat) := [(6,246611), (2,246611), (5,246611), (4,246611), (3,246611), (0,246611), (1,246611), (7,246611)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok45 : bitSearch source target 19 8 st45 = false := by
+theorem ok45 : bitSearch source target 19 8 st45 = false := by
   decide +kernel
 def st46 : List (Nat × Nat) := [(9,520191), (6,254803), (2,254803), (5,254803), (4,254803), (3,254803), (0,254803), (1,254803), (7,254803)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok46 : bitSearch source target 19 9 st46 = false := by
+theorem ok46 : bitSearch source target 19 9 st46 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 520191 [(6,254803), (2,254803), (5,254803), (4,254803), (3,254803), (0,254803), (1,254803), (7,254803)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5564,7 +5564,7 @@ def ok46 : bitSearch source target 19 9 st46 = false := by
 def st47 : List (Nat × Nat) := [(9,516095), (6,250707), (2,250707), (5,250707), (4,250707), (3,250707), (0,250707), (1,250707), (7,250707)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok47 : bitSearch source target 19 9 st47 = false := by
+theorem ok47 : bitSearch source target 19 9 st47 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 516095 [(6,250707), (2,250707), (5,250707), (4,250707), (3,250707), (0,250707), (1,250707), (7,250707)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5601,12 +5601,12 @@ def ok47 : bitSearch source target 19 9 st47 = false := by
 def st48 : List (Nat × Nat) := [(6,277411), (2,277411), (5,277411), (4,277411), (3,277411), (0,277411), (1,277411), (7,277411)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok48 : bitSearch source target 19 8 st48 = false := by
+theorem ok48 : bitSearch source target 19 8 st48 = false := by
   decide +kernel
 def st49 : List (Nat × Nat) := [(9,507903), (6,310179), (2,310179), (5,310179), (4,310179), (3,310179), (0,310179), (1,310179), (7,310179)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok49 : bitSearch source target 19 9 st49 = false := by
+theorem ok49 : bitSearch source target 19 9 st49 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 507903 [(6,310179), (2,310179), (5,310179), (4,310179), (3,310179), (0,310179), (1,310179), (7,310179)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5643,7 +5643,7 @@ def ok49 : bitSearch source target 19 9 st49 = false := by
 def st50 : List (Nat × Nat) := [(9,491519), (6,293795), (2,293795), (5,293795), (4,293795), (3,293795), (0,293795), (1,293795), (7,293795)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok50 : bitSearch source target 19 9 st50 = false := by
+theorem ok50 : bitSearch source target 19 9 st50 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 491519 [(6,293795), (2,293795), (5,293795), (4,293795), (3,293795), (0,293795), (1,293795), (7,293795)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5680,12 +5680,12 @@ def ok50 : bitSearch source target 19 9 st50 = false := by
 def st51 : List (Nat × Nat) := [(6,277852), (2,277852), (5,277852), (4,277852), (3,277852), (0,277852), (1,277852), (7,277852)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok51 : bitSearch source target 19 8 st51 = false := by
+theorem ok51 : bitSearch source target 19 8 st51 = false := by
   decide +kernel
 def st52 : List (Nat × Nat) := [(9,458751), (6,408924), (2,408924), (5,408924), (4,408924), (3,408924), (0,408924), (1,408924), (7,408924)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok52 : bitSearch source target 19 9 st52 = false := by
+theorem ok52 : bitSearch source target 19 9 st52 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 458751 [(6,408924), (2,408924), (5,408924), (4,408924), (3,408924), (0,408924), (1,408924), (7,408924)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5722,7 +5722,7 @@ def ok52 : bitSearch source target 19 9 st52 = false := by
 def st53 : List (Nat × Nat) := [(9,393215), (6,343388), (2,343388), (5,343388), (4,343388), (3,343388), (0,343388), (1,343388), (7,343388)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok53 : bitSearch source target 19 9 st53 = false := by
+theorem ok53 : bitSearch source target 19 9 st53 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 393215 [(6,343388), (2,343388), (5,343388), (4,343388), (3,343388), (0,343388), (1,343388), (7,343388)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5759,7 +5759,7 @@ def ok53 : bitSearch source target 19 9 st53 = false := by
 def st54 : List (Nat × Nat) := [(9,262143), (6,249260), (2,249260), (5,249260), (4,249260), (3,249260), (0,249260), (1,249260), (7,249260)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok54 : bitSearch source target 19 9 st54 = false := by
+theorem ok54 : bitSearch source target 19 9 st54 = false := by
   refine bitSearch_false_of_branches source target 19 8 9 262143 [(6,249260), (2,249260), (5,249260), (4,249260), (3,249260), (0,249260), (1,249260), (7,249260)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5796,7 +5796,7 @@ def ok54 : bitSearch source target 19 9 st54 = false := by
 def st55 : List (Nat × Nat) := [(8,524287), (9,524287), (6,524287), (2,524287), (5,524287), (4,524287), (3,524287), (0,524287), (1,524287), (7,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok55 : bitSearch source target 19 10 st55 = false := by
+theorem ok55 : bitSearch source target 19 10 st55 = false := by
   refine bitSearch_false_of_branches source target 19 9 8 524287 [(9,524287), (6,524287), (2,524287), (5,524287), (4,524287), (3,524287), (0,524287), (1,524287), (7,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -5907,102 +5907,102 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(7,524286), (8,62206), (9,62206), (4,62206), (5,62206), (2,62206), (3,62206), (0,62206), (1,62206)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 9 st0 = false := by
+theorem ok0 : bitSearch source target 19 9 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(7,524285), (8,62205), (9,62205), (4,62205), (5,62205), (2,62205), (3,62205), (0,62205), (1,62205)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 9 st1 = false := by
+theorem ok1 : bitSearch source target 19 9 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(7,524283), (8,462075), (9,462075), (4,462075), (5,462075), (2,462075), (3,462075), (0,462075), (1,462075)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 9 st2 = false := by
+theorem ok2 : bitSearch source target 19 9 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(7,524279), (8,462071), (9,462071), (4,462071), (5,462071), (2,462071), (3,462071), (0,462071), (1,462071)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 9 st3 = false := by
+theorem ok3 : bitSearch source target 19 9 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(7,524271), (8,210543), (9,210543), (4,210543), (5,210543), (2,210543), (3,210543), (0,210543), (1,210543)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 9 st4 = false := by
+theorem ok4 : bitSearch source target 19 9 st4 = false := by
   decide +kernel
 def st5 : List (Nat × Nat) := [(7,524255), (8,315039), (9,315039), (4,315039), (5,315039), (2,315039), (3,315039), (0,315039), (1,315039)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 9 st5 = false := by
+theorem ok5 : bitSearch source target 19 9 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(7,524223), (8,210719), (9,210719), (4,210719), (5,210719), (2,210719), (3,210719), (0,210719), (1,210719)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 9 st6 = false := by
+theorem ok6 : bitSearch source target 19 9 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(7,524159), (8,315183), (9,315183), (4,315183), (5,315183), (2,315183), (3,315183), (0,315183), (1,315183)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 9 st7 = false := by
+theorem ok7 : bitSearch source target 19 9 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(7,524031), (8,523968), (9,523968), (4,523968), (5,523968), (2,523968), (3,523968), (0,523968), (1,523968)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 9 st8 = false := by
+theorem ok8 : bitSearch source target 19 9 st8 = false := by
   decide +kernel
 def st9 : List (Nat × Nat) := [(7,523775), (8,61939), (9,61939), (4,61939), (5,61939), (2,61939), (3,61939), (0,61939), (1,61939)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 9 st9 = false := by
+theorem ok9 : bitSearch source target 19 9 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(7,523263), (8,461308), (9,461308), (4,461308), (5,461308), (2,461308), (3,461308), (0,461308), (1,461308)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 9 st10 = false := by
+theorem ok10 : bitSearch source target 19 9 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(7,522239), (8,509356), (9,509356), (4,509356), (5,509356), (2,509356), (3,509356), (0,509356), (1,509356)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 9 st11 = false := by
+theorem ok11 : bitSearch source target 19 9 st11 = false := by
   decide +kernel
 def st12 : List (Nat × Nat) := [(7,520191), (8,254803), (9,254803), (4,254803), (5,254803), (2,254803), (3,254803), (0,254803), (1,254803)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 9 st12 = false := by
+theorem ok12 : bitSearch source target 19 9 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(7,516095), (8,250707), (9,250707), (4,250707), (5,250707), (2,250707), (3,250707), (0,250707), (1,250707)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 9 st13 = false := by
+theorem ok13 : bitSearch source target 19 9 st13 = false := by
   decide +kernel
 def st14 : List (Nat × Nat) := [(7,507903), (8,310179), (9,310179), (4,310179), (5,310179), (2,310179), (3,310179), (0,310179), (1,310179)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 9 st14 = false := by
+theorem ok14 : bitSearch source target 19 9 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(7,491519), (8,293795), (9,293795), (4,293795), (5,293795), (2,293795), (3,293795), (0,293795), (1,293795)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 9 st15 = false := by
+theorem ok15 : bitSearch source target 19 9 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(7,458751), (8,408924), (9,408924), (4,408924), (5,408924), (2,408924), (3,408924), (0,408924), (1,408924)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 9 st16 = false := by
+theorem ok16 : bitSearch source target 19 9 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(7,393215), (8,343388), (9,343388), (4,343388), (5,343388), (2,343388), (3,343388), (0,343388), (1,343388)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 9 st17 = false := by
+theorem ok17 : bitSearch source target 19 9 st17 = false := by
   decide +kernel
 def st18 : List (Nat × Nat) := [(7,262143), (8,249260), (9,249260), (4,249260), (5,249260), (2,249260), (3,249260), (0,249260), (1,249260)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 9 st18 = false := by
+theorem ok18 : bitSearch source target 19 9 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(6,524287), (7,524287), (8,524287), (9,524287), (4,524287), (5,524287), (2,524287), (3,524287), (0,524287), (1,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 10 st19 = false := by
+theorem ok19 : bitSearch source target 19 10 st19 = false := by
   refine bitSearch_false_of_branches source target 19 9 6 524287 [(7,524287), (8,524287), (9,524287), (4,524287), (5,524287), (2,524287), (3,524287), (0,524287), (1,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -6113,102 +6113,102 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(8,493502), (6,524286), (3,493502), (2,493502), (0,493502), (9,493502), (5,493502), (1,493502), (4,493502)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 9 st0 = false := by
+theorem ok0 : bitSearch source target 19 9 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(8,505981), (6,524285), (3,505981), (2,505981), (0,505981), (9,505981), (5,505981), (1,505981), (4,505981)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 9 st1 = false := by
+theorem ok1 : bitSearch source target 19 9 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(8,64443), (6,524283), (3,64443), (2,64443), (0,64443), (9,64443), (5,64443), (1,64443), (4,64443)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 9 st2 = false := by
+theorem ok2 : bitSearch source target 19 9 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(8,292727), (6,524279), (3,292727), (2,292727), (0,292727), (9,292727), (5,292727), (1,292727), (4,292727)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 9 st3 = false := by
+theorem ok3 : bitSearch source target 19 9 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(8,159471), (6,524271), (3,159471), (2,159471), (0,159471), (9,159471), (5,159471), (1,159471), (4,159471)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 9 st4 = false := by
+theorem ok4 : bitSearch source target 19 9 st4 = false := by
   decide +kernel
 def st5 : List (Nat × Nat) := [(8,89567), (6,524255), (3,89567), (2,89567), (0,89567), (9,89567), (5,89567), (1,89567), (4,89567)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 9 st5 = false := by
+theorem ok5 : bitSearch source target 19 9 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(8,490554), (6,524223), (3,490554), (2,490554), (0,490554), (9,490554), (5,490554), (1,490554), (4,490554)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 9 st6 = false := by
+theorem ok6 : bitSearch source target 19 9 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(8,249653), (6,524159), (3,249653), (2,249653), (0,249653), (9,249653), (5,249653), (1,249653), (4,249653)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 9 st7 = false := by
+theorem ok7 : bitSearch source target 19 9 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(8,382637), (6,524031), (3,382637), (2,382637), (0,382637), (9,382637), (5,382637), (1,382637), (4,382637)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 9 st8 = false := by
+theorem ok8 : bitSearch source target 19 9 st8 = false := by
   decide +kernel
 def st9 : List (Nat × Nat) := [(8,451997), (6,523775), (3,451997), (2,451997), (0,451997), (9,451997), (5,451997), (1,451997), (4,451997)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 9 st9 = false := by
+theorem ok9 : bitSearch source target 19 9 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(8,476153), (6,523263), (3,476153), (2,476153), (0,476153), (9,476153), (5,476153), (1,476153), (4,476153)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 9 st10 = false := by
+theorem ok10 : bitSearch source target 19 9 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(8,258294), (6,522239), (3,258294), (2,258294), (0,258294), (9,258294), (5,258294), (1,258294), (4,258294)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 9 st11 = false := by
+theorem ok11 : bitSearch source target 19 9 st11 = false := by
   decide +kernel
 def st12 : List (Nat × Nat) := [(8,387438), (6,520191), (3,387438), (2,387438), (0,387438), (9,387438), (5,387438), (1,387438), (4,387438)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 9 st12 = false := by
+theorem ok12 : bitSearch source target 19 9 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(8,449118), (6,516095), (3,449118), (2,449118), (0,449118), (9,449118), (5,449118), (1,449118), (4,449118)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 9 st13 = false := by
+theorem ok13 : bitSearch source target 19 9 st13 = false := by
   decide +kernel
 def st14 : List (Nat × Nat) := [(8,16380), (6,507903), (3,16380), (2,16380), (0,16380), (9,16380), (5,16380), (1,16380), (4,16380)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 9 st14 = false := by
+theorem ok14 : bitSearch source target 19 9 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(8,473991), (6,491519), (3,473991), (2,473991), (0,473991), (9,473991), (5,473991), (1,473991), (4,473991)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 9 st15 = false := by
+theorem ok15 : bitSearch source target 19 9 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(8,433635), (6,458751), (3,433635), (2,433635), (0,433635), (9,433635), (5,433635), (1,433635), (4,433635)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 9 st16 = false := by
+theorem ok16 : bitSearch source target 19 9 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(8,372435), (6,393215), (3,372435), (2,372435), (0,372435), (9,372435), (5,372435), (1,372435), (4,372435)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 9 st17 = false := by
+theorem ok17 : bitSearch source target 19 9 st17 = false := by
   decide +kernel
 def st18 : List (Nat × Nat) := [(8,243531), (6,262143), (3,243531), (2,243531), (0,243531), (9,243531), (5,243531), (1,243531), (4,243531)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 9 st18 = false := by
+theorem ok18 : bitSearch source target 19 9 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(7,524287), (8,524287), (6,524287), (3,524287), (2,524287), (0,524287), (9,524287), (5,524287), (1,524287), (4,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 10 st19 = false := by
+theorem ok19 : bitSearch source target 19 10 st19 = false := by
   refine bitSearch_false_of_branches source target 19 9 7 524287 [(8,524287), (6,524287), (3,524287), (2,524287), (0,524287), (9,524287), (5,524287), (1,524287), (4,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -6319,102 +6319,102 @@ def target (v : Nat) : Nat := targetRows.getD v 0
 def st0 : List (Nat × Nat) := [(7,524286), (8,62206), (9,62206), (0,62206), (1,62206), (2,62206), (3,62206), (4,62206), (5,62206)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok0 : bitSearch source target 19 9 st0 = false := by
+theorem ok0 : bitSearch source target 19 9 st0 = false := by
   decide +kernel
 def st1 : List (Nat × Nat) := [(7,524285), (8,62205), (9,62205), (0,62205), (1,62205), (2,62205), (3,62205), (4,62205), (5,62205)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok1 : bitSearch source target 19 9 st1 = false := by
+theorem ok1 : bitSearch source target 19 9 st1 = false := by
   decide +kernel
 def st2 : List (Nat × Nat) := [(7,524283), (8,462075), (9,462075), (0,462075), (1,462075), (2,462075), (3,462075), (4,462075), (5,462075)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok2 : bitSearch source target 19 9 st2 = false := by
+theorem ok2 : bitSearch source target 19 9 st2 = false := by
   decide +kernel
 def st3 : List (Nat × Nat) := [(7,524279), (8,462071), (9,462071), (0,462071), (1,462071), (2,462071), (3,462071), (4,462071), (5,462071)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok3 : bitSearch source target 19 9 st3 = false := by
+theorem ok3 : bitSearch source target 19 9 st3 = false := by
   decide +kernel
 def st4 : List (Nat × Nat) := [(7,524271), (8,210543), (9,210543), (0,210543), (1,210543), (2,210543), (3,210543), (4,210543), (5,210543)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok4 : bitSearch source target 19 9 st4 = false := by
+theorem ok4 : bitSearch source target 19 9 st4 = false := by
   decide +kernel
 def st5 : List (Nat × Nat) := [(7,524255), (8,315039), (9,315039), (0,315039), (1,315039), (2,315039), (3,315039), (4,315039), (5,315039)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok5 : bitSearch source target 19 9 st5 = false := by
+theorem ok5 : bitSearch source target 19 9 st5 = false := by
   decide +kernel
 def st6 : List (Nat × Nat) := [(7,524223), (8,210719), (9,210719), (0,210719), (1,210719), (2,210719), (3,210719), (4,210719), (5,210719)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok6 : bitSearch source target 19 9 st6 = false := by
+theorem ok6 : bitSearch source target 19 9 st6 = false := by
   decide +kernel
 def st7 : List (Nat × Nat) := [(7,524159), (8,315183), (9,315183), (0,315183), (1,315183), (2,315183), (3,315183), (4,315183), (5,315183)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok7 : bitSearch source target 19 9 st7 = false := by
+theorem ok7 : bitSearch source target 19 9 st7 = false := by
   decide +kernel
 def st8 : List (Nat × Nat) := [(7,524031), (8,523968), (9,523968), (0,523968), (1,523968), (2,523968), (3,523968), (4,523968), (5,523968)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok8 : bitSearch source target 19 9 st8 = false := by
+theorem ok8 : bitSearch source target 19 9 st8 = false := by
   decide +kernel
 def st9 : List (Nat × Nat) := [(7,523775), (8,61939), (9,61939), (0,61939), (1,61939), (2,61939), (3,61939), (4,61939), (5,61939)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok9 : bitSearch source target 19 9 st9 = false := by
+theorem ok9 : bitSearch source target 19 9 st9 = false := by
   decide +kernel
 def st10 : List (Nat × Nat) := [(7,523263), (8,461308), (9,461308), (0,461308), (1,461308), (2,461308), (3,461308), (4,461308), (5,461308)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok10 : bitSearch source target 19 9 st10 = false := by
+theorem ok10 : bitSearch source target 19 9 st10 = false := by
   decide +kernel
 def st11 : List (Nat × Nat) := [(7,522239), (8,509356), (9,509356), (0,509356), (1,509356), (2,509356), (3,509356), (4,509356), (5,509356)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok11 : bitSearch source target 19 9 st11 = false := by
+theorem ok11 : bitSearch source target 19 9 st11 = false := by
   decide +kernel
 def st12 : List (Nat × Nat) := [(7,520191), (8,254803), (9,254803), (0,254803), (1,254803), (2,254803), (3,254803), (4,254803), (5,254803)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok12 : bitSearch source target 19 9 st12 = false := by
+theorem ok12 : bitSearch source target 19 9 st12 = false := by
   decide +kernel
 def st13 : List (Nat × Nat) := [(7,516095), (8,250707), (9,250707), (0,250707), (1,250707), (2,250707), (3,250707), (4,250707), (5,250707)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok13 : bitSearch source target 19 9 st13 = false := by
+theorem ok13 : bitSearch source target 19 9 st13 = false := by
   decide +kernel
 def st14 : List (Nat × Nat) := [(7,507903), (8,310179), (9,310179), (0,310179), (1,310179), (2,310179), (3,310179), (4,310179), (5,310179)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok14 : bitSearch source target 19 9 st14 = false := by
+theorem ok14 : bitSearch source target 19 9 st14 = false := by
   decide +kernel
 def st15 : List (Nat × Nat) := [(7,491519), (8,293795), (9,293795), (0,293795), (1,293795), (2,293795), (3,293795), (4,293795), (5,293795)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok15 : bitSearch source target 19 9 st15 = false := by
+theorem ok15 : bitSearch source target 19 9 st15 = false := by
   decide +kernel
 def st16 : List (Nat × Nat) := [(7,458751), (8,408924), (9,408924), (0,408924), (1,408924), (2,408924), (3,408924), (4,408924), (5,408924)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok16 : bitSearch source target 19 9 st16 = false := by
+theorem ok16 : bitSearch source target 19 9 st16 = false := by
   decide +kernel
 def st17 : List (Nat × Nat) := [(7,393215), (8,343388), (9,343388), (0,343388), (1,343388), (2,343388), (3,343388), (4,343388), (5,343388)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok17 : bitSearch source target 19 9 st17 = false := by
+theorem ok17 : bitSearch source target 19 9 st17 = false := by
   decide +kernel
 def st18 : List (Nat × Nat) := [(7,262143), (8,249260), (9,249260), (0,249260), (1,249260), (2,249260), (3,249260), (4,249260), (5,249260)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok18 : bitSearch source target 19 9 st18 = false := by
+theorem ok18 : bitSearch source target 19 9 st18 = false := by
   decide +kernel
 def st19 : List (Nat × Nat) := [(6,524287), (7,524287), (8,524287), (9,524287), (0,524287), (1,524287), (2,524287), (3,524287), (4,524287), (5,524287)]
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def ok19 : bitSearch source target 19 10 st19 = false := by
+theorem ok19 : bitSearch source target 19 10 st19 = false := by
   refine bitSearch_false_of_branches source target 19 9 6 524287 [(7,524287), (8,524287), (9,524287), (0,524287), (1,524287), (2,524287), (3,524287), (4,524287), (5,524287)] ?_
   intro w hw
   change w ∈ [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18] at hw
@@ -6567,775 +6567,775 @@ theorem bad_of_rows (G : SimpleGraph (Fin 10)) (source : Nat → Nat)
   exact h
 
 def rows_A02404_0_0 : List Nat := [962, 961, 1016, 1012, 1004, 988, 959, 895, 767, 511]
-def reject_A02404_0_0 : NoEmbed (rowGraph rows_A02404_0_0) Order10Common.target := by
+theorem reject_A02404_0_0 : NoEmbed (rowGraph rows_A02404_0_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_0_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_1_0 : List Nat := [960, 960, 1016, 1012, 1004, 988, 959, 895, 767, 511]
-def reject_A02404_1_0 : NoEmbed (rowGraph rows_A02404_1_0) Order10Common.target := by
+theorem reject_A02404_1_0 : NoEmbed (rowGraph rows_A02404_1_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_1_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_1_1 : List Nat := [898, 961, 1016, 1012, 1004, 988, 958, 895, 767, 511]
-def reject_A02404_1_1 : NoEmbed (rowGraph rows_A02404_1_1) Order10Common.target := by
+theorem reject_A02404_1_1 : NoEmbed (rowGraph rows_A02404_1_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_1_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_1_2 : List Nat := [962, 961, 1008, 1008, 1004, 988, 959, 895, 767, 511]
-def reject_A02404_1_2 : NoEmbed (rowGraph rows_A02404_1_2) Order10Common.target := by
+theorem reject_A02404_1_2 : NoEmbed (rowGraph rows_A02404_1_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_1_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_1_3 : List Nat := [962, 961, 952, 1012, 1004, 988, 955, 895, 767, 511]
-def reject_A02404_1_3 : NoEmbed (rowGraph rows_A02404_1_3) Order10Common.target := by
+theorem reject_A02404_1_3 : NoEmbed (rowGraph rows_A02404_1_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_1_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_1_4 : List Nat := [962, 961, 1016, 1012, 1004, 988, 831, 831, 767, 511]
-def reject_A02404_1_4 : NoEmbed (rowGraph rows_A02404_1_4) Order10Common.target := by
+theorem reject_A02404_1_4 : NoEmbed (rowGraph rows_A02404_1_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_1_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_0 : List Nat := [896, 960, 1016, 1012, 1004, 988, 958, 895, 767, 511]
-def reject_A02404_2_0 : NoEmbed (rowGraph rows_A02404_2_0) Order10Common.target := by
+theorem reject_A02404_2_0 : NoEmbed (rowGraph rows_A02404_2_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_1 : List Nat := [770, 961, 1016, 1012, 1004, 988, 958, 894, 767, 511]
-def reject_A02404_2_1 : NoEmbed (rowGraph rows_A02404_2_1) Order10Common.target := by
+theorem reject_A02404_2_1 : NoEmbed (rowGraph rows_A02404_2_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_2 : List Nat := [898, 897, 1016, 1012, 1004, 988, 956, 895, 767, 511]
-def reject_A02404_2_2 : NoEmbed (rowGraph rows_A02404_2_2) Order10Common.target := by
+theorem reject_A02404_2_2 : NoEmbed (rowGraph rows_A02404_2_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_3 : List Nat := [898, 833, 1016, 1012, 1004, 988, 958, 893, 767, 511]
-def reject_A02404_2_3 : NoEmbed (rowGraph rows_A02404_2_3) Order10Common.target := by
+theorem reject_A02404_2_3 : NoEmbed (rowGraph rows_A02404_2_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_4 : List Nat := [960, 960, 1008, 1008, 1004, 988, 959, 895, 767, 511]
-def reject_A02404_2_4 : NoEmbed (rowGraph rows_A02404_2_4) Order10Common.target := by
+theorem reject_A02404_2_4 : NoEmbed (rowGraph rows_A02404_2_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_5 : List Nat := [898, 961, 1008, 1008, 1004, 988, 958, 895, 767, 511]
-def reject_A02404_2_5 : NoEmbed (rowGraph rows_A02404_2_5) Order10Common.target := by
+theorem reject_A02404_2_5 : NoEmbed (rowGraph rows_A02404_2_5) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_5) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_6 : List Nat := [962, 961, 992, 1008, 1000, 988, 959, 895, 767, 511]
-def reject_A02404_2_6 : NoEmbed (rowGraph rows_A02404_2_6) Order10Common.target := by
+theorem reject_A02404_2_6 : NoEmbed (rowGraph rows_A02404_2_6) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_6) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_7 : List Nat := [960, 960, 952, 1012, 1004, 988, 955, 895, 767, 511]
-def reject_A02404_2_7 : NoEmbed (rowGraph rows_A02404_2_7) Order10Common.target := by
+theorem reject_A02404_2_7 : NoEmbed (rowGraph rows_A02404_2_7) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_7) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_8 : List Nat := [898, 961, 952, 1012, 1004, 988, 954, 895, 767, 511]
-def reject_A02404_2_8 : NoEmbed (rowGraph rows_A02404_2_8) Order10Common.target := by
+theorem reject_A02404_2_8 : NoEmbed (rowGraph rows_A02404_2_8) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_8) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_9 : List Nat := [962, 961, 944, 1008, 1004, 988, 955, 895, 767, 511]
-def reject_A02404_2_9 : NoEmbed (rowGraph rows_A02404_2_9) Order10Common.target := by
+theorem reject_A02404_2_9 : NoEmbed (rowGraph rows_A02404_2_9) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_9) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_10 : List Nat := [898, 961, 888, 1012, 1004, 988, 958, 891, 767, 511]
-def reject_A02404_2_10 : NoEmbed (rowGraph rows_A02404_2_10) Order10Common.target := by
+theorem reject_A02404_2_10 : NoEmbed (rowGraph rows_A02404_2_10) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_10) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_11 : List Nat := [962, 961, 824, 1012, 1004, 988, 955, 891, 767, 511]
-def reject_A02404_2_11 : NoEmbed (rowGraph rows_A02404_2_11) Order10Common.target := by
+theorem reject_A02404_2_11 : NoEmbed (rowGraph rows_A02404_2_11) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_11) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_12 : List Nat := [962, 961, 952, 948, 1004, 988, 947, 895, 767, 511]
-def reject_A02404_2_12 : NoEmbed (rowGraph rows_A02404_2_12) Order10Common.target := by
+theorem reject_A02404_2_12 : NoEmbed (rowGraph rows_A02404_2_12) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_12) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_13 : List Nat := [962, 961, 952, 884, 1004, 988, 955, 887, 767, 511]
-def reject_A02404_2_13 : NoEmbed (rowGraph rows_A02404_2_13) Order10Common.target := by
+theorem reject_A02404_2_13 : NoEmbed (rowGraph rows_A02404_2_13) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_13) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_14 : List Nat := [962, 961, 1008, 1008, 972, 972, 959, 895, 767, 511]
-def reject_A02404_2_14 : NoEmbed (rowGraph rows_A02404_2_14) Order10Common.target := by
+theorem reject_A02404_2_14 : NoEmbed (rowGraph rows_A02404_2_14) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_14) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_15 : List Nat := [962, 961, 1008, 1008, 940, 988, 943, 895, 767, 511]
-def reject_A02404_2_15 : NoEmbed (rowGraph rows_A02404_2_15) Order10Common.target := by
+theorem reject_A02404_2_15 : NoEmbed (rowGraph rows_A02404_2_15) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_15) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_16 : List Nat := [960, 960, 1016, 1012, 1004, 988, 831, 831, 767, 511]
-def reject_A02404_2_16 : NoEmbed (rowGraph rows_A02404_2_16) Order10Common.target := by
+theorem reject_A02404_2_16 : NoEmbed (rowGraph rows_A02404_2_16) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_16) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_17 : List Nat := [898, 961, 1016, 1012, 1004, 988, 830, 831, 767, 511]
-def reject_A02404_2_17 : NoEmbed (rowGraph rows_A02404_2_17) Order10Common.target := by
+theorem reject_A02404_2_17 : NoEmbed (rowGraph rows_A02404_2_17) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_17) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_18 : List Nat := [962, 961, 1008, 1008, 1004, 988, 831, 831, 767, 511]
-def reject_A02404_2_18 : NoEmbed (rowGraph rows_A02404_2_18) Order10Common.target := by
+theorem reject_A02404_2_18 : NoEmbed (rowGraph rows_A02404_2_18) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_18) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_19 : List Nat := [962, 961, 952, 1012, 1004, 988, 827, 831, 767, 511]
-def reject_A02404_2_19 : NoEmbed (rowGraph rows_A02404_2_19) Order10Common.target := by
+theorem reject_A02404_2_19 : NoEmbed (rowGraph rows_A02404_2_19) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_19) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_20 : List Nat := [962, 961, 1016, 1012, 1004, 988, 575, 831, 703, 511]
-def reject_A02404_2_20 : NoEmbed (rowGraph rows_A02404_2_20) Order10Common.target := by
+theorem reject_A02404_2_20 : NoEmbed (rowGraph rows_A02404_2_20) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_20) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_21 : List Nat := [898, 961, 1016, 1012, 1004, 988, 958, 639, 639, 511]
-def reject_A02404_2_21 : NoEmbed (rowGraph rows_A02404_2_21) Order10Common.target := by
+theorem reject_A02404_2_21 : NoEmbed (rowGraph rows_A02404_2_21) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_21) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_22 : List Nat := [962, 961, 952, 1012, 1004, 988, 955, 639, 639, 511]
-def reject_A02404_2_22 : NoEmbed (rowGraph rows_A02404_2_22) Order10Common.target := by
+theorem reject_A02404_2_22 : NoEmbed (rowGraph rows_A02404_2_22) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_22) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_2_23 : List Nat := [962, 961, 1016, 1012, 1004, 988, 831, 831, 255, 255]
-def reject_A02404_2_23 : NoEmbed (rowGraph rows_A02404_2_23) Order10Common.target := by
+theorem reject_A02404_2_23 : NoEmbed (rowGraph rows_A02404_2_23) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_2_23) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_0 : List Nat := [768, 960, 1016, 1012, 1004, 988, 958, 894, 767, 511]
-def reject_A02404_3_0 : NoEmbed (rowGraph rows_A02404_3_0) Order10Common.target := by
+theorem reject_A02404_3_0 : NoEmbed (rowGraph rows_A02404_3_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_1 : List Nat := [514, 961, 1016, 1012, 1004, 988, 958, 894, 766, 511]
-def reject_A02404_3_1 : NoEmbed (rowGraph rows_A02404_3_1) Order10Common.target := by
+theorem reject_A02404_3_1 : NoEmbed (rowGraph rows_A02404_3_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_2 : List Nat := [896, 896, 1016, 1012, 1004, 988, 956, 895, 767, 511]
-def reject_A02404_3_2 : NoEmbed (rowGraph rows_A02404_3_2) Order10Common.target := by
+theorem reject_A02404_3_2 : NoEmbed (rowGraph rows_A02404_3_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_3 : List Nat := [770, 897, 1016, 1012, 1004, 988, 956, 894, 767, 511]
-def reject_A02404_3_3 : NoEmbed (rowGraph rows_A02404_3_3) Order10Common.target := by
+theorem reject_A02404_3_3 : NoEmbed (rowGraph rows_A02404_3_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_4 : List Nat := [896, 832, 1016, 1012, 1004, 988, 958, 893, 767, 511]
-def reject_A02404_3_4 : NoEmbed (rowGraph rows_A02404_3_4) Order10Common.target := by
+theorem reject_A02404_3_4 : NoEmbed (rowGraph rows_A02404_3_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_5 : List Nat := [770, 705, 1016, 1012, 1004, 988, 958, 894, 765, 511]
-def reject_A02404_3_5 : NoEmbed (rowGraph rows_A02404_3_5) Order10Common.target := by
+theorem reject_A02404_3_5 : NoEmbed (rowGraph rows_A02404_3_5) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_5) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_6 : List Nat := [896, 960, 1008, 1008, 1004, 988, 958, 895, 767, 511]
-def reject_A02404_3_6 : NoEmbed (rowGraph rows_A02404_3_6) Order10Common.target := by
+theorem reject_A02404_3_6 : NoEmbed (rowGraph rows_A02404_3_6) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_6) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_7 : List Nat := [770, 961, 1008, 1008, 1004, 988, 958, 894, 767, 511]
-def reject_A02404_3_7 : NoEmbed (rowGraph rows_A02404_3_7) Order10Common.target := by
+theorem reject_A02404_3_7 : NoEmbed (rowGraph rows_A02404_3_7) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_7) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_8 : List Nat := [898, 897, 1008, 1008, 1004, 988, 956, 895, 767, 511]
-def reject_A02404_3_8 : NoEmbed (rowGraph rows_A02404_3_8) Order10Common.target := by
+theorem reject_A02404_3_8 : NoEmbed (rowGraph rows_A02404_3_8) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_8) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_9 : List Nat := [898, 833, 1008, 1008, 1004, 988, 958, 893, 767, 511]
-def reject_A02404_3_9 : NoEmbed (rowGraph rows_A02404_3_9) Order10Common.target := by
+theorem reject_A02404_3_9 : NoEmbed (rowGraph rows_A02404_3_9) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_9) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_10 : List Nat := [960, 960, 992, 1008, 1000, 988, 959, 895, 767, 511]
-def reject_A02404_3_10 : NoEmbed (rowGraph rows_A02404_3_10) Order10Common.target := by
+theorem reject_A02404_3_10 : NoEmbed (rowGraph rows_A02404_3_10) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_10) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_11 : List Nat := [898, 961, 992, 1008, 1000, 988, 958, 895, 767, 511]
-def reject_A02404_3_11 : NoEmbed (rowGraph rows_A02404_3_11) Order10Common.target := by
+theorem reject_A02404_3_11 : NoEmbed (rowGraph rows_A02404_3_11) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_11) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_12 : List Nat := [962, 961, 960, 1008, 1000, 984, 959, 895, 767, 511]
-def reject_A02404_3_12 : NoEmbed (rowGraph rows_A02404_3_12) Order10Common.target := by
+theorem reject_A02404_3_12 : NoEmbed (rowGraph rows_A02404_3_12) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_12) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_13 : List Nat := [896, 960, 952, 1012, 1004, 988, 954, 895, 767, 511]
-def reject_A02404_3_13 : NoEmbed (rowGraph rows_A02404_3_13) Order10Common.target := by
+theorem reject_A02404_3_13 : NoEmbed (rowGraph rows_A02404_3_13) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_13) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_14 : List Nat := [770, 961, 952, 1012, 1004, 988, 954, 894, 767, 511]
-def reject_A02404_3_14 : NoEmbed (rowGraph rows_A02404_3_14) Order10Common.target := by
+theorem reject_A02404_3_14 : NoEmbed (rowGraph rows_A02404_3_14) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_14) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_15 : List Nat := [898, 897, 952, 1012, 1004, 988, 952, 895, 767, 511]
-def reject_A02404_3_15 : NoEmbed (rowGraph rows_A02404_3_15) Order10Common.target := by
+theorem reject_A02404_3_15 : NoEmbed (rowGraph rows_A02404_3_15) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_15) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_16 : List Nat := [898, 833, 952, 1012, 1004, 988, 954, 893, 767, 511]
-def reject_A02404_3_16 : NoEmbed (rowGraph rows_A02404_3_16) Order10Common.target := by
+theorem reject_A02404_3_16 : NoEmbed (rowGraph rows_A02404_3_16) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_16) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_17 : List Nat := [960, 960, 944, 1008, 1004, 988, 955, 895, 767, 511]
-def reject_A02404_3_17 : NoEmbed (rowGraph rows_A02404_3_17) Order10Common.target := by
+theorem reject_A02404_3_17 : NoEmbed (rowGraph rows_A02404_3_17) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_17) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_18 : List Nat := [898, 961, 944, 1008, 1004, 988, 954, 895, 767, 511]
-def reject_A02404_3_18 : NoEmbed (rowGraph rows_A02404_3_18) Order10Common.target := by
+theorem reject_A02404_3_18 : NoEmbed (rowGraph rows_A02404_3_18) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_18) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_19 : List Nat := [962, 961, 928, 1008, 1000, 988, 955, 895, 767, 511]
-def reject_A02404_3_19 : NoEmbed (rowGraph rows_A02404_3_19) Order10Common.target := by
+theorem reject_A02404_3_19 : NoEmbed (rowGraph rows_A02404_3_19) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_19) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_20 : List Nat := [896, 960, 888, 1012, 1004, 988, 958, 891, 767, 511]
-def reject_A02404_3_20 : NoEmbed (rowGraph rows_A02404_3_20) Order10Common.target := by
+theorem reject_A02404_3_20 : NoEmbed (rowGraph rows_A02404_3_20) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_20) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_21 : List Nat := [898, 897, 888, 1012, 1004, 988, 956, 891, 767, 511]
-def reject_A02404_3_21 : NoEmbed (rowGraph rows_A02404_3_21) Order10Common.target := by
+theorem reject_A02404_3_21 : NoEmbed (rowGraph rows_A02404_3_21) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_21) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_22 : List Nat := [898, 961, 880, 1008, 1004, 988, 958, 891, 767, 511]
-def reject_A02404_3_22 : NoEmbed (rowGraph rows_A02404_3_22) Order10Common.target := by
+theorem reject_A02404_3_22 : NoEmbed (rowGraph rows_A02404_3_22) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_22) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_23 : List Nat := [960, 960, 824, 1012, 1004, 988, 955, 891, 767, 511]
-def reject_A02404_3_23 : NoEmbed (rowGraph rows_A02404_3_23) Order10Common.target := by
+theorem reject_A02404_3_23 : NoEmbed (rowGraph rows_A02404_3_23) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_23) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_24 : List Nat := [898, 961, 824, 1012, 1004, 988, 954, 891, 767, 511]
-def reject_A02404_3_24 : NoEmbed (rowGraph rows_A02404_3_24) Order10Common.target := by
+theorem reject_A02404_3_24 : NoEmbed (rowGraph rows_A02404_3_24) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_24) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_25 : List Nat := [962, 961, 816, 1008, 1004, 988, 955, 891, 767, 511]
-def reject_A02404_3_25 : NoEmbed (rowGraph rows_A02404_3_25) Order10Common.target := by
+theorem reject_A02404_3_25 : NoEmbed (rowGraph rows_A02404_3_25) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_25) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_26 : List Nat := [770, 961, 760, 1012, 1004, 988, 958, 894, 763, 511]
-def reject_A02404_3_26 : NoEmbed (rowGraph rows_A02404_3_26) Order10Common.target := by
+theorem reject_A02404_3_26 : NoEmbed (rowGraph rows_A02404_3_26) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_26) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_27 : List Nat := [898, 833, 760, 1012, 1004, 988, 958, 893, 763, 511]
-def reject_A02404_3_27 : NoEmbed (rowGraph rows_A02404_3_27) Order10Common.target := by
+theorem reject_A02404_3_27 : NoEmbed (rowGraph rows_A02404_3_27) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_27) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_28 : List Nat := [898, 961, 632, 1012, 1004, 988, 958, 891, 763, 511]
-def reject_A02404_3_28 : NoEmbed (rowGraph rows_A02404_3_28) Order10Common.target := by
+theorem reject_A02404_3_28 : NoEmbed (rowGraph rows_A02404_3_28) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_28) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_29 : List Nat := [962, 961, 568, 1012, 1004, 988, 955, 891, 763, 511]
-def reject_A02404_3_29 : NoEmbed (rowGraph rows_A02404_3_29) Order10Common.target := by
+theorem reject_A02404_3_29 : NoEmbed (rowGraph rows_A02404_3_29) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_29) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_30 : List Nat := [962, 961, 992, 992, 992, 988, 959, 895, 767, 511]
-def reject_A02404_3_30 : NoEmbed (rowGraph rows_A02404_3_30) Order10Common.target := by
+theorem reject_A02404_3_30 : NoEmbed (rowGraph rows_A02404_3_30) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_30) Order10Common.target 5 1
     Order10Common.bound5 (s := {5,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_31 : List Nat := [962, 961, 824, 996, 996, 988, 955, 891, 767, 511]
-def reject_A02404_3_31 : NoEmbed (rowGraph rows_A02404_3_31) Order10Common.target := by
+theorem reject_A02404_3_31 : NoEmbed (rowGraph rows_A02404_3_31) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_31) Order10Common.target 5 1
     Order10Common.bound5 (s := {5,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_32 : List Nat := [962, 961, 992, 976, 1000, 980, 959, 895, 767, 511]
-def reject_A02404_3_32 : NoEmbed (rowGraph rows_A02404_3_32) Order10Common.target := by
+theorem reject_A02404_3_32 : NoEmbed (rowGraph rows_A02404_3_32) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_32) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_33 : List Nat := [962, 961, 992, 944, 1000, 988, 951, 895, 767, 511]
-def reject_A02404_3_33 : NoEmbed (rowGraph rows_A02404_3_33) Order10Common.target := by
+theorem reject_A02404_3_33 : NoEmbed (rowGraph rows_A02404_3_33) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_33) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_34 : List Nat := [960, 960, 952, 948, 1004, 988, 947, 895, 767, 511]
-def reject_A02404_3_34 : NoEmbed (rowGraph rows_A02404_3_34) Order10Common.target := by
+theorem reject_A02404_3_34 : NoEmbed (rowGraph rows_A02404_3_34) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_34) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_35 : List Nat := [898, 961, 952, 948, 1004, 988, 946, 895, 767, 511]
-def reject_A02404_3_35 : NoEmbed (rowGraph rows_A02404_3_35) Order10Common.target := by
+theorem reject_A02404_3_35 : NoEmbed (rowGraph rows_A02404_3_35) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_35) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_36 : List Nat := [962, 961, 944, 944, 1004, 988, 947, 895, 767, 511]
-def reject_A02404_3_36 : NoEmbed (rowGraph rows_A02404_3_36) Order10Common.target := by
+theorem reject_A02404_3_36 : NoEmbed (rowGraph rows_A02404_3_36) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_36) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_37 : List Nat := [962, 961, 824, 948, 1004, 988, 947, 891, 767, 511]
-def reject_A02404_3_37 : NoEmbed (rowGraph rows_A02404_3_37) Order10Common.target := by
+theorem reject_A02404_3_37 : NoEmbed (rowGraph rows_A02404_3_37) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_37) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_38 : List Nat := [960, 960, 952, 884, 1004, 988, 955, 887, 767, 511]
-def reject_A02404_3_38 : NoEmbed (rowGraph rows_A02404_3_38) Order10Common.target := by
+theorem reject_A02404_3_38 : NoEmbed (rowGraph rows_A02404_3_38) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_38) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_39 : List Nat := [898, 961, 952, 884, 1004, 988, 954, 887, 767, 511]
-def reject_A02404_3_39 : NoEmbed (rowGraph rows_A02404_3_39) Order10Common.target := by
+theorem reject_A02404_3_39 : NoEmbed (rowGraph rows_A02404_3_39) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_39) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_40 : List Nat := [962, 961, 944, 880, 1004, 988, 955, 887, 767, 511]
-def reject_A02404_3_40 : NoEmbed (rowGraph rows_A02404_3_40) Order10Common.target := by
+theorem reject_A02404_3_40 : NoEmbed (rowGraph rows_A02404_3_40) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_40) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,5,6,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_41 : List Nat := [898, 961, 888, 884, 1004, 988, 958, 883, 767, 511]
-def reject_A02404_3_41 : NoEmbed (rowGraph rows_A02404_3_41) Order10Common.target := by
+theorem reject_A02404_3_41 : NoEmbed (rowGraph rows_A02404_3_41) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_41) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_42 : List Nat := [898, 961, 888, 756, 1004, 988, 958, 891, 759, 511]
-def reject_A02404_3_42 : NoEmbed (rowGraph rows_A02404_3_42) Order10Common.target := by
+theorem reject_A02404_3_42 : NoEmbed (rowGraph rows_A02404_3_42) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_42) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_43 : List Nat := [962, 961, 824, 756, 1004, 988, 955, 891, 759, 511]
-def reject_A02404_3_43 : NoEmbed (rowGraph rows_A02404_3_43) Order10Common.target := by
+theorem reject_A02404_3_43 : NoEmbed (rowGraph rows_A02404_3_43) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_43) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,5,6,7,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_44 : List Nat := [960, 960, 1008, 1008, 972, 972, 959, 895, 767, 511]
-def reject_A02404_3_44 : NoEmbed (rowGraph rows_A02404_3_44) Order10Common.target := by
+theorem reject_A02404_3_44 : NoEmbed (rowGraph rows_A02404_3_44) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_44) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_45 : List Nat := [898, 961, 1008, 1008, 972, 972, 958, 895, 767, 511]
-def reject_A02404_3_45 : NoEmbed (rowGraph rows_A02404_3_45) Order10Common.target := by
+theorem reject_A02404_3_45 : NoEmbed (rowGraph rows_A02404_3_45) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_45) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_46 : List Nat := [962, 961, 944, 1008, 972, 972, 955, 895, 767, 511]
-def reject_A02404_3_46 : NoEmbed (rowGraph rows_A02404_3_46) Order10Common.target := by
+theorem reject_A02404_3_46 : NoEmbed (rowGraph rows_A02404_3_46) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_46) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_47 : List Nat := [962, 961, 952, 948, 972, 972, 947, 895, 767, 511]
-def reject_A02404_3_47 : NoEmbed (rowGraph rows_A02404_3_47) Order10Common.target := by
+theorem reject_A02404_3_47 : NoEmbed (rowGraph rows_A02404_3_47) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_47) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_48 : List Nat := [962, 961, 952, 884, 972, 972, 955, 887, 767, 511]
-def reject_A02404_3_48 : NoEmbed (rowGraph rows_A02404_3_48) Order10Common.target := by
+theorem reject_A02404_3_48 : NoEmbed (rowGraph rows_A02404_3_48) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_48) Order10Common.target 4 3
     Order10Common.bound4 (s := {6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_49 : List Nat := [960, 960, 1008, 1008, 940, 988, 943, 895, 767, 511]
-def reject_A02404_3_49 : NoEmbed (rowGraph rows_A02404_3_49) Order10Common.target := by
+theorem reject_A02404_3_49 : NoEmbed (rowGraph rows_A02404_3_49) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_49) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_50 : List Nat := [898, 961, 1008, 1008, 940, 988, 942, 895, 767, 511]
-def reject_A02404_3_50 : NoEmbed (rowGraph rows_A02404_3_50) Order10Common.target := by
+theorem reject_A02404_3_50 : NoEmbed (rowGraph rows_A02404_3_50) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_50) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_51 : List Nat := [962, 961, 944, 1008, 940, 988, 939, 895, 767, 511]
-def reject_A02404_3_51 : NoEmbed (rowGraph rows_A02404_3_51) Order10Common.target := by
+theorem reject_A02404_3_51 : NoEmbed (rowGraph rows_A02404_3_51) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_51) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_52 : List Nat := [962, 961, 952, 948, 940, 988, 931, 895, 767, 511]
-def reject_A02404_3_52 : NoEmbed (rowGraph rows_A02404_3_52) Order10Common.target := by
+theorem reject_A02404_3_52 : NoEmbed (rowGraph rows_A02404_3_52) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_52) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_53 : List Nat := [898, 961, 1008, 1008, 876, 988, 958, 879, 767, 511]
-def reject_A02404_3_53 : NoEmbed (rowGraph rows_A02404_3_53) Order10Common.target := by
+theorem reject_A02404_3_53 : NoEmbed (rowGraph rows_A02404_3_53) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_53) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,5,6,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_54 : List Nat := [962, 961, 944, 1008, 876, 988, 955, 879, 767, 511]
-def reject_A02404_3_54 : NoEmbed (rowGraph rows_A02404_3_54) Order10Common.target := by
+theorem reject_A02404_3_54 : NoEmbed (rowGraph rows_A02404_3_54) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_54) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,5,6,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_55 : List Nat := [962, 961, 952, 948, 876, 988, 947, 879, 767, 511]
-def reject_A02404_3_55 : NoEmbed (rowGraph rows_A02404_3_55) Order10Common.target := by
+theorem reject_A02404_3_55 : NoEmbed (rowGraph rows_A02404_3_55) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_55) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_57 : List Nat := [962, 961, 992, 1008, 1000, 924, 927, 895, 767, 511]
-def reject_A02404_3_57 : NoEmbed (rowGraph rows_A02404_3_57) Order10Common.target := by
+theorem reject_A02404_3_57 : NoEmbed (rowGraph rows_A02404_3_57) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_57) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_58 : List Nat := [896, 960, 1016, 1012, 1004, 988, 830, 831, 767, 511]
-def reject_A02404_3_58 : NoEmbed (rowGraph rows_A02404_3_58) Order10Common.target := by
+theorem reject_A02404_3_58 : NoEmbed (rowGraph rows_A02404_3_58) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_58) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_59 : List Nat := [770, 961, 1016, 1012, 1004, 988, 830, 830, 767, 511]
-def reject_A02404_3_59 : NoEmbed (rowGraph rows_A02404_3_59) Order10Common.target := by
+theorem reject_A02404_3_59 : NoEmbed (rowGraph rows_A02404_3_59) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_59) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_60 : List Nat := [898, 897, 1016, 1012, 1004, 988, 828, 831, 767, 511]
-def reject_A02404_3_60 : NoEmbed (rowGraph rows_A02404_3_60) Order10Common.target := by
+theorem reject_A02404_3_60 : NoEmbed (rowGraph rows_A02404_3_60) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_60) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_61 : List Nat := [898, 833, 1016, 1012, 1004, 988, 830, 829, 767, 511]
-def reject_A02404_3_61 : NoEmbed (rowGraph rows_A02404_3_61) Order10Common.target := by
+theorem reject_A02404_3_61 : NoEmbed (rowGraph rows_A02404_3_61) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_61) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_62 : List Nat := [960, 960, 1008, 1008, 1004, 988, 831, 831, 767, 511]
-def reject_A02404_3_62 : NoEmbed (rowGraph rows_A02404_3_62) Order10Common.target := by
+theorem reject_A02404_3_62 : NoEmbed (rowGraph rows_A02404_3_62) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_62) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_63 : List Nat := [898, 961, 1008, 1008, 1004, 988, 830, 831, 767, 511]
-def reject_A02404_3_63 : NoEmbed (rowGraph rows_A02404_3_63) Order10Common.target := by
+theorem reject_A02404_3_63 : NoEmbed (rowGraph rows_A02404_3_63) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_63) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_64 : List Nat := [962, 961, 992, 1008, 1000, 988, 831, 831, 767, 511]
-def reject_A02404_3_64 : NoEmbed (rowGraph rows_A02404_3_64) Order10Common.target := by
+theorem reject_A02404_3_64 : NoEmbed (rowGraph rows_A02404_3_64) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_64) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_65 : List Nat := [960, 960, 952, 1012, 1004, 988, 827, 831, 767, 511]
-def reject_A02404_3_65 : NoEmbed (rowGraph rows_A02404_3_65) Order10Common.target := by
+theorem reject_A02404_3_65 : NoEmbed (rowGraph rows_A02404_3_65) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_65) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_66 : List Nat := [898, 961, 952, 1012, 1004, 988, 826, 831, 767, 511]
-def reject_A02404_3_66 : NoEmbed (rowGraph rows_A02404_3_66) Order10Common.target := by
+theorem reject_A02404_3_66 : NoEmbed (rowGraph rows_A02404_3_66) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_66) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_67 : List Nat := [962, 961, 944, 1008, 1004, 988, 827, 831, 767, 511]
-def reject_A02404_3_67 : NoEmbed (rowGraph rows_A02404_3_67) Order10Common.target := by
+theorem reject_A02404_3_67 : NoEmbed (rowGraph rows_A02404_3_67) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_67) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_68 : List Nat := [898, 961, 888, 1012, 1004, 988, 830, 827, 767, 511]
-def reject_A02404_3_68 : NoEmbed (rowGraph rows_A02404_3_68) Order10Common.target := by
+theorem reject_A02404_3_68 : NoEmbed (rowGraph rows_A02404_3_68) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_68) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_69 : List Nat := [962, 961, 824, 1012, 1004, 988, 827, 827, 767, 511]
-def reject_A02404_3_69 : NoEmbed (rowGraph rows_A02404_3_69) Order10Common.target := by
+theorem reject_A02404_3_69 : NoEmbed (rowGraph rows_A02404_3_69) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_69) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_70 : List Nat := [962, 961, 952, 948, 1004, 988, 819, 831, 767, 511]
-def reject_A02404_3_70 : NoEmbed (rowGraph rows_A02404_3_70) Order10Common.target := by
+theorem reject_A02404_3_70 : NoEmbed (rowGraph rows_A02404_3_70) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_70) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_71 : List Nat := [962, 961, 952, 884, 1004, 988, 827, 823, 767, 511]
-def reject_A02404_3_71 : NoEmbed (rowGraph rows_A02404_3_71) Order10Common.target := by
+theorem reject_A02404_3_71 : NoEmbed (rowGraph rows_A02404_3_71) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_71) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_73 : List Nat := [962, 961, 1008, 1008, 940, 988, 815, 831, 767, 511]
-def reject_A02404_3_73 : NoEmbed (rowGraph rows_A02404_3_73) Order10Common.target := by
+theorem reject_A02404_3_73 : NoEmbed (rowGraph rows_A02404_3_73) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_73) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_74 : List Nat := [770, 961, 1016, 1012, 1004, 988, 702, 894, 703, 511]
-def reject_A02404_3_74 : NoEmbed (rowGraph rows_A02404_3_74) Order10Common.target := by
+theorem reject_A02404_3_74 : NoEmbed (rowGraph rows_A02404_3_74) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_74) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_75 : List Nat := [898, 833, 1016, 1012, 1004, 988, 702, 893, 703, 511]
-def reject_A02404_3_75 : NoEmbed (rowGraph rows_A02404_3_75) Order10Common.target := by
+theorem reject_A02404_3_75 : NoEmbed (rowGraph rows_A02404_3_75) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_75) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_76 : List Nat := [898, 961, 888, 1012, 1004, 988, 702, 891, 703, 511]
-def reject_A02404_3_76 : NoEmbed (rowGraph rows_A02404_3_76) Order10Common.target := by
+theorem reject_A02404_3_76 : NoEmbed (rowGraph rows_A02404_3_76) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_76) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_77 : List Nat := [962, 961, 824, 1012, 1004, 988, 699, 891, 703, 511]
-def reject_A02404_3_77 : NoEmbed (rowGraph rows_A02404_3_77) Order10Common.target := by
+theorem reject_A02404_3_77 : NoEmbed (rowGraph rows_A02404_3_77) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_77) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,7,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_78 : List Nat := [962, 961, 952, 884, 1004, 988, 699, 887, 703, 511]
-def reject_A02404_3_78 : NoEmbed (rowGraph rows_A02404_3_78) Order10Common.target := by
+theorem reject_A02404_3_78 : NoEmbed (rowGraph rows_A02404_3_78) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_78) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_79 : List Nat := [960, 960, 1016, 1012, 1004, 988, 575, 831, 703, 511]
-def reject_A02404_3_79 : NoEmbed (rowGraph rows_A02404_3_79) Order10Common.target := by
+theorem reject_A02404_3_79 : NoEmbed (rowGraph rows_A02404_3_79) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_79) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_80 : List Nat := [898, 961, 1016, 1012, 1004, 988, 574, 831, 703, 511]
-def reject_A02404_3_80 : NoEmbed (rowGraph rows_A02404_3_80) Order10Common.target := by
+theorem reject_A02404_3_80 : NoEmbed (rowGraph rows_A02404_3_80) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_80) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_81 : List Nat := [450, 961, 1016, 1012, 1004, 988, 575, 831, 703, 510]
-def reject_A02404_3_81 : NoEmbed (rowGraph rows_A02404_3_81) Order10Common.target := by
+theorem reject_A02404_3_81 : NoEmbed (rowGraph rows_A02404_3_81) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_81) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_82 : List Nat := [962, 961, 1008, 1008, 1004, 988, 575, 831, 703, 511]
-def reject_A02404_3_82 : NoEmbed (rowGraph rows_A02404_3_82) Order10Common.target := by
+theorem reject_A02404_3_82 : NoEmbed (rowGraph rows_A02404_3_82) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_82) Order10Common.target 5 1
     Order10Common.bound5 (s := {4,5,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_83 : List Nat := [962, 961, 952, 1012, 1004, 988, 571, 831, 703, 511]
-def reject_A02404_3_83 : NoEmbed (rowGraph rows_A02404_3_83) Order10Common.target := by
+theorem reject_A02404_3_83 : NoEmbed (rowGraph rows_A02404_3_83) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_83) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_84 : List Nat := [962, 961, 504, 1012, 1004, 988, 575, 831, 703, 507]
-def reject_A02404_3_84 : NoEmbed (rowGraph rows_A02404_3_84) Order10Common.target := by
+theorem reject_A02404_3_84 : NoEmbed (rowGraph rows_A02404_3_84) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_84) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,7,8}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_85 : List Nat := [962, 961, 1016, 1012, 1004, 988, 63, 831, 703, 447]
-def reject_A02404_3_85 : NoEmbed (rowGraph rows_A02404_3_85) Order10Common.target := by
+theorem reject_A02404_3_85 : NoEmbed (rowGraph rows_A02404_3_85) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_85) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_86 : List Nat := [896, 960, 1016, 1012, 1004, 988, 958, 639, 639, 511]
-def reject_A02404_3_86 : NoEmbed (rowGraph rows_A02404_3_86) Order10Common.target := by
+theorem reject_A02404_3_86 : NoEmbed (rowGraph rows_A02404_3_86) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_86) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_87 : List Nat := [898, 897, 1016, 1012, 1004, 988, 956, 639, 639, 511]
-def reject_A02404_3_87 : NoEmbed (rowGraph rows_A02404_3_87) Order10Common.target := by
+theorem reject_A02404_3_87 : NoEmbed (rowGraph rows_A02404_3_87) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_87) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_88 : List Nat := [898, 961, 1008, 1008, 1004, 988, 958, 639, 639, 511]
-def reject_A02404_3_88 : NoEmbed (rowGraph rows_A02404_3_88) Order10Common.target := by
+theorem reject_A02404_3_88 : NoEmbed (rowGraph rows_A02404_3_88) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_88) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,4,5,6,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_89 : List Nat := [960, 960, 952, 1012, 1004, 988, 955, 639, 639, 511]
-def reject_A02404_3_89 : NoEmbed (rowGraph rows_A02404_3_89) Order10Common.target := by
+theorem reject_A02404_3_89 : NoEmbed (rowGraph rows_A02404_3_89) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_89) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_90 : List Nat := [898, 961, 952, 1012, 1004, 988, 954, 639, 639, 511]
-def reject_A02404_3_90 : NoEmbed (rowGraph rows_A02404_3_90) Order10Common.target := by
+theorem reject_A02404_3_90 : NoEmbed (rowGraph rows_A02404_3_90) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_90) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_91 : List Nat := [962, 961, 944, 1008, 1004, 988, 955, 639, 639, 511]
-def reject_A02404_3_91 : NoEmbed (rowGraph rows_A02404_3_91) Order10Common.target := by
+theorem reject_A02404_3_91 : NoEmbed (rowGraph rows_A02404_3_91) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_91) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_92 : List Nat := [898, 961, 888, 1012, 1004, 988, 958, 635, 639, 511]
-def reject_A02404_3_92 : NoEmbed (rowGraph rows_A02404_3_92) Order10Common.target := by
+theorem reject_A02404_3_92 : NoEmbed (rowGraph rows_A02404_3_92) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_92) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_93 : List Nat := [962, 961, 952, 948, 1004, 988, 947, 639, 639, 511]
-def reject_A02404_3_93 : NoEmbed (rowGraph rows_A02404_3_93) Order10Common.target := by
+theorem reject_A02404_3_93 : NoEmbed (rowGraph rows_A02404_3_93) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_93) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_95 : List Nat := [898, 961, 1016, 1012, 1004, 988, 830, 575, 639, 511]
-def reject_A02404_3_95 : NoEmbed (rowGraph rows_A02404_3_95) Order10Common.target := by
+theorem reject_A02404_3_95 : NoEmbed (rowGraph rows_A02404_3_95) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_95) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_96 : List Nat := [962, 961, 952, 1012, 1004, 988, 827, 575, 639, 511]
-def reject_A02404_3_96 : NoEmbed (rowGraph rows_A02404_3_96) Order10Common.target := by
+theorem reject_A02404_3_96 : NoEmbed (rowGraph rows_A02404_3_96) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_96) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_97 : List Nat := [962, 961, 1016, 1012, 1004, 988, 575, 575, 575, 511]
-def reject_A02404_3_97 : NoEmbed (rowGraph rows_A02404_3_97) Order10Common.target := by
+theorem reject_A02404_3_97 : NoEmbed (rowGraph rows_A02404_3_97) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_97) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,9}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_98 : List Nat := [962, 961, 1016, 1012, 1004, 988, 575, 319, 703, 383]
-def reject_A02404_3_98 : NoEmbed (rowGraph rows_A02404_3_98) Order10Common.target := by
+theorem reject_A02404_3_98 : NoEmbed (rowGraph rows_A02404_3_98) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_98) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,8}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_99 : List Nat := [770, 961, 1016, 1012, 1004, 988, 958, 894, 255, 255]
-def reject_A02404_3_99 : NoEmbed (rowGraph rows_A02404_3_99) Order10Common.target := by
+theorem reject_A02404_3_99 : NoEmbed (rowGraph rows_A02404_3_99) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_99) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_100 : List Nat := [898, 833, 1016, 1012, 1004, 988, 958, 893, 255, 255]
-def reject_A02404_3_100 : NoEmbed (rowGraph rows_A02404_3_100) Order10Common.target := by
+theorem reject_A02404_3_100 : NoEmbed (rowGraph rows_A02404_3_100) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_100) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_101 : List Nat := [898, 961, 888, 1012, 1004, 988, 958, 891, 255, 255]
-def reject_A02404_3_101 : NoEmbed (rowGraph rows_A02404_3_101) Order10Common.target := by
+theorem reject_A02404_3_101 : NoEmbed (rowGraph rows_A02404_3_101) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_101) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_102 : List Nat := [962, 961, 824, 1012, 1004, 988, 955, 891, 255, 255]
-def reject_A02404_3_102 : NoEmbed (rowGraph rows_A02404_3_102) Order10Common.target := by
+theorem reject_A02404_3_102 : NoEmbed (rowGraph rows_A02404_3_102) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_102) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_104 : List Nat := [960, 960, 1016, 1012, 1004, 988, 831, 831, 255, 255]
-def reject_A02404_3_104 : NoEmbed (rowGraph rows_A02404_3_104) Order10Common.target := by
+theorem reject_A02404_3_104 : NoEmbed (rowGraph rows_A02404_3_104) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_104) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_105 : List Nat := [898, 961, 1016, 1012, 1004, 988, 830, 831, 255, 255]
-def reject_A02404_3_105 : NoEmbed (rowGraph rows_A02404_3_105) Order10Common.target := by
+theorem reject_A02404_3_105 : NoEmbed (rowGraph rows_A02404_3_105) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_105) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,6}) (by decide +kernel) (by decide +kernel)
 def rows_A02404_3_107 : List Nat := [962, 961, 952, 1012, 1004, 988, 827, 831, 255, 255]
-def reject_A02404_3_107 : NoEmbed (rowGraph rows_A02404_3_107) Order10Common.target := by
+theorem reject_A02404_3_107 : NoEmbed (rowGraph rows_A02404_3_107) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A02404_3_107) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,3,4,5,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_0_0 : List Nat := [966, 965, 963, 1008, 1000, 984, 959, 895, 767, 511]
-def reject_A03304_0_0 : NoEmbed (rowGraph rows_A03304_0_0) Order10Common.target := by
+theorem reject_A03304_0_0 : NoEmbed (rowGraph rows_A03304_0_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_0_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_1_0 : List Nat := [964, 964, 963, 1008, 1000, 984, 959, 895, 767, 511]
-def reject_A03304_1_0 : NoEmbed (rowGraph rows_A03304_1_0) Order10Common.target := by
+theorem reject_A03304_1_0 : NoEmbed (rowGraph rows_A03304_1_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_1_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_1_1 : List Nat := [902, 965, 963, 1008, 1000, 984, 958, 895, 767, 511]
-def reject_A03304_1_1 : NoEmbed (rowGraph rows_A03304_1_1) Order10Common.target := by
+theorem reject_A03304_1_1 : NoEmbed (rowGraph rows_A03304_1_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_1_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_1_2 : List Nat := [966, 965, 963, 992, 992, 984, 959, 895, 767, 511]
-def reject_A03304_1_2 : NoEmbed (rowGraph rows_A03304_1_2) Order10Common.target := by
+theorem reject_A03304_1_2 : NoEmbed (rowGraph rows_A03304_1_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_1_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_1_3 : List Nat := [966, 965, 963, 944, 1000, 984, 951, 895, 767, 511]
-def reject_A03304_1_3 : NoEmbed (rowGraph rows_A03304_1_3) Order10Common.target := by
+theorem reject_A03304_1_3 : NoEmbed (rowGraph rows_A03304_1_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_1_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_1_4 : List Nat := [966, 965, 963, 1008, 1000, 984, 831, 831, 767, 511]
-def reject_A03304_1_4 : NoEmbed (rowGraph rows_A03304_1_4) Order10Common.target := by
+theorem reject_A03304_1_4 : NoEmbed (rowGraph rows_A03304_1_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_1_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_0 : List Nat := [960, 964, 962, 1008, 1000, 984, 959, 895, 767, 511]
-def reject_A03304_2_0 : NoEmbed (rowGraph rows_A03304_2_0) Order10Common.target := by
+theorem reject_A03304_2_0 : NoEmbed (rowGraph rows_A03304_2_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_1 : List Nat := [900, 964, 963, 1008, 1000, 984, 958, 895, 767, 511]
-def reject_A03304_2_1 : NoEmbed (rowGraph rows_A03304_2_1) Order10Common.target := by
+theorem reject_A03304_2_1 : NoEmbed (rowGraph rows_A03304_2_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_2 : List Nat := [774, 965, 963, 1008, 1000, 984, 958, 894, 767, 511]
-def reject_A03304_2_2 : NoEmbed (rowGraph rows_A03304_2_2) Order10Common.target := by
+theorem reject_A03304_2_2 : NoEmbed (rowGraph rows_A03304_2_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_3 : List Nat := [902, 901, 963, 1008, 1000, 984, 956, 895, 767, 511]
-def reject_A03304_2_3 : NoEmbed (rowGraph rows_A03304_2_3) Order10Common.target := by
+theorem reject_A03304_2_3 : NoEmbed (rowGraph rows_A03304_2_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_4 : List Nat := [902, 837, 963, 1008, 1000, 984, 958, 893, 767, 511]
-def reject_A03304_2_4 : NoEmbed (rowGraph rows_A03304_2_4) Order10Common.target := by
+theorem reject_A03304_2_4 : NoEmbed (rowGraph rows_A03304_2_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_5 : List Nat := [964, 964, 899, 1008, 1000, 984, 955, 895, 767, 511]
-def reject_A03304_2_5 : NoEmbed (rowGraph rows_A03304_2_5) Order10Common.target := by
+theorem reject_A03304_2_5 : NoEmbed (rowGraph rows_A03304_2_5) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_5) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_6 : List Nat := [964, 964, 963, 992, 992, 984, 959, 895, 767, 511]
-def reject_A03304_2_6 : NoEmbed (rowGraph rows_A03304_2_6) Order10Common.target := by
+theorem reject_A03304_2_6 : NoEmbed (rowGraph rows_A03304_2_6) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_6) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_7 : List Nat := [902, 965, 963, 992, 992, 984, 958, 895, 767, 511]
-def reject_A03304_2_7 : NoEmbed (rowGraph rows_A03304_2_7) Order10Common.target := by
+theorem reject_A03304_2_7 : NoEmbed (rowGraph rows_A03304_2_7) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_7) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_8 : List Nat := [966, 965, 963, 960, 992, 976, 959, 895, 767, 511]
-def reject_A03304_2_8 : NoEmbed (rowGraph rows_A03304_2_8) Order10Common.target := by
+theorem reject_A03304_2_8 : NoEmbed (rowGraph rows_A03304_2_8) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_8) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_9 : List Nat := [964, 964, 963, 944, 1000, 984, 951, 895, 767, 511]
-def reject_A03304_2_9 : NoEmbed (rowGraph rows_A03304_2_9) Order10Common.target := by
+theorem reject_A03304_2_9 : NoEmbed (rowGraph rows_A03304_2_9) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_9) Order10Common.target 5 1
     Order10Common.bound5 (s := {2,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_10 : List Nat := [902, 965, 963, 944, 1000, 984, 950, 895, 767, 511]
-def reject_A03304_2_10 : NoEmbed (rowGraph rows_A03304_2_10) Order10Common.target := by
+theorem reject_A03304_2_10 : NoEmbed (rowGraph rows_A03304_2_10) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_10) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_11 : List Nat := [966, 965, 963, 928, 992, 984, 951, 895, 767, 511]
-def reject_A03304_2_11 : NoEmbed (rowGraph rows_A03304_2_11) Order10Common.target := by
+theorem reject_A03304_2_11 : NoEmbed (rowGraph rows_A03304_2_11) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_11) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_12 : List Nat := [902, 965, 963, 880, 1000, 984, 958, 887, 767, 511]
-def reject_A03304_2_12 : NoEmbed (rowGraph rows_A03304_2_12) Order10Common.target := by
+theorem reject_A03304_2_12 : NoEmbed (rowGraph rows_A03304_2_12) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_12) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_13 : List Nat := [966, 965, 963, 816, 1000, 984, 951, 887, 767, 511]
-def reject_A03304_2_13 : NoEmbed (rowGraph rows_A03304_2_13) Order10Common.target := by
+theorem reject_A03304_2_13 : NoEmbed (rowGraph rows_A03304_2_13) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_13) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_14 : List Nat := [966, 965, 963, 944, 936, 984, 935, 895, 767, 511]
-def reject_A03304_2_14 : NoEmbed (rowGraph rows_A03304_2_14) Order10Common.target := by
+theorem reject_A03304_2_14 : NoEmbed (rowGraph rows_A03304_2_14) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_14) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_15 : List Nat := [966, 965, 963, 944, 872, 984, 951, 879, 767, 511]
-def reject_A03304_2_15 : NoEmbed (rowGraph rows_A03304_2_15) Order10Common.target := by
+theorem reject_A03304_2_15 : NoEmbed (rowGraph rows_A03304_2_15) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_15) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_16 : List Nat := [966, 965, 963, 992, 992, 920, 927, 895, 767, 511]
-def reject_A03304_2_16 : NoEmbed (rowGraph rows_A03304_2_16) Order10Common.target := by
+theorem reject_A03304_2_16 : NoEmbed (rowGraph rows_A03304_2_16) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_16) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_17 : List Nat := [964, 964, 963, 1008, 1000, 984, 831, 831, 767, 511]
-def reject_A03304_2_17 : NoEmbed (rowGraph rows_A03304_2_17) Order10Common.target := by
+theorem reject_A03304_2_17 : NoEmbed (rowGraph rows_A03304_2_17) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_17) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_18 : List Nat := [902, 965, 963, 1008, 1000, 984, 830, 831, 767, 511]
-def reject_A03304_2_18 : NoEmbed (rowGraph rows_A03304_2_18) Order10Common.target := by
+theorem reject_A03304_2_18 : NoEmbed (rowGraph rows_A03304_2_18) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_18) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_19 : List Nat := [966, 965, 963, 992, 992, 984, 831, 831, 767, 511]
-def reject_A03304_2_19 : NoEmbed (rowGraph rows_A03304_2_19) Order10Common.target := by
+theorem reject_A03304_2_19 : NoEmbed (rowGraph rows_A03304_2_19) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_19) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_20 : List Nat := [966, 965, 963, 944, 1000, 984, 823, 831, 767, 511]
-def reject_A03304_2_20 : NoEmbed (rowGraph rows_A03304_2_20) Order10Common.target := by
+theorem reject_A03304_2_20 : NoEmbed (rowGraph rows_A03304_2_20) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_20) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_22 : List Nat := [902, 965, 963, 1008, 1000, 984, 958, 639, 639, 511]
-def reject_A03304_2_22 : NoEmbed (rowGraph rows_A03304_2_22) Order10Common.target := by
+theorem reject_A03304_2_22 : NoEmbed (rowGraph rows_A03304_2_22) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_22) Order10Common.target 5 1
     Order10Common.bound5 (s := {3,4,5,6,9}) (by decide +kernel) (by decide +kernel)
 def rows_A03304_2_23 : List Nat := [966, 965, 963, 944, 1000, 984, 951, 639, 639, 511]
-def reject_A03304_2_23 : NoEmbed (rowGraph rows_A03304_2_23) Order10Common.target := by
+theorem reject_A03304_2_23 : NoEmbed (rowGraph rows_A03304_2_23) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A03304_2_23) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,6,9}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_0_0 : List Nat := [1006, 1005, 1003, 999, 960, 15, 927, 863, 735, 479]
-def reject_A04114_0_0 : NoEmbed (rowGraph rows_A04114_0_0) Order10Common.target := by
+theorem reject_A04114_0_0 : NoEmbed (rowGraph rows_A04114_0_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_0_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_1_0 : List Nat := [1004, 1004, 1003, 999, 960, 15, 927, 863, 735, 479]
-def reject_A04114_1_0 : NoEmbed (rowGraph rows_A04114_1_0) Order10Common.target := by
+theorem reject_A04114_1_0 : NoEmbed (rowGraph rows_A04114_1_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_1_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_1_1 : List Nat := [974, 1005, 1003, 999, 960, 14, 927, 863, 735, 479]
-def reject_A04114_1_1 : NoEmbed (rowGraph rows_A04114_1_1) Order10Common.target := by
+theorem reject_A04114_1_1 : NoEmbed (rowGraph rows_A04114_1_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_1_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_1_2 : List Nat := [942, 1005, 1003, 999, 960, 15, 926, 863, 735, 479]
-def reject_A04114_1_2 : NoEmbed (rowGraph rows_A04114_1_2) Order10Common.target := by
+theorem reject_A04114_1_2 : NoEmbed (rowGraph rows_A04114_1_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_1_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_1_3 : List Nat := [1006, 1005, 1003, 999, 896, 15, 911, 863, 735, 479]
-def reject_A04114_1_3 : NoEmbed (rowGraph rows_A04114_1_3) Order10Common.target := by
+theorem reject_A04114_1_3 : NoEmbed (rowGraph rows_A04114_1_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_1_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_1_4 : List Nat := [1006, 1005, 1003, 999, 960, 15, 799, 799, 735, 479]
-def reject_A04114_1_4 : NoEmbed (rowGraph rows_A04114_1_4) Order10Common.target := by
+theorem reject_A04114_1_4 : NoEmbed (rowGraph rows_A04114_1_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_1_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_0 : List Nat := [1000, 1004, 1002, 999, 960, 15, 927, 863, 735, 479]
-def reject_A04114_2_0 : NoEmbed (rowGraph rows_A04114_2_0) Order10Common.target := by
+theorem reject_A04114_2_0 : NoEmbed (rowGraph rows_A04114_2_0) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_0) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_1 : List Nat := [972, 1004, 1003, 999, 960, 14, 927, 863, 735, 479]
-def reject_A04114_2_1 : NoEmbed (rowGraph rows_A04114_2_1) Order10Common.target := by
+theorem reject_A04114_2_1 : NoEmbed (rowGraph rows_A04114_2_1) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_1) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_2 : List Nat := [940, 1004, 1003, 999, 960, 15, 926, 863, 735, 479]
-def reject_A04114_2_2 : NoEmbed (rowGraph rows_A04114_2_2) Order10Common.target := by
+theorem reject_A04114_2_2 : NoEmbed (rowGraph rows_A04114_2_2) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_2) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_3 : List Nat := [910, 1005, 1003, 999, 960, 14, 926, 863, 735, 479]
-def reject_A04114_2_3 : NoEmbed (rowGraph rows_A04114_2_3) Order10Common.target := by
+theorem reject_A04114_2_3 : NoEmbed (rowGraph rows_A04114_2_3) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_3) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_4 : List Nat := [814, 1005, 1003, 999, 960, 15, 926, 862, 735, 479]
-def reject_A04114_2_4 : NoEmbed (rowGraph rows_A04114_2_4) Order10Common.target := by
+theorem reject_A04114_2_4 : NoEmbed (rowGraph rows_A04114_2_4) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_4) Order10Common.target 5 1
     Order10Common.bound5 (s := {1,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_5 : List Nat := [974, 973, 1003, 999, 960, 12, 927, 863, 735, 479]
-def reject_A04114_2_5 : NoEmbed (rowGraph rows_A04114_2_5) Order10Common.target := by
+theorem reject_A04114_2_5 : NoEmbed (rowGraph rows_A04114_2_5) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_5) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_6 : List Nat := [974, 941, 1003, 999, 960, 14, 925, 863, 735, 479]
-def reject_A04114_2_6 : NoEmbed (rowGraph rows_A04114_2_6) Order10Common.target := by
+theorem reject_A04114_2_6 : NoEmbed (rowGraph rows_A04114_2_6) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_6) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_7 : List Nat := [942, 941, 1003, 999, 960, 15, 924, 863, 735, 479]
-def reject_A04114_2_7 : NoEmbed (rowGraph rows_A04114_2_7) Order10Common.target := by
+theorem reject_A04114_2_7 : NoEmbed (rowGraph rows_A04114_2_7) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_7) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_8 : List Nat := [942, 877, 1003, 999, 960, 15, 926, 861, 735, 479]
-def reject_A04114_2_8 : NoEmbed (rowGraph rows_A04114_2_8) Order10Common.target := by
+theorem reject_A04114_2_8 : NoEmbed (rowGraph rows_A04114_2_8) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_8) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,2,3,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_9 : List Nat := [1004, 1004, 995, 995, 960, 15, 927, 863, 735, 479]
-def reject_A04114_2_9 : NoEmbed (rowGraph rows_A04114_2_9) Order10Common.target := by
+theorem reject_A04114_2_9 : NoEmbed (rowGraph rows_A04114_2_9) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_9) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,6,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_10 : List Nat := [1004, 1004, 971, 999, 960, 11, 927, 863, 735, 479]
-def reject_A04114_2_10 : NoEmbed (rowGraph rows_A04114_2_10) Order10Common.target := by
+theorem reject_A04114_2_10 : NoEmbed (rowGraph rows_A04114_2_10) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_10) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_11 : List Nat := [1004, 1004, 939, 999, 960, 15, 923, 863, 735, 479]
-def reject_A04114_2_11 : NoEmbed (rowGraph rows_A04114_2_11) Order10Common.target := by
+theorem reject_A04114_2_11 : NoEmbed (rowGraph rows_A04114_2_11) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_11) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,3,7,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_12 : List Nat := [1004, 1004, 1003, 999, 896, 15, 911, 863, 735, 479]
-def reject_A04114_2_12 : NoEmbed (rowGraph rows_A04114_2_12) Order10Common.target := by
+theorem reject_A04114_2_12 : NoEmbed (rowGraph rows_A04114_2_12) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_12) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,2,3,6,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_13 : List Nat := [974, 1005, 1003, 999, 896, 14, 911, 863, 735, 479]
-def reject_A04114_2_13 : NoEmbed (rowGraph rows_A04114_2_13) Order10Common.target := by
+theorem reject_A04114_2_13 : NoEmbed (rowGraph rows_A04114_2_13) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_13) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_14 : List Nat := [942, 1005, 1003, 999, 896, 15, 910, 863, 735, 479]
-def reject_A04114_2_14 : NoEmbed (rowGraph rows_A04114_2_14) Order10Common.target := by
+theorem reject_A04114_2_14 : NoEmbed (rowGraph rows_A04114_2_14) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_14) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_15 : List Nat := [942, 1005, 1003, 999, 832, 15, 926, 847, 735, 479]
-def reject_A04114_2_15 : NoEmbed (rowGraph rows_A04114_2_15) Order10Common.target := by
+theorem reject_A04114_2_15 : NoEmbed (rowGraph rows_A04114_2_15) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_15) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_16 : List Nat := [1006, 1005, 1003, 999, 768, 15, 911, 847, 735, 479]
-def reject_A04114_2_16 : NoEmbed (rowGraph rows_A04114_2_16) Order10Common.target := by
+theorem reject_A04114_2_16 : NoEmbed (rowGraph rows_A04114_2_16) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_16) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_17 : List Nat := [1004, 1004, 1003, 999, 960, 15, 799, 799, 735, 479]
-def reject_A04114_2_17 : NoEmbed (rowGraph rows_A04114_2_17) Order10Common.target := by
+theorem reject_A04114_2_17 : NoEmbed (rowGraph rows_A04114_2_17) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_17) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,2,3,8,9}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_18 : List Nat := [974, 1005, 1003, 999, 960, 14, 799, 799, 735, 479]
-def reject_A04114_2_18 : NoEmbed (rowGraph rows_A04114_2_18) Order10Common.target := by
+theorem reject_A04114_2_18 : NoEmbed (rowGraph rows_A04114_2_18) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_18) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_19 : List Nat := [942, 1005, 1003, 999, 960, 15, 798, 799, 735, 479]
-def reject_A04114_2_19 : NoEmbed (rowGraph rows_A04114_2_19) Order10Common.target := by
+theorem reject_A04114_2_19 : NoEmbed (rowGraph rows_A04114_2_19) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_19) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_20 : List Nat := [1006, 1005, 1003, 999, 896, 15, 783, 799, 735, 479]
-def reject_A04114_2_20 : NoEmbed (rowGraph rows_A04114_2_20) Order10Common.target := by
+theorem reject_A04114_2_20 : NoEmbed (rowGraph rows_A04114_2_20) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_20) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_21 : List Nat := [1006, 1005, 1003, 999, 960, 15, 543, 799, 671, 479]
-def reject_A04114_2_21 : NoEmbed (rowGraph rows_A04114_2_21) Order10Common.target := by
+theorem reject_A04114_2_21 : NoEmbed (rowGraph rows_A04114_2_21) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_21) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,7}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_22 : List Nat := [942, 1005, 1003, 999, 960, 15, 926, 607, 607, 479]
-def reject_A04114_2_22 : NoEmbed (rowGraph rows_A04114_2_22) Order10Common.target := by
+theorem reject_A04114_2_22 : NoEmbed (rowGraph rows_A04114_2_22) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_22) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,9}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_23 : List Nat := [1006, 1005, 1003, 999, 896, 15, 911, 607, 607, 479]
-def reject_A04114_2_23 : NoEmbed (rowGraph rows_A04114_2_23) Order10Common.target := by
+theorem reject_A04114_2_23 : NoEmbed (rowGraph rows_A04114_2_23) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_23) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 def rows_A04114_2_24 : List Nat := [1006, 1005, 1003, 999, 960, 15, 799, 799, 223, 223]
-def reject_A04114_2_24 : NoEmbed (rowGraph rows_A04114_2_24) Order10Common.target := by
+theorem reject_A04114_2_24 : NoEmbed (rowGraph rows_A04114_2_24) Order10Common.target := by
   exact no_embedding_common (rowGraph rows_A04114_2_24) Order10Common.target 5 1
     Order10Common.bound5 (s := {0,1,2,3,6}) (by decide +kernel) (by decide +kernel)
 end Order10Leaves
@@ -8451,7 +8451,7 @@ instance : DecidableRel A02404_base.Adj := fun i j =>
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def A02404_baseEdges : Order10Orbit.A02404.baseEdges = A02404_base.edgeFinset := by
+theorem A02404_baseEdges : Order10Orbit.A02404.baseEdges = A02404_base.edgeFinset := by
   have h : ∀ i j : Fin 10, s(i,j) ∈ Order10Orbit.A02404.baseEdges ↔
       A02404_base.Adj i j := by decide +kernel
   apply Finset.ext
@@ -8462,7 +8462,7 @@ def A02404_baseEdges : Order10Orbit.A02404.baseEdges = A02404_base.edgeFinset :=
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def A02404_depth : Order10Orbit.A02404.baseEdges.card - 34 ≤ Order10Orbit.A02404.depth := by
+theorem A02404_depth : Order10Orbit.A02404.baseEdges.card - 34 ≤ Order10Orbit.A02404.depth := by
   decide +kernel
 
 def A03304_base : SimpleGraph (Fin 10) := flatCanonical cycle5 ![0,3,3,0,4]
@@ -8474,7 +8474,7 @@ instance : DecidableRel A03304_base.Adj := fun i j =>
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def A03304_baseEdges : Order10Orbit.A03304.baseEdges = A03304_base.edgeFinset := by
+theorem A03304_baseEdges : Order10Orbit.A03304.baseEdges = A03304_base.edgeFinset := by
   have h : ∀ i j : Fin 10, s(i,j) ∈ Order10Orbit.A03304.baseEdges ↔
       A03304_base.Adj i j := by decide +kernel
   apply Finset.ext
@@ -8485,7 +8485,7 @@ def A03304_baseEdges : Order10Orbit.A03304.baseEdges = A03304_base.edgeFinset :=
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def A03304_depth : Order10Orbit.A03304.baseEdges.card - 34 ≤ Order10Orbit.A03304.depth := by
+theorem A03304_depth : Order10Orbit.A03304.baseEdges.card - 34 ≤ Order10Orbit.A03304.depth := by
   decide +kernel
 
 def A04114_base : SimpleGraph (Fin 10) := flatCanonical cycle5 ![0,4,1,1,4]
@@ -8497,7 +8497,7 @@ instance : DecidableRel A04114_base.Adj := fun i j =>
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def A04114_baseEdges : Order10Orbit.A04114.baseEdges = A04114_base.edgeFinset := by
+theorem A04114_baseEdges : Order10Orbit.A04114.baseEdges = A04114_base.edgeFinset := by
   have h : ∀ i j : Fin 10, s(i,j) ∈ Order10Orbit.A04114.baseEdges ↔
       A04114_base.Adj i j := by decide +kernel
   apply Finset.ext
@@ -8508,7 +8508,7 @@ def A04114_baseEdges : Order10Orbit.A04114.baseEdges = A04114_base.edgeFinset :=
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def A04114_depth : Order10Orbit.A04114.baseEdges.card - 34 ≤ Order10Orbit.A04114.depth := by
+theorem A04114_depth : Order10Orbit.A04114.baseEdges.card - 34 ≤ Order10Orbit.A04114.depth := by
   decide +kernel
 
 end Problem14.H3
@@ -8584,7 +8584,7 @@ def balancedMask : ℕ := 447949375633375436985579173168254300782062122147026134
 
 set_option maxRecDepth 100000 in
 set_option maxHeartbeats 0 in
-def balancedMask_eq : siteHost balancedMask = balancedHost 19 := by
+theorem balancedMask_eq : siteHost balancedMask = balancedHost 19 := by
   have h : ∀ i j : Fin 19, (siteHost balancedMask).Adj i j ↔
       (balancedHost 19).Adj i j := by decide +kernel
   ext i j

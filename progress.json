@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T23:46:22.028174+00:00",
+  "updated_utc": "2026-11-27T23:56:51.346434+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 5,
   "agents_created": 20,
@@ -75,7 +75,7 @@
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
       "status": "exact_component_verified",
-      "note": "Order10 twoHoGhost triangle-free/mask/commonneighbor bounds and serialDFSassembly pass. Seven residualcases require fullnumericverification."
+      "note": "Counted order8 earlier; now closes low-density order11 with one21-vertex host, then middle-density11."
     },
     {
       "agent": "problem13",
@@ -87,7 +87,7 @@
       "agent": "problem14",
       "target": "Order10 exact bound assembly",
       "status": "active",
-      "note": "OEIS fullcandidate timedout and lease released; constructing exact order10 structuralbridge using verified allocation normalization."
+      "note": "Order10 full local proof passed;607-keyword warning-only amendment. Natural density reductions and exact low-density wrappers."
     },
     {
       "agent": "problem15",
@@ -105,7 +105,7 @@
       "agent": "problem17",
       "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
       "status": "graph_certificate_bridge_development",
-      "note": "Order10 literal-route coverage: firstclass passes, remainingtwo pending. Decoded permutations and graphtransport verified."
+      "note": "Order10 orbit passed; low12 five canonical obstructions passed20.08s. Continuing low11 orbit and middle12."
     },
     {
       "agent": "problem18",
@@ -143,17 +143,9 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "Complete order10 copied-target audit passed locally in265.78s; official exact audit46083556594 running. Natural order11/12 base-density reductions in development; no new count. Theta checker lease released after native evidence shared note61717.",
+  "root_current_target": "Order10 warning-only amendment published for unchanged exact checker rerun. Count5. Low11 single-host certificate and low12 one-edge-clique canonical obstructions progressing.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [
-    {
-      "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
-      "status": "in_progress",
-      "run": 46083556594,
-      "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
-      "candidate_sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b"
-    }
-  ],
+  "official_checks_active": [],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",

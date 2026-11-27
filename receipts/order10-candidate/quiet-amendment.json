@@ -1,0 +1,4266 @@
+{
+  "status": "607keyword-only warning amendment; full official recheck required",
+  "source": "Order10QuietSubmission.lean",
+  "sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+  "bytes": 496751,
+  "original_sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b",
+  "edit_count": 607,
+  "edits": [
+    {
+      "warning_line": 328,
+      "declaration_line": 330,
+      "name": "allocationCheck10",
+      "old": "def allocationCheck10 : AllocationCheck 10 34 (capacities 0) (allocationLists 0) := by",
+      "new": "theorem allocationCheck10 : AllocationCheck 10 34 (capacities 0) (allocationLists 0) := by"
+    },
+    {
+      "warning_line": 1181,
+      "declaration_line": 1183,
+      "name": "allGeneratorsBlock0",
+      "old": "def allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 56 8 0 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 56 8 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1184,
+      "declaration_line": 1186,
+      "name": "allGeneratorsBlock1",
+      "old": "def allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 56 8 1 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 56 8 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1187,
+      "declaration_line": 1189,
+      "name": "allGeneratorsBlock2",
+      "old": "def allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 56 8 2 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 56 8 2 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1190,
+      "declaration_line": 1192,
+      "name": "allGeneratorsBlock3",
+      "old": "def allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 56 8 3 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 56 8 3 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1193,
+      "declaration_line": 1195,
+      "name": "allGeneratorsBlock4",
+      "old": "def allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 56 8 4 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 56 8 4 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1196,
+      "declaration_line": 1198,
+      "name": "allGeneratorsBlock5",
+      "old": "def allGeneratorsBlock5 : CheckedBlocks.block (generatorChecker) 56 8 5 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock5 : CheckedBlocks.block (generatorChecker) 56 8 5 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1199,
+      "declaration_line": 1201,
+      "name": "allGeneratorsBlock6",
+      "old": "def allGeneratorsBlock6 : CheckedBlocks.block (generatorChecker) 56 8 6 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock6 : CheckedBlocks.block (generatorChecker) 56 8 6 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1215,
+      "declaration_line": 1217,
+      "name": "checkedEdges",
+      "old": "def checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel",
+      "new": "theorem checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1222,
+      "declaration_line": 1224,
+      "name": "checkedLayer0Block0",
+      "old": "def checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1232,
+      "declaration_line": 1234,
+      "name": "checkedLayer1Block0",
+      "old": "def checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1235,
+      "declaration_line": 1237,
+      "name": "checkedLayer1Block1",
+      "old": "def checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel",
+      "new": "theorem checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1246,
+      "declaration_line": 1248,
+      "name": "checkedLayer2Block0",
+      "old": "def checkedLayer2Block0 : CheckedBlocks.block (parentChecker 2) 24 1 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block0 : CheckedBlocks.block (parentChecker 2) 24 1 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1249,
+      "declaration_line": 1251,
+      "name": "checkedLayer2Block1",
+      "old": "def checkedLayer2Block1 : CheckedBlocks.block (parentChecker 2) 24 1 1 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block1 : CheckedBlocks.block (parentChecker 2) 24 1 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1252,
+      "declaration_line": 1254,
+      "name": "checkedLayer2Block2",
+      "old": "def checkedLayer2Block2 : CheckedBlocks.block (parentChecker 2) 24 1 2 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block2 : CheckedBlocks.block (parentChecker 2) 24 1 2 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1255,
+      "declaration_line": 1257,
+      "name": "checkedLayer2Block3",
+      "old": "def checkedLayer2Block3 : CheckedBlocks.block (parentChecker 2) 24 1 3 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block3 : CheckedBlocks.block (parentChecker 2) 24 1 3 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1258,
+      "declaration_line": 1260,
+      "name": "checkedLayer2Block4",
+      "old": "def checkedLayer2Block4 : CheckedBlocks.block (parentChecker 2) 24 1 4 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block4 : CheckedBlocks.block (parentChecker 2) 24 1 4 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1261,
+      "declaration_line": 1263,
+      "name": "checkedLayer2Block5",
+      "old": "def checkedLayer2Block5 : CheckedBlocks.block (parentChecker 2) 24 1 5 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block5 : CheckedBlocks.block (parentChecker 2) 24 1 5 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1264,
+      "declaration_line": 1266,
+      "name": "checkedLayer2Block6",
+      "old": "def checkedLayer2Block6 : CheckedBlocks.block (parentChecker 2) 24 1 6 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block6 : CheckedBlocks.block (parentChecker 2) 24 1 6 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1267,
+      "declaration_line": 1269,
+      "name": "checkedLayer2Block7",
+      "old": "def checkedLayer2Block7 : CheckedBlocks.block (parentChecker 2) 24 1 7 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block7 : CheckedBlocks.block (parentChecker 2) 24 1 7 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1270,
+      "declaration_line": 1272,
+      "name": "checkedLayer2Block8",
+      "old": "def checkedLayer2Block8 : CheckedBlocks.block (parentChecker 2) 24 1 8 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block8 : CheckedBlocks.block (parentChecker 2) 24 1 8 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1273,
+      "declaration_line": 1275,
+      "name": "checkedLayer2Block9",
+      "old": "def checkedLayer2Block9 : CheckedBlocks.block (parentChecker 2) 24 1 9 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block9 : CheckedBlocks.block (parentChecker 2) 24 1 9 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1276,
+      "declaration_line": 1278,
+      "name": "checkedLayer2Block10",
+      "old": "def checkedLayer2Block10 : CheckedBlocks.block (parentChecker 2) 24 1 10 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block10 : CheckedBlocks.block (parentChecker 2) 24 1 10 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1279,
+      "declaration_line": 1281,
+      "name": "checkedLayer2Block11",
+      "old": "def checkedLayer2Block11 : CheckedBlocks.block (parentChecker 2) 24 1 11 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block11 : CheckedBlocks.block (parentChecker 2) 24 1 11 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1282,
+      "declaration_line": 1284,
+      "name": "checkedLayer2Block12",
+      "old": "def checkedLayer2Block12 : CheckedBlocks.block (parentChecker 2) 24 1 12 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block12 : CheckedBlocks.block (parentChecker 2) 24 1 12 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1285,
+      "declaration_line": 1287,
+      "name": "checkedLayer2Block13",
+      "old": "def checkedLayer2Block13 : CheckedBlocks.block (parentChecker 2) 24 1 13 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block13 : CheckedBlocks.block (parentChecker 2) 24 1 13 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1288,
+      "declaration_line": 1290,
+      "name": "checkedLayer2Block14",
+      "old": "def checkedLayer2Block14 : CheckedBlocks.block (parentChecker 2) 24 1 14 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block14 : CheckedBlocks.block (parentChecker 2) 24 1 14 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1291,
+      "declaration_line": 1293,
+      "name": "checkedLayer2Block15",
+      "old": "def checkedLayer2Block15 : CheckedBlocks.block (parentChecker 2) 24 1 15 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block15 : CheckedBlocks.block (parentChecker 2) 24 1 15 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1294,
+      "declaration_line": 1296,
+      "name": "checkedLayer2Block16",
+      "old": "def checkedLayer2Block16 : CheckedBlocks.block (parentChecker 2) 24 1 16 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block16 : CheckedBlocks.block (parentChecker 2) 24 1 16 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1297,
+      "declaration_line": 1299,
+      "name": "checkedLayer2Block17",
+      "old": "def checkedLayer2Block17 : CheckedBlocks.block (parentChecker 2) 24 1 17 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block17 : CheckedBlocks.block (parentChecker 2) 24 1 17 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1300,
+      "declaration_line": 1302,
+      "name": "checkedLayer2Block18",
+      "old": "def checkedLayer2Block18 : CheckedBlocks.block (parentChecker 2) 24 1 18 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block18 : CheckedBlocks.block (parentChecker 2) 24 1 18 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1303,
+      "declaration_line": 1305,
+      "name": "checkedLayer2Block19",
+      "old": "def checkedLayer2Block19 : CheckedBlocks.block (parentChecker 2) 24 1 19 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block19 : CheckedBlocks.block (parentChecker 2) 24 1 19 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1306,
+      "declaration_line": 1308,
+      "name": "checkedLayer2Block20",
+      "old": "def checkedLayer2Block20 : CheckedBlocks.block (parentChecker 2) 24 1 20 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block20 : CheckedBlocks.block (parentChecker 2) 24 1 20 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1309,
+      "declaration_line": 1311,
+      "name": "checkedLayer2Block21",
+      "old": "def checkedLayer2Block21 : CheckedBlocks.block (parentChecker 2) 24 1 21 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block21 : CheckedBlocks.block (parentChecker 2) 24 1 21 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1312,
+      "declaration_line": 1314,
+      "name": "checkedLayer2Block22",
+      "old": "def checkedLayer2Block22 : CheckedBlocks.block (parentChecker 2) 24 1 22 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block22 : CheckedBlocks.block (parentChecker 2) 24 1 22 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1315,
+      "declaration_line": 1317,
+      "name": "checkedLayer2Block23",
+      "old": "def checkedLayer2Block23 : CheckedBlocks.block (parentChecker 2) 24 1 23 = true := by decide +kernel",
+      "new": "theorem checkedLayer2Block23 : CheckedBlocks.block (parentChecker 2) 24 1 23 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1370,
+      "declaration_line": 1372,
+      "name": "validLayersChecked",
+      "old": "def validLayersChecked : (List.range (depth+1)).all (fun k =>",
+      "new": "theorem validLayersChecked : (List.range (depth+1)).all (fun k =>"
+    },
+    {
+      "warning_line": 1380,
+      "declaration_line": 1382,
+      "name": "checkedNoLoops",
+      "old": "def checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel",
+      "new": "theorem checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1383,
+      "declaration_line": 1385,
+      "name": "checkedBaseRows",
+      "old": "def checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel",
+      "new": "theorem checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1487,
+      "declaration_line": 1489,
+      "name": "allGeneratorsBlock0",
+      "old": "def allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1490,
+      "declaration_line": 1492,
+      "name": "allGeneratorsBlock1",
+      "old": "def allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1493,
+      "declaration_line": 1495,
+      "name": "allGeneratorsBlock2",
+      "old": "def allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1496,
+      "declaration_line": 1498,
+      "name": "allGeneratorsBlock3",
+      "old": "def allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1499,
+      "declaration_line": 1501,
+      "name": "allGeneratorsBlock4",
+      "old": "def allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1513,
+      "declaration_line": 1515,
+      "name": "checkedEdges",
+      "old": "def checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel",
+      "new": "theorem checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1520,
+      "declaration_line": 1522,
+      "name": "checkedLayer0Block0",
+      "old": "def checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1530,
+      "declaration_line": 1532,
+      "name": "checkedLayer1Block0",
+      "old": "def checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1533,
+      "declaration_line": 1535,
+      "name": "checkedLayer1Block1",
+      "old": "def checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel",
+      "new": "theorem checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1565,
+      "declaration_line": 1567,
+      "name": "validLayersChecked",
+      "old": "def validLayersChecked : (List.range (depth+1)).all (fun k =>",
+      "new": "theorem validLayersChecked : (List.range (depth+1)).all (fun k =>"
+    },
+    {
+      "warning_line": 1575,
+      "declaration_line": 1577,
+      "name": "checkedNoLoops",
+      "old": "def checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel",
+      "new": "theorem checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1578,
+      "declaration_line": 1580,
+      "name": "checkedBaseRows",
+      "old": "def checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel",
+      "new": "theorem checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1683,
+      "declaration_line": 1685,
+      "name": "allGeneratorsBlock0",
+      "old": "def allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock0 : CheckedBlocks.block (generatorChecker) 39 8 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1686,
+      "declaration_line": 1688,
+      "name": "allGeneratorsBlock1",
+      "old": "def allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock1 : CheckedBlocks.block (generatorChecker) 39 8 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1689,
+      "declaration_line": 1691,
+      "name": "allGeneratorsBlock2",
+      "old": "def allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock2 : CheckedBlocks.block (generatorChecker) 39 8 2 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1692,
+      "declaration_line": 1694,
+      "name": "allGeneratorsBlock3",
+      "old": "def allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock3 : CheckedBlocks.block (generatorChecker) 39 8 3 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1695,
+      "declaration_line": 1697,
+      "name": "allGeneratorsBlock4",
+      "old": "def allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel",
+      "new": "theorem allGeneratorsBlock4 : CheckedBlocks.block (generatorChecker) 39 8 4 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1709,
+      "declaration_line": 1711,
+      "name": "checkedEdges",
+      "old": "def checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel",
+      "new": "theorem checkedEdges : NumericPermutations.checkEdgeBounds 10 edgeCount pairs = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1716,
+      "declaration_line": 1718,
+      "name": "checkedLayer0Block0",
+      "old": "def checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer0Block0 : CheckedBlocks.block (parentChecker 0) 1 4 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1726,
+      "declaration_line": 1728,
+      "name": "checkedLayer1Block0",
+      "old": "def checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel",
+      "new": "theorem checkedLayer1Block0 : CheckedBlocks.block (parentChecker 1) 5 4 0 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1729,
+      "declaration_line": 1731,
+      "name": "checkedLayer1Block1",
+      "old": "def checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel",
+      "new": "theorem checkedLayer1Block1 : CheckedBlocks.block (parentChecker 1) 5 4 1 = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1761,
+      "declaration_line": 1763,
+      "name": "validLayersChecked",
+      "old": "def validLayersChecked : (List.range (depth+1)).all (fun k =>",
+      "new": "theorem validLayersChecked : (List.range (depth+1)).all (fun k =>"
+    },
+    {
+      "warning_line": 1771,
+      "declaration_line": 1773,
+      "name": "checkedNoLoops",
+      "old": "def checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel",
+      "new": "theorem checkedNoLoops : NumericPermutations.checkNoLoops edgeCount pairs = true := by decide +kernel"
+    },
+    {
+      "warning_line": 1774,
+      "declaration_line": 1776,
+      "name": "checkedBaseRows",
+      "old": "def checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel",
+      "new": "theorem checkedBaseRows : (List.range 10).all (fun u => baseRows[u]! == DeletionRows.row pairs (List.range edgeCount) u) = true := by decide +kernel"
+    },
+    {
+      "warning_line": 2108,
+      "declaration_line": 2110,
+      "name": "checked4",
+      "old": "def checked4 : BoolCliqueCover.check rawAdj (accept 3) 4 (List.range 19) [] = true := by",
+      "new": "theorem checked4 : BoolCliqueCover.check rawAdj (accept 3) 4 (List.range 19) [] = true := by"
+    },
+    {
+      "warning_line": 2116,
+      "declaration_line": 2118,
+      "name": "checked5",
+      "old": "def checked5 : BoolCliqueCover.check rawAdj (accept 1) 5 (List.range 19) [] = true := by",
+      "new": "theorem checked5 : BoolCliqueCover.check rawAdj (accept 1) 5 (List.range 19) [] = true := by"
+    },
+    {
+      "warning_line": 2131,
+      "declaration_line": 2132,
+      "name": "checked_triangles",
+      "old": "def checked_triangles :",
+      "new": "theorem checked_triangles :"
+    },
+    {
+      "warning_line": 2136,
+      "declaration_line": 2136,
+      "name": "edge_check",
+      "old": "def edge_check : \u2200 i j : Fin 19, host.Adj i j \u2192 rawHostAdj i.val j.val = true := by",
+      "new": "theorem edge_check : \u2200 i j : Fin 19, host.Adj i j \u2192 rawHostAdj i.val j.val = true := by"
+    },
+    {
+      "warning_line": 2171,
+      "declaration_line": 2172,
+      "name": "checked_other_triangles",
+      "old": "def checked_other_triangles :",
+      "new": "theorem checked_other_triangles :"
+    },
+    {
+      "warning_line": 2176,
+      "declaration_line": 2176,
+      "name": "other_edge_check",
+      "old": "def other_edge_check : \u2200 i j : Fin 19, hostOther.Adj i j \u2192 rawOtherAdj i.val j.val = true := by",
+      "new": "theorem other_edge_check : \u2200 i j : Fin 19, hostOther.Adj i j \u2192 rawOtherAdj i.val j.val = true := by"
+    },
+    {
+      "warning_line": 2204,
+      "declaration_line": 2204,
+      "name": "encoded0_eq",
+      "old": "def encoded0_eq : host = encoded mask0 := by",
+      "new": "theorem encoded0_eq : host = encoded mask0 := by"
+    },
+    {
+      "warning_line": 2210,
+      "declaration_line": 2210,
+      "name": "encoded1_eq",
+      "old": "def encoded1_eq : hostOther = encoded mask1 := by",
+      "new": "theorem encoded1_eq : hostOther = encoded mask1 := by"
+    },
+    {
+      "warning_line": 2516,
+      "declaration_line": 2518,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 7 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 7 st0 = false := by"
+    },
+    {
+      "warning_line": 2521,
+      "declaration_line": 2523,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 7 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 7 st1 = false := by"
+    },
+    {
+      "warning_line": 2526,
+      "declaration_line": 2528,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 7 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 7 st2 = false := by"
+    },
+    {
+      "warning_line": 2531,
+      "declaration_line": 2533,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 7 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 7 st3 = false := by"
+    },
+    {
+      "warning_line": 2536,
+      "declaration_line": 2538,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 7 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 7 st4 = false := by"
+    },
+    {
+      "warning_line": 2541,
+      "declaration_line": 2543,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 7 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 7 st5 = false := by"
+    },
+    {
+      "warning_line": 2546,
+      "declaration_line": 2548,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 7 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 7 st6 = false := by"
+    },
+    {
+      "warning_line": 2551,
+      "declaration_line": 2553,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 7 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 7 st7 = false := by"
+    },
+    {
+      "warning_line": 2556,
+      "declaration_line": 2558,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 7 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 7 st8 = false := by"
+    },
+    {
+      "warning_line": 2561,
+      "declaration_line": 2563,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 7 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 7 st9 = false := by"
+    },
+    {
+      "warning_line": 2566,
+      "declaration_line": 2568,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 7 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 7 st10 = false := by"
+    },
+    {
+      "warning_line": 2571,
+      "declaration_line": 2573,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 8 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 8 st11 = false := by"
+    },
+    {
+      "warning_line": 2632,
+      "declaration_line": 2634,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 8 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 8 st12 = false := by"
+    },
+    {
+      "warning_line": 2637,
+      "declaration_line": 2639,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 8 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 8 st13 = false := by"
+    },
+    {
+      "warning_line": 2642,
+      "declaration_line": 2644,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 8 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 8 st14 = false := by"
+    },
+    {
+      "warning_line": 2647,
+      "declaration_line": 2649,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 8 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 8 st15 = false := by"
+    },
+    {
+      "warning_line": 2652,
+      "declaration_line": 2654,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 8 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 8 st16 = false := by"
+    },
+    {
+      "warning_line": 2657,
+      "declaration_line": 2659,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 8 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 8 st17 = false := by"
+    },
+    {
+      "warning_line": 2662,
+      "declaration_line": 2664,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 8 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 8 st18 = false := by"
+    },
+    {
+      "warning_line": 2667,
+      "declaration_line": 2669,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 8 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 8 st19 = false := by"
+    },
+    {
+      "warning_line": 2672,
+      "declaration_line": 2674,
+      "name": "ok20",
+      "old": "def ok20 : bitSearch source target 19 8 st20 = false := by",
+      "new": "theorem ok20 : bitSearch source target 19 8 st20 = false := by"
+    },
+    {
+      "warning_line": 2677,
+      "declaration_line": 2679,
+      "name": "ok21",
+      "old": "def ok21 : bitSearch source target 19 9 st21 = false := by",
+      "new": "theorem ok21 : bitSearch source target 19 9 st21 = false := by"
+    },
+    {
+      "warning_line": 2735,
+      "declaration_line": 2737,
+      "name": "ok22",
+      "old": "def ok22 : bitSearch source target 19 8 st22 = false := by",
+      "new": "theorem ok22 : bitSearch source target 19 8 st22 = false := by"
+    },
+    {
+      "warning_line": 2740,
+      "declaration_line": 2742,
+      "name": "ok23",
+      "old": "def ok23 : bitSearch source target 19 8 st23 = false := by",
+      "new": "theorem ok23 : bitSearch source target 19 8 st23 = false := by"
+    },
+    {
+      "warning_line": 2745,
+      "declaration_line": 2747,
+      "name": "ok24",
+      "old": "def ok24 : bitSearch source target 19 8 st24 = false := by",
+      "new": "theorem ok24 : bitSearch source target 19 8 st24 = false := by"
+    },
+    {
+      "warning_line": 2750,
+      "declaration_line": 2752,
+      "name": "ok25",
+      "old": "def ok25 : bitSearch source target 19 8 st25 = false := by",
+      "new": "theorem ok25 : bitSearch source target 19 8 st25 = false := by"
+    },
+    {
+      "warning_line": 2755,
+      "declaration_line": 2757,
+      "name": "ok26",
+      "old": "def ok26 : bitSearch source target 19 8 st26 = false := by",
+      "new": "theorem ok26 : bitSearch source target 19 8 st26 = false := by"
+    },
+    {
+      "warning_line": 2760,
+      "declaration_line": 2762,
+      "name": "ok27",
+      "old": "def ok27 : bitSearch source target 19 8 st27 = false := by",
+      "new": "theorem ok27 : bitSearch source target 19 8 st27 = false := by"
+    },
+    {
+      "warning_line": 2765,
+      "declaration_line": 2767,
+      "name": "ok28",
+      "old": "def ok28 : bitSearch source target 19 8 st28 = false := by",
+      "new": "theorem ok28 : bitSearch source target 19 8 st28 = false := by"
+    },
+    {
+      "warning_line": 2770,
+      "declaration_line": 2772,
+      "name": "ok29",
+      "old": "def ok29 : bitSearch source target 19 8 st29 = false := by",
+      "new": "theorem ok29 : bitSearch source target 19 8 st29 = false := by"
+    },
+    {
+      "warning_line": 2775,
+      "declaration_line": 2777,
+      "name": "ok30",
+      "old": "def ok30 : bitSearch source target 19 8 st30 = false := by",
+      "new": "theorem ok30 : bitSearch source target 19 8 st30 = false := by"
+    },
+    {
+      "warning_line": 2780,
+      "declaration_line": 2782,
+      "name": "ok31",
+      "old": "def ok31 : bitSearch source target 19 9 st31 = false := by",
+      "new": "theorem ok31 : bitSearch source target 19 9 st31 = false := by"
+    },
+    {
+      "warning_line": 2838,
+      "declaration_line": 2840,
+      "name": "ok32",
+      "old": "def ok32 : bitSearch source target 19 7 st32 = false := by",
+      "new": "theorem ok32 : bitSearch source target 19 7 st32 = false := by"
+    },
+    {
+      "warning_line": 2843,
+      "declaration_line": 2845,
+      "name": "ok33",
+      "old": "def ok33 : bitSearch source target 19 7 st33 = false := by",
+      "new": "theorem ok33 : bitSearch source target 19 7 st33 = false := by"
+    },
+    {
+      "warning_line": 2848,
+      "declaration_line": 2850,
+      "name": "ok34",
+      "old": "def ok34 : bitSearch source target 19 7 st34 = false := by",
+      "new": "theorem ok34 : bitSearch source target 19 7 st34 = false := by"
+    },
+    {
+      "warning_line": 2853,
+      "declaration_line": 2855,
+      "name": "ok35",
+      "old": "def ok35 : bitSearch source target 19 7 st35 = false := by",
+      "new": "theorem ok35 : bitSearch source target 19 7 st35 = false := by"
+    },
+    {
+      "warning_line": 2858,
+      "declaration_line": 2860,
+      "name": "ok36",
+      "old": "def ok36 : bitSearch source target 19 7 st36 = false := by",
+      "new": "theorem ok36 : bitSearch source target 19 7 st36 = false := by"
+    },
+    {
+      "warning_line": 2863,
+      "declaration_line": 2865,
+      "name": "ok37",
+      "old": "def ok37 : bitSearch source target 19 7 st37 = false := by",
+      "new": "theorem ok37 : bitSearch source target 19 7 st37 = false := by"
+    },
+    {
+      "warning_line": 2868,
+      "declaration_line": 2870,
+      "name": "ok38",
+      "old": "def ok38 : bitSearch source target 19 7 st38 = false := by",
+      "new": "theorem ok38 : bitSearch source target 19 7 st38 = false := by"
+    },
+    {
+      "warning_line": 2873,
+      "declaration_line": 2875,
+      "name": "ok39",
+      "old": "def ok39 : bitSearch source target 19 7 st39 = false := by",
+      "new": "theorem ok39 : bitSearch source target 19 7 st39 = false := by"
+    },
+    {
+      "warning_line": 2878,
+      "declaration_line": 2880,
+      "name": "ok40",
+      "old": "def ok40 : bitSearch source target 19 7 st40 = false := by",
+      "new": "theorem ok40 : bitSearch source target 19 7 st40 = false := by"
+    },
+    {
+      "warning_line": 2883,
+      "declaration_line": 2885,
+      "name": "ok41",
+      "old": "def ok41 : bitSearch source target 19 7 st41 = false := by",
+      "new": "theorem ok41 : bitSearch source target 19 7 st41 = false := by"
+    },
+    {
+      "warning_line": 2888,
+      "declaration_line": 2890,
+      "name": "ok42",
+      "old": "def ok42 : bitSearch source target 19 7 st42 = false := by",
+      "new": "theorem ok42 : bitSearch source target 19 7 st42 = false := by"
+    },
+    {
+      "warning_line": 2893,
+      "declaration_line": 2895,
+      "name": "ok43",
+      "old": "def ok43 : bitSearch source target 19 8 st43 = false := by",
+      "new": "theorem ok43 : bitSearch source target 19 8 st43 = false := by"
+    },
+    {
+      "warning_line": 2954,
+      "declaration_line": 2956,
+      "name": "ok44",
+      "old": "def ok44 : bitSearch source target 19 8 st44 = false := by",
+      "new": "theorem ok44 : bitSearch source target 19 8 st44 = false := by"
+    },
+    {
+      "warning_line": 2959,
+      "declaration_line": 2961,
+      "name": "ok45",
+      "old": "def ok45 : bitSearch source target 19 8 st45 = false := by",
+      "new": "theorem ok45 : bitSearch source target 19 8 st45 = false := by"
+    },
+    {
+      "warning_line": 2964,
+      "declaration_line": 2966,
+      "name": "ok46",
+      "old": "def ok46 : bitSearch source target 19 8 st46 = false := by",
+      "new": "theorem ok46 : bitSearch source target 19 8 st46 = false := by"
+    },
+    {
+      "warning_line": 2969,
+      "declaration_line": 2971,
+      "name": "ok47",
+      "old": "def ok47 : bitSearch source target 19 8 st47 = false := by",
+      "new": "theorem ok47 : bitSearch source target 19 8 st47 = false := by"
+    },
+    {
+      "warning_line": 2974,
+      "declaration_line": 2976,
+      "name": "ok48",
+      "old": "def ok48 : bitSearch source target 19 8 st48 = false := by",
+      "new": "theorem ok48 : bitSearch source target 19 8 st48 = false := by"
+    },
+    {
+      "warning_line": 2979,
+      "declaration_line": 2981,
+      "name": "ok49",
+      "old": "def ok49 : bitSearch source target 19 8 st49 = false := by",
+      "new": "theorem ok49 : bitSearch source target 19 8 st49 = false := by"
+    },
+    {
+      "warning_line": 2984,
+      "declaration_line": 2986,
+      "name": "ok50",
+      "old": "def ok50 : bitSearch source target 19 8 st50 = false := by",
+      "new": "theorem ok50 : bitSearch source target 19 8 st50 = false := by"
+    },
+    {
+      "warning_line": 2989,
+      "declaration_line": 2991,
+      "name": "ok51",
+      "old": "def ok51 : bitSearch source target 19 8 st51 = false := by",
+      "new": "theorem ok51 : bitSearch source target 19 8 st51 = false := by"
+    },
+    {
+      "warning_line": 2994,
+      "declaration_line": 2996,
+      "name": "ok52",
+      "old": "def ok52 : bitSearch source target 19 8 st52 = false := by",
+      "new": "theorem ok52 : bitSearch source target 19 8 st52 = false := by"
+    },
+    {
+      "warning_line": 2999,
+      "declaration_line": 3001,
+      "name": "ok53",
+      "old": "def ok53 : bitSearch source target 19 9 st53 = false := by",
+      "new": "theorem ok53 : bitSearch source target 19 9 st53 = false := by"
+    },
+    {
+      "warning_line": 3057,
+      "declaration_line": 3059,
+      "name": "ok54",
+      "old": "def ok54 : bitSearch source target 19 8 st54 = false := by",
+      "new": "theorem ok54 : bitSearch source target 19 8 st54 = false := by"
+    },
+    {
+      "warning_line": 3062,
+      "declaration_line": 3064,
+      "name": "ok55",
+      "old": "def ok55 : bitSearch source target 19 8 st55 = false := by",
+      "new": "theorem ok55 : bitSearch source target 19 8 st55 = false := by"
+    },
+    {
+      "warning_line": 3067,
+      "declaration_line": 3069,
+      "name": "ok56",
+      "old": "def ok56 : bitSearch source target 19 8 st56 = false := by",
+      "new": "theorem ok56 : bitSearch source target 19 8 st56 = false := by"
+    },
+    {
+      "warning_line": 3072,
+      "declaration_line": 3074,
+      "name": "ok57",
+      "old": "def ok57 : bitSearch source target 19 8 st57 = false := by",
+      "new": "theorem ok57 : bitSearch source target 19 8 st57 = false := by"
+    },
+    {
+      "warning_line": 3077,
+      "declaration_line": 3079,
+      "name": "ok58",
+      "old": "def ok58 : bitSearch source target 19 8 st58 = false := by",
+      "new": "theorem ok58 : bitSearch source target 19 8 st58 = false := by"
+    },
+    {
+      "warning_line": 3082,
+      "declaration_line": 3084,
+      "name": "ok59",
+      "old": "def ok59 : bitSearch source target 19 8 st59 = false := by",
+      "new": "theorem ok59 : bitSearch source target 19 8 st59 = false := by"
+    },
+    {
+      "warning_line": 3087,
+      "declaration_line": 3089,
+      "name": "ok60",
+      "old": "def ok60 : bitSearch source target 19 8 st60 = false := by",
+      "new": "theorem ok60 : bitSearch source target 19 8 st60 = false := by"
+    },
+    {
+      "warning_line": 3092,
+      "declaration_line": 3094,
+      "name": "ok61",
+      "old": "def ok61 : bitSearch source target 19 8 st61 = false := by",
+      "new": "theorem ok61 : bitSearch source target 19 8 st61 = false := by"
+    },
+    {
+      "warning_line": 3097,
+      "declaration_line": 3099,
+      "name": "ok62",
+      "old": "def ok62 : bitSearch source target 19 8 st62 = false := by",
+      "new": "theorem ok62 : bitSearch source target 19 8 st62 = false := by"
+    },
+    {
+      "warning_line": 3102,
+      "declaration_line": 3104,
+      "name": "ok63",
+      "old": "def ok63 : bitSearch source target 19 9 st63 = false := by",
+      "new": "theorem ok63 : bitSearch source target 19 9 st63 = false := by"
+    },
+    {
+      "warning_line": 3160,
+      "declaration_line": 3162,
+      "name": "ok64",
+      "old": "def ok64 : bitSearch source target 19 8 st64 = false := by",
+      "new": "theorem ok64 : bitSearch source target 19 8 st64 = false := by"
+    },
+    {
+      "warning_line": 3165,
+      "declaration_line": 3167,
+      "name": "ok65",
+      "old": "def ok65 : bitSearch source target 19 8 st65 = false := by",
+      "new": "theorem ok65 : bitSearch source target 19 8 st65 = false := by"
+    },
+    {
+      "warning_line": 3170,
+      "declaration_line": 3172,
+      "name": "ok66",
+      "old": "def ok66 : bitSearch source target 19 8 st66 = false := by",
+      "new": "theorem ok66 : bitSearch source target 19 8 st66 = false := by"
+    },
+    {
+      "warning_line": 3175,
+      "declaration_line": 3177,
+      "name": "ok67",
+      "old": "def ok67 : bitSearch source target 19 8 st67 = false := by",
+      "new": "theorem ok67 : bitSearch source target 19 8 st67 = false := by"
+    },
+    {
+      "warning_line": 3180,
+      "declaration_line": 3182,
+      "name": "ok68",
+      "old": "def ok68 : bitSearch source target 19 8 st68 = false := by",
+      "new": "theorem ok68 : bitSearch source target 19 8 st68 = false := by"
+    },
+    {
+      "warning_line": 3185,
+      "declaration_line": 3187,
+      "name": "ok69",
+      "old": "def ok69 : bitSearch source target 19 8 st69 = false := by",
+      "new": "theorem ok69 : bitSearch source target 19 8 st69 = false := by"
+    },
+    {
+      "warning_line": 3190,
+      "declaration_line": 3192,
+      "name": "ok70",
+      "old": "def ok70 : bitSearch source target 19 8 st70 = false := by",
+      "new": "theorem ok70 : bitSearch source target 19 8 st70 = false := by"
+    },
+    {
+      "warning_line": 3195,
+      "declaration_line": 3197,
+      "name": "ok71",
+      "old": "def ok71 : bitSearch source target 19 8 st71 = false := by",
+      "new": "theorem ok71 : bitSearch source target 19 8 st71 = false := by"
+    },
+    {
+      "warning_line": 3200,
+      "declaration_line": 3202,
+      "name": "ok72",
+      "old": "def ok72 : bitSearch source target 19 8 st72 = false := by",
+      "new": "theorem ok72 : bitSearch source target 19 8 st72 = false := by"
+    },
+    {
+      "warning_line": 3205,
+      "declaration_line": 3207,
+      "name": "ok73",
+      "old": "def ok73 : bitSearch source target 19 9 st73 = false := by",
+      "new": "theorem ok73 : bitSearch source target 19 9 st73 = false := by"
+    },
+    {
+      "warning_line": 3260,
+      "declaration_line": 3262,
+      "name": "ok74",
+      "old": "def ok74 : bitSearch source target 19 8 st74 = false := by",
+      "new": "theorem ok74 : bitSearch source target 19 8 st74 = false := by"
+    },
+    {
+      "warning_line": 3265,
+      "declaration_line": 3267,
+      "name": "ok75",
+      "old": "def ok75 : bitSearch source target 19 8 st75 = false := by",
+      "new": "theorem ok75 : bitSearch source target 19 8 st75 = false := by"
+    },
+    {
+      "warning_line": 3270,
+      "declaration_line": 3272,
+      "name": "ok76",
+      "old": "def ok76 : bitSearch source target 19 8 st76 = false := by",
+      "new": "theorem ok76 : bitSearch source target 19 8 st76 = false := by"
+    },
+    {
+      "warning_line": 3275,
+      "declaration_line": 3277,
+      "name": "ok77",
+      "old": "def ok77 : bitSearch source target 19 8 st77 = false := by",
+      "new": "theorem ok77 : bitSearch source target 19 8 st77 = false := by"
+    },
+    {
+      "warning_line": 3280,
+      "declaration_line": 3282,
+      "name": "ok78",
+      "old": "def ok78 : bitSearch source target 19 8 st78 = false := by",
+      "new": "theorem ok78 : bitSearch source target 19 8 st78 = false := by"
+    },
+    {
+      "warning_line": 3285,
+      "declaration_line": 3287,
+      "name": "ok79",
+      "old": "def ok79 : bitSearch source target 19 8 st79 = false := by",
+      "new": "theorem ok79 : bitSearch source target 19 8 st79 = false := by"
+    },
+    {
+      "warning_line": 3290,
+      "declaration_line": 3292,
+      "name": "ok80",
+      "old": "def ok80 : bitSearch source target 19 8 st80 = false := by",
+      "new": "theorem ok80 : bitSearch source target 19 8 st80 = false := by"
+    },
+    {
+      "warning_line": 3295,
+      "declaration_line": 3297,
+      "name": "ok81",
+      "old": "def ok81 : bitSearch source target 19 8 st81 = false := by",
+      "new": "theorem ok81 : bitSearch source target 19 8 st81 = false := by"
+    },
+    {
+      "warning_line": 3300,
+      "declaration_line": 3302,
+      "name": "ok82",
+      "old": "def ok82 : bitSearch source target 19 8 st82 = false := by",
+      "new": "theorem ok82 : bitSearch source target 19 8 st82 = false := by"
+    },
+    {
+      "warning_line": 3305,
+      "declaration_line": 3307,
+      "name": "ok83",
+      "old": "def ok83 : bitSearch source target 19 9 st83 = false := by",
+      "new": "theorem ok83 : bitSearch source target 19 9 st83 = false := by"
+    },
+    {
+      "warning_line": 3360,
+      "declaration_line": 3362,
+      "name": "ok84",
+      "old": "def ok84 : bitSearch source target 19 8 st84 = false := by",
+      "new": "theorem ok84 : bitSearch source target 19 8 st84 = false := by"
+    },
+    {
+      "warning_line": 3365,
+      "declaration_line": 3367,
+      "name": "ok85",
+      "old": "def ok85 : bitSearch source target 19 8 st85 = false := by",
+      "new": "theorem ok85 : bitSearch source target 19 8 st85 = false := by"
+    },
+    {
+      "warning_line": 3370,
+      "declaration_line": 3372,
+      "name": "ok86",
+      "old": "def ok86 : bitSearch source target 19 8 st86 = false := by",
+      "new": "theorem ok86 : bitSearch source target 19 8 st86 = false := by"
+    },
+    {
+      "warning_line": 3375,
+      "declaration_line": 3377,
+      "name": "ok87",
+      "old": "def ok87 : bitSearch source target 19 8 st87 = false := by",
+      "new": "theorem ok87 : bitSearch source target 19 8 st87 = false := by"
+    },
+    {
+      "warning_line": 3380,
+      "declaration_line": 3382,
+      "name": "ok88",
+      "old": "def ok88 : bitSearch source target 19 8 st88 = false := by",
+      "new": "theorem ok88 : bitSearch source target 19 8 st88 = false := by"
+    },
+    {
+      "warning_line": 3385,
+      "declaration_line": 3387,
+      "name": "ok89",
+      "old": "def ok89 : bitSearch source target 19 8 st89 = false := by",
+      "new": "theorem ok89 : bitSearch source target 19 8 st89 = false := by"
+    },
+    {
+      "warning_line": 3390,
+      "declaration_line": 3392,
+      "name": "ok90",
+      "old": "def ok90 : bitSearch source target 19 8 st90 = false := by",
+      "new": "theorem ok90 : bitSearch source target 19 8 st90 = false := by"
+    },
+    {
+      "warning_line": 3395,
+      "declaration_line": 3397,
+      "name": "ok91",
+      "old": "def ok91 : bitSearch source target 19 8 st91 = false := by",
+      "new": "theorem ok91 : bitSearch source target 19 8 st91 = false := by"
+    },
+    {
+      "warning_line": 3400,
+      "declaration_line": 3402,
+      "name": "ok92",
+      "old": "def ok92 : bitSearch source target 19 8 st92 = false := by",
+      "new": "theorem ok92 : bitSearch source target 19 8 st92 = false := by"
+    },
+    {
+      "warning_line": 3405,
+      "declaration_line": 3407,
+      "name": "ok93",
+      "old": "def ok93 : bitSearch source target 19 9 st93 = false := by",
+      "new": "theorem ok93 : bitSearch source target 19 9 st93 = false := by"
+    },
+    {
+      "warning_line": 3460,
+      "declaration_line": 3462,
+      "name": "ok94",
+      "old": "def ok94 : bitSearch source target 19 8 st94 = false := by",
+      "new": "theorem ok94 : bitSearch source target 19 8 st94 = false := by"
+    },
+    {
+      "warning_line": 3465,
+      "declaration_line": 3467,
+      "name": "ok95",
+      "old": "def ok95 : bitSearch source target 19 8 st95 = false := by",
+      "new": "theorem ok95 : bitSearch source target 19 8 st95 = false := by"
+    },
+    {
+      "warning_line": 3470,
+      "declaration_line": 3472,
+      "name": "ok96",
+      "old": "def ok96 : bitSearch source target 19 8 st96 = false := by",
+      "new": "theorem ok96 : bitSearch source target 19 8 st96 = false := by"
+    },
+    {
+      "warning_line": 3475,
+      "declaration_line": 3477,
+      "name": "ok97",
+      "old": "def ok97 : bitSearch source target 19 8 st97 = false := by",
+      "new": "theorem ok97 : bitSearch source target 19 8 st97 = false := by"
+    },
+    {
+      "warning_line": 3480,
+      "declaration_line": 3482,
+      "name": "ok98",
+      "old": "def ok98 : bitSearch source target 19 8 st98 = false := by",
+      "new": "theorem ok98 : bitSearch source target 19 8 st98 = false := by"
+    },
+    {
+      "warning_line": 3485,
+      "declaration_line": 3487,
+      "name": "ok99",
+      "old": "def ok99 : bitSearch source target 19 8 st99 = false := by",
+      "new": "theorem ok99 : bitSearch source target 19 8 st99 = false := by"
+    },
+    {
+      "warning_line": 3490,
+      "declaration_line": 3492,
+      "name": "ok100",
+      "old": "def ok100 : bitSearch source target 19 8 st100 = false := by",
+      "new": "theorem ok100 : bitSearch source target 19 8 st100 = false := by"
+    },
+    {
+      "warning_line": 3495,
+      "declaration_line": 3497,
+      "name": "ok101",
+      "old": "def ok101 : bitSearch source target 19 8 st101 = false := by",
+      "new": "theorem ok101 : bitSearch source target 19 8 st101 = false := by"
+    },
+    {
+      "warning_line": 3500,
+      "declaration_line": 3502,
+      "name": "ok102",
+      "old": "def ok102 : bitSearch source target 19 8 st102 = false := by",
+      "new": "theorem ok102 : bitSearch source target 19 8 st102 = false := by"
+    },
+    {
+      "warning_line": 3505,
+      "declaration_line": 3507,
+      "name": "ok103",
+      "old": "def ok103 : bitSearch source target 19 9 st103 = false := by",
+      "new": "theorem ok103 : bitSearch source target 19 9 st103 = false := by"
+    },
+    {
+      "warning_line": 3560,
+      "declaration_line": 3562,
+      "name": "ok104",
+      "old": "def ok104 : bitSearch source target 19 9 st104 = false := by",
+      "new": "theorem ok104 : bitSearch source target 19 9 st104 = false := by"
+    },
+    {
+      "warning_line": 3565,
+      "declaration_line": 3567,
+      "name": "ok105",
+      "old": "def ok105 : bitSearch source target 19 8 st105 = false := by",
+      "new": "theorem ok105 : bitSearch source target 19 8 st105 = false := by"
+    },
+    {
+      "warning_line": 3570,
+      "declaration_line": 3572,
+      "name": "ok106",
+      "old": "def ok106 : bitSearch source target 19 8 st106 = false := by",
+      "new": "theorem ok106 : bitSearch source target 19 8 st106 = false := by"
+    },
+    {
+      "warning_line": 3575,
+      "declaration_line": 3577,
+      "name": "ok107",
+      "old": "def ok107 : bitSearch source target 19 8 st107 = false := by",
+      "new": "theorem ok107 : bitSearch source target 19 8 st107 = false := by"
+    },
+    {
+      "warning_line": 3580,
+      "declaration_line": 3582,
+      "name": "ok108",
+      "old": "def ok108 : bitSearch source target 19 8 st108 = false := by",
+      "new": "theorem ok108 : bitSearch source target 19 8 st108 = false := by"
+    },
+    {
+      "warning_line": 3585,
+      "declaration_line": 3587,
+      "name": "ok109",
+      "old": "def ok109 : bitSearch source target 19 8 st109 = false := by",
+      "new": "theorem ok109 : bitSearch source target 19 8 st109 = false := by"
+    },
+    {
+      "warning_line": 3590,
+      "declaration_line": 3592,
+      "name": "ok110",
+      "old": "def ok110 : bitSearch source target 19 8 st110 = false := by",
+      "new": "theorem ok110 : bitSearch source target 19 8 st110 = false := by"
+    },
+    {
+      "warning_line": 3595,
+      "declaration_line": 3597,
+      "name": "ok111",
+      "old": "def ok111 : bitSearch source target 19 9 st111 = false := by",
+      "new": "theorem ok111 : bitSearch source target 19 9 st111 = false := by"
+    },
+    {
+      "warning_line": 3641,
+      "declaration_line": 3643,
+      "name": "ok112",
+      "old": "def ok112 : bitSearch source target 19 8 st112 = false := by",
+      "new": "theorem ok112 : bitSearch source target 19 8 st112 = false := by"
+    },
+    {
+      "warning_line": 3646,
+      "declaration_line": 3648,
+      "name": "ok113",
+      "old": "def ok113 : bitSearch source target 19 8 st113 = false := by",
+      "new": "theorem ok113 : bitSearch source target 19 8 st113 = false := by"
+    },
+    {
+      "warning_line": 3651,
+      "declaration_line": 3653,
+      "name": "ok114",
+      "old": "def ok114 : bitSearch source target 19 8 st114 = false := by",
+      "new": "theorem ok114 : bitSearch source target 19 8 st114 = false := by"
+    },
+    {
+      "warning_line": 3656,
+      "declaration_line": 3658,
+      "name": "ok115",
+      "old": "def ok115 : bitSearch source target 19 8 st115 = false := by",
+      "new": "theorem ok115 : bitSearch source target 19 8 st115 = false := by"
+    },
+    {
+      "warning_line": 3661,
+      "declaration_line": 3663,
+      "name": "ok116",
+      "old": "def ok116 : bitSearch source target 19 8 st116 = false := by",
+      "new": "theorem ok116 : bitSearch source target 19 8 st116 = false := by"
+    },
+    {
+      "warning_line": 3666,
+      "declaration_line": 3668,
+      "name": "ok117",
+      "old": "def ok117 : bitSearch source target 19 8 st117 = false := by",
+      "new": "theorem ok117 : bitSearch source target 19 8 st117 = false := by"
+    },
+    {
+      "warning_line": 3671,
+      "declaration_line": 3673,
+      "name": "ok118",
+      "old": "def ok118 : bitSearch source target 19 9 st118 = false := by",
+      "new": "theorem ok118 : bitSearch source target 19 9 st118 = false := by"
+    },
+    {
+      "warning_line": 3717,
+      "declaration_line": 3719,
+      "name": "ok119",
+      "old": "def ok119 : bitSearch source target 19 8 st119 = false := by",
+      "new": "theorem ok119 : bitSearch source target 19 8 st119 = false := by"
+    },
+    {
+      "warning_line": 3722,
+      "declaration_line": 3724,
+      "name": "ok120",
+      "old": "def ok120 : bitSearch source target 19 8 st120 = false := by",
+      "new": "theorem ok120 : bitSearch source target 19 8 st120 = false := by"
+    },
+    {
+      "warning_line": 3727,
+      "declaration_line": 3729,
+      "name": "ok121",
+      "old": "def ok121 : bitSearch source target 19 8 st121 = false := by",
+      "new": "theorem ok121 : bitSearch source target 19 8 st121 = false := by"
+    },
+    {
+      "warning_line": 3732,
+      "declaration_line": 3734,
+      "name": "ok122",
+      "old": "def ok122 : bitSearch source target 19 8 st122 = false := by",
+      "new": "theorem ok122 : bitSearch source target 19 8 st122 = false := by"
+    },
+    {
+      "warning_line": 3737,
+      "declaration_line": 3739,
+      "name": "ok123",
+      "old": "def ok123 : bitSearch source target 19 8 st123 = false := by",
+      "new": "theorem ok123 : bitSearch source target 19 8 st123 = false := by"
+    },
+    {
+      "warning_line": 3742,
+      "declaration_line": 3744,
+      "name": "ok124",
+      "old": "def ok124 : bitSearch source target 19 8 st124 = false := by",
+      "new": "theorem ok124 : bitSearch source target 19 8 st124 = false := by"
+    },
+    {
+      "warning_line": 3747,
+      "declaration_line": 3749,
+      "name": "ok125",
+      "old": "def ok125 : bitSearch source target 19 8 st125 = false := by",
+      "new": "theorem ok125 : bitSearch source target 19 8 st125 = false := by"
+    },
+    {
+      "warning_line": 3752,
+      "declaration_line": 3754,
+      "name": "ok126",
+      "old": "def ok126 : bitSearch source target 19 9 st126 = false := by",
+      "new": "theorem ok126 : bitSearch source target 19 9 st126 = false := by"
+    },
+    {
+      "warning_line": 3801,
+      "declaration_line": 3803,
+      "name": "ok127",
+      "old": "def ok127 : bitSearch source target 19 8 st127 = false := by",
+      "new": "theorem ok127 : bitSearch source target 19 8 st127 = false := by"
+    },
+    {
+      "warning_line": 3806,
+      "declaration_line": 3808,
+      "name": "ok128",
+      "old": "def ok128 : bitSearch source target 19 8 st128 = false := by",
+      "new": "theorem ok128 : bitSearch source target 19 8 st128 = false := by"
+    },
+    {
+      "warning_line": 3811,
+      "declaration_line": 3813,
+      "name": "ok129",
+      "old": "def ok129 : bitSearch source target 19 8 st129 = false := by",
+      "new": "theorem ok129 : bitSearch source target 19 8 st129 = false := by"
+    },
+    {
+      "warning_line": 3816,
+      "declaration_line": 3818,
+      "name": "ok130",
+      "old": "def ok130 : bitSearch source target 19 8 st130 = false := by",
+      "new": "theorem ok130 : bitSearch source target 19 8 st130 = false := by"
+    },
+    {
+      "warning_line": 3821,
+      "declaration_line": 3823,
+      "name": "ok131",
+      "old": "def ok131 : bitSearch source target 19 8 st131 = false := by",
+      "new": "theorem ok131 : bitSearch source target 19 8 st131 = false := by"
+    },
+    {
+      "warning_line": 3826,
+      "declaration_line": 3828,
+      "name": "ok132",
+      "old": "def ok132 : bitSearch source target 19 8 st132 = false := by",
+      "new": "theorem ok132 : bitSearch source target 19 8 st132 = false := by"
+    },
+    {
+      "warning_line": 3831,
+      "declaration_line": 3833,
+      "name": "ok133",
+      "old": "def ok133 : bitSearch source target 19 8 st133 = false := by",
+      "new": "theorem ok133 : bitSearch source target 19 8 st133 = false := by"
+    },
+    {
+      "warning_line": 3836,
+      "declaration_line": 3838,
+      "name": "ok134",
+      "old": "def ok134 : bitSearch source target 19 9 st134 = false := by",
+      "new": "theorem ok134 : bitSearch source target 19 9 st134 = false := by"
+    },
+    {
+      "warning_line": 3885,
+      "declaration_line": 3887,
+      "name": "ok135",
+      "old": "def ok135 : bitSearch source target 19 8 st135 = false := by",
+      "new": "theorem ok135 : bitSearch source target 19 8 st135 = false := by"
+    },
+    {
+      "warning_line": 3890,
+      "declaration_line": 3892,
+      "name": "ok136",
+      "old": "def ok136 : bitSearch source target 19 8 st136 = false := by",
+      "new": "theorem ok136 : bitSearch source target 19 8 st136 = false := by"
+    },
+    {
+      "warning_line": 3895,
+      "declaration_line": 3897,
+      "name": "ok137",
+      "old": "def ok137 : bitSearch source target 19 8 st137 = false := by",
+      "new": "theorem ok137 : bitSearch source target 19 8 st137 = false := by"
+    },
+    {
+      "warning_line": 3900,
+      "declaration_line": 3902,
+      "name": "ok138",
+      "old": "def ok138 : bitSearch source target 19 8 st138 = false := by",
+      "new": "theorem ok138 : bitSearch source target 19 8 st138 = false := by"
+    },
+    {
+      "warning_line": 3905,
+      "declaration_line": 3907,
+      "name": "ok139",
+      "old": "def ok139 : bitSearch source target 19 8 st139 = false := by",
+      "new": "theorem ok139 : bitSearch source target 19 8 st139 = false := by"
+    },
+    {
+      "warning_line": 3910,
+      "declaration_line": 3912,
+      "name": "ok140",
+      "old": "def ok140 : bitSearch source target 19 8 st140 = false := by",
+      "new": "theorem ok140 : bitSearch source target 19 8 st140 = false := by"
+    },
+    {
+      "warning_line": 3915,
+      "declaration_line": 3917,
+      "name": "ok141",
+      "old": "def ok141 : bitSearch source target 19 9 st141 = false := by",
+      "new": "theorem ok141 : bitSearch source target 19 9 st141 = false := by"
+    },
+    {
+      "warning_line": 3964,
+      "declaration_line": 3966,
+      "name": "ok142",
+      "old": "def ok142 : bitSearch source target 19 8 st142 = false := by",
+      "new": "theorem ok142 : bitSearch source target 19 8 st142 = false := by"
+    },
+    {
+      "warning_line": 3969,
+      "declaration_line": 3971,
+      "name": "ok143",
+      "old": "def ok143 : bitSearch source target 19 8 st143 = false := by",
+      "new": "theorem ok143 : bitSearch source target 19 8 st143 = false := by"
+    },
+    {
+      "warning_line": 3974,
+      "declaration_line": 3976,
+      "name": "ok144",
+      "old": "def ok144 : bitSearch source target 19 8 st144 = false := by",
+      "new": "theorem ok144 : bitSearch source target 19 8 st144 = false := by"
+    },
+    {
+      "warning_line": 3979,
+      "declaration_line": 3981,
+      "name": "ok145",
+      "old": "def ok145 : bitSearch source target 19 8 st145 = false := by",
+      "new": "theorem ok145 : bitSearch source target 19 8 st145 = false := by"
+    },
+    {
+      "warning_line": 3984,
+      "declaration_line": 3986,
+      "name": "ok146",
+      "old": "def ok146 : bitSearch source target 19 8 st146 = false := by",
+      "new": "theorem ok146 : bitSearch source target 19 8 st146 = false := by"
+    },
+    {
+      "warning_line": 3989,
+      "declaration_line": 3991,
+      "name": "ok147",
+      "old": "def ok147 : bitSearch source target 19 8 st147 = false := by",
+      "new": "theorem ok147 : bitSearch source target 19 8 st147 = false := by"
+    },
+    {
+      "warning_line": 3994,
+      "declaration_line": 3996,
+      "name": "ok148",
+      "old": "def ok148 : bitSearch source target 19 8 st148 = false := by",
+      "new": "theorem ok148 : bitSearch source target 19 8 st148 = false := by"
+    },
+    {
+      "warning_line": 3999,
+      "declaration_line": 4001,
+      "name": "ok149",
+      "old": "def ok149 : bitSearch source target 19 9 st149 = false := by",
+      "new": "theorem ok149 : bitSearch source target 19 9 st149 = false := by"
+    },
+    {
+      "warning_line": 4048,
+      "declaration_line": 4050,
+      "name": "ok150",
+      "old": "def ok150 : bitSearch source target 19 8 st150 = false := by",
+      "new": "theorem ok150 : bitSearch source target 19 8 st150 = false := by"
+    },
+    {
+      "warning_line": 4053,
+      "declaration_line": 4055,
+      "name": "ok151",
+      "old": "def ok151 : bitSearch source target 19 8 st151 = false := by",
+      "new": "theorem ok151 : bitSearch source target 19 8 st151 = false := by"
+    },
+    {
+      "warning_line": 4058,
+      "declaration_line": 4060,
+      "name": "ok152",
+      "old": "def ok152 : bitSearch source target 19 8 st152 = false := by",
+      "new": "theorem ok152 : bitSearch source target 19 8 st152 = false := by"
+    },
+    {
+      "warning_line": 4063,
+      "declaration_line": 4065,
+      "name": "ok153",
+      "old": "def ok153 : bitSearch source target 19 8 st153 = false := by",
+      "new": "theorem ok153 : bitSearch source target 19 8 st153 = false := by"
+    },
+    {
+      "warning_line": 4068,
+      "declaration_line": 4070,
+      "name": "ok154",
+      "old": "def ok154 : bitSearch source target 19 8 st154 = false := by",
+      "new": "theorem ok154 : bitSearch source target 19 8 st154 = false := by"
+    },
+    {
+      "warning_line": 4073,
+      "declaration_line": 4075,
+      "name": "ok155",
+      "old": "def ok155 : bitSearch source target 19 8 st155 = false := by",
+      "new": "theorem ok155 : bitSearch source target 19 8 st155 = false := by"
+    },
+    {
+      "warning_line": 4078,
+      "declaration_line": 4080,
+      "name": "ok156",
+      "old": "def ok156 : bitSearch source target 19 9 st156 = false := by",
+      "new": "theorem ok156 : bitSearch source target 19 9 st156 = false := by"
+    },
+    {
+      "warning_line": 4127,
+      "declaration_line": 4129,
+      "name": "ok157",
+      "old": "def ok157 : bitSearch source target 19 8 st157 = false := by",
+      "new": "theorem ok157 : bitSearch source target 19 8 st157 = false := by"
+    },
+    {
+      "warning_line": 4132,
+      "declaration_line": 4134,
+      "name": "ok158",
+      "old": "def ok158 : bitSearch source target 19 8 st158 = false := by",
+      "new": "theorem ok158 : bitSearch source target 19 8 st158 = false := by"
+    },
+    {
+      "warning_line": 4137,
+      "declaration_line": 4139,
+      "name": "ok159",
+      "old": "def ok159 : bitSearch source target 19 8 st159 = false := by",
+      "new": "theorem ok159 : bitSearch source target 19 8 st159 = false := by"
+    },
+    {
+      "warning_line": 4142,
+      "declaration_line": 4144,
+      "name": "ok160",
+      "old": "def ok160 : bitSearch source target 19 8 st160 = false := by",
+      "new": "theorem ok160 : bitSearch source target 19 8 st160 = false := by"
+    },
+    {
+      "warning_line": 4147,
+      "declaration_line": 4149,
+      "name": "ok161",
+      "old": "def ok161 : bitSearch source target 19 8 st161 = false := by",
+      "new": "theorem ok161 : bitSearch source target 19 8 st161 = false := by"
+    },
+    {
+      "warning_line": 4152,
+      "declaration_line": 4154,
+      "name": "ok162",
+      "old": "def ok162 : bitSearch source target 19 8 st162 = false := by",
+      "new": "theorem ok162 : bitSearch source target 19 8 st162 = false := by"
+    },
+    {
+      "warning_line": 4157,
+      "declaration_line": 4159,
+      "name": "ok163",
+      "old": "def ok163 : bitSearch source target 19 8 st163 = false := by",
+      "new": "theorem ok163 : bitSearch source target 19 8 st163 = false := by"
+    },
+    {
+      "warning_line": 4162,
+      "declaration_line": 4164,
+      "name": "ok164",
+      "old": "def ok164 : bitSearch source target 19 9 st164 = false := by",
+      "new": "theorem ok164 : bitSearch source target 19 9 st164 = false := by"
+    },
+    {
+      "warning_line": 4211,
+      "declaration_line": 4213,
+      "name": "ok165",
+      "old": "def ok165 : bitSearch source target 19 8 st165 = false := by",
+      "new": "theorem ok165 : bitSearch source target 19 8 st165 = false := by"
+    },
+    {
+      "warning_line": 4216,
+      "declaration_line": 4218,
+      "name": "ok166",
+      "old": "def ok166 : bitSearch source target 19 8 st166 = false := by",
+      "new": "theorem ok166 : bitSearch source target 19 8 st166 = false := by"
+    },
+    {
+      "warning_line": 4221,
+      "declaration_line": 4223,
+      "name": "ok167",
+      "old": "def ok167 : bitSearch source target 19 8 st167 = false := by",
+      "new": "theorem ok167 : bitSearch source target 19 8 st167 = false := by"
+    },
+    {
+      "warning_line": 4226,
+      "declaration_line": 4228,
+      "name": "ok168",
+      "old": "def ok168 : bitSearch source target 19 8 st168 = false := by",
+      "new": "theorem ok168 : bitSearch source target 19 8 st168 = false := by"
+    },
+    {
+      "warning_line": 4231,
+      "declaration_line": 4233,
+      "name": "ok169",
+      "old": "def ok169 : bitSearch source target 19 8 st169 = false := by",
+      "new": "theorem ok169 : bitSearch source target 19 8 st169 = false := by"
+    },
+    {
+      "warning_line": 4236,
+      "declaration_line": 4238,
+      "name": "ok170",
+      "old": "def ok170 : bitSearch source target 19 8 st170 = false := by",
+      "new": "theorem ok170 : bitSearch source target 19 8 st170 = false := by"
+    },
+    {
+      "warning_line": 4241,
+      "declaration_line": 4243,
+      "name": "ok171",
+      "old": "def ok171 : bitSearch source target 19 9 st171 = false := by",
+      "new": "theorem ok171 : bitSearch source target 19 9 st171 = false := by"
+    },
+    {
+      "warning_line": 4290,
+      "declaration_line": 4292,
+      "name": "ok172",
+      "old": "def ok172 : bitSearch source target 19 8 st172 = false := by",
+      "new": "theorem ok172 : bitSearch source target 19 8 st172 = false := by"
+    },
+    {
+      "warning_line": 4295,
+      "declaration_line": 4297,
+      "name": "ok173",
+      "old": "def ok173 : bitSearch source target 19 8 st173 = false := by",
+      "new": "theorem ok173 : bitSearch source target 19 8 st173 = false := by"
+    },
+    {
+      "warning_line": 4300,
+      "declaration_line": 4302,
+      "name": "ok174",
+      "old": "def ok174 : bitSearch source target 19 8 st174 = false := by",
+      "new": "theorem ok174 : bitSearch source target 19 8 st174 = false := by"
+    },
+    {
+      "warning_line": 4305,
+      "declaration_line": 4307,
+      "name": "ok175",
+      "old": "def ok175 : bitSearch source target 19 8 st175 = false := by",
+      "new": "theorem ok175 : bitSearch source target 19 8 st175 = false := by"
+    },
+    {
+      "warning_line": 4310,
+      "declaration_line": 4312,
+      "name": "ok176",
+      "old": "def ok176 : bitSearch source target 19 8 st176 = false := by",
+      "new": "theorem ok176 : bitSearch source target 19 8 st176 = false := by"
+    },
+    {
+      "warning_line": 4315,
+      "declaration_line": 4317,
+      "name": "ok177",
+      "old": "def ok177 : bitSearch source target 19 8 st177 = false := by",
+      "new": "theorem ok177 : bitSearch source target 19 8 st177 = false := by"
+    },
+    {
+      "warning_line": 4320,
+      "declaration_line": 4322,
+      "name": "ok178",
+      "old": "def ok178 : bitSearch source target 19 9 st178 = false := by",
+      "new": "theorem ok178 : bitSearch source target 19 9 st178 = false := by"
+    },
+    {
+      "warning_line": 4369,
+      "declaration_line": 4371,
+      "name": "ok179",
+      "old": "def ok179 : bitSearch source target 19 10 st179 = false := by",
+      "new": "theorem ok179 : bitSearch source target 19 10 st179 = false := by"
+    },
+    {
+      "warning_line": 4480,
+      "declaration_line": 4482,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 9 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 9 st0 = false := by"
+    },
+    {
+      "warning_line": 4485,
+      "declaration_line": 4487,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 9 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 9 st1 = false := by"
+    },
+    {
+      "warning_line": 4490,
+      "declaration_line": 4492,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 9 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 9 st2 = false := by"
+    },
+    {
+      "warning_line": 4495,
+      "declaration_line": 4497,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 9 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 9 st3 = false := by"
+    },
+    {
+      "warning_line": 4500,
+      "declaration_line": 4502,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 9 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 9 st4 = false := by"
+    },
+    {
+      "warning_line": 4505,
+      "declaration_line": 4507,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 9 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 9 st5 = false := by"
+    },
+    {
+      "warning_line": 4510,
+      "declaration_line": 4512,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 9 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 9 st6 = false := by"
+    },
+    {
+      "warning_line": 4515,
+      "declaration_line": 4517,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 9 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 9 st7 = false := by"
+    },
+    {
+      "warning_line": 4520,
+      "declaration_line": 4522,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 9 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 9 st8 = false := by"
+    },
+    {
+      "warning_line": 4525,
+      "declaration_line": 4527,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 9 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 9 st9 = false := by"
+    },
+    {
+      "warning_line": 4530,
+      "declaration_line": 4532,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 9 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 9 st10 = false := by"
+    },
+    {
+      "warning_line": 4535,
+      "declaration_line": 4537,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 9 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 9 st11 = false := by"
+    },
+    {
+      "warning_line": 4540,
+      "declaration_line": 4542,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 9 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 9 st12 = false := by"
+    },
+    {
+      "warning_line": 4545,
+      "declaration_line": 4547,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 9 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 9 st13 = false := by"
+    },
+    {
+      "warning_line": 4550,
+      "declaration_line": 4552,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 9 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 9 st14 = false := by"
+    },
+    {
+      "warning_line": 4555,
+      "declaration_line": 4557,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 9 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 9 st15 = false := by"
+    },
+    {
+      "warning_line": 4560,
+      "declaration_line": 4562,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 9 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 9 st16 = false := by"
+    },
+    {
+      "warning_line": 4565,
+      "declaration_line": 4567,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 9 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 9 st17 = false := by"
+    },
+    {
+      "warning_line": 4570,
+      "declaration_line": 4572,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 9 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 9 st18 = false := by"
+    },
+    {
+      "warning_line": 4575,
+      "declaration_line": 4577,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 10 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 10 st19 = false := by"
+    },
+    {
+      "warning_line": 4686,
+      "declaration_line": 4688,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 9 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 9 st0 = false := by"
+    },
+    {
+      "warning_line": 4691,
+      "declaration_line": 4693,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 9 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 9 st1 = false := by"
+    },
+    {
+      "warning_line": 4696,
+      "declaration_line": 4698,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 9 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 9 st2 = false := by"
+    },
+    {
+      "warning_line": 4701,
+      "declaration_line": 4703,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 9 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 9 st3 = false := by"
+    },
+    {
+      "warning_line": 4706,
+      "declaration_line": 4708,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 9 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 9 st4 = false := by"
+    },
+    {
+      "warning_line": 4711,
+      "declaration_line": 4713,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 9 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 9 st5 = false := by"
+    },
+    {
+      "warning_line": 4716,
+      "declaration_line": 4718,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 9 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 9 st6 = false := by"
+    },
+    {
+      "warning_line": 4721,
+      "declaration_line": 4723,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 9 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 9 st7 = false := by"
+    },
+    {
+      "warning_line": 4726,
+      "declaration_line": 4728,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 9 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 9 st8 = false := by"
+    },
+    {
+      "warning_line": 4731,
+      "declaration_line": 4733,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 9 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 9 st9 = false := by"
+    },
+    {
+      "warning_line": 4736,
+      "declaration_line": 4738,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 9 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 9 st10 = false := by"
+    },
+    {
+      "warning_line": 4741,
+      "declaration_line": 4743,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 9 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 9 st11 = false := by"
+    },
+    {
+      "warning_line": 4746,
+      "declaration_line": 4748,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 9 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 9 st12 = false := by"
+    },
+    {
+      "warning_line": 4751,
+      "declaration_line": 4753,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 9 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 9 st13 = false := by"
+    },
+    {
+      "warning_line": 4756,
+      "declaration_line": 4758,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 9 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 9 st14 = false := by"
+    },
+    {
+      "warning_line": 4761,
+      "declaration_line": 4763,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 9 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 9 st15 = false := by"
+    },
+    {
+      "warning_line": 4766,
+      "declaration_line": 4768,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 9 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 9 st16 = false := by"
+    },
+    {
+      "warning_line": 4771,
+      "declaration_line": 4773,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 9 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 9 st17 = false := by"
+    },
+    {
+      "warning_line": 4776,
+      "declaration_line": 4778,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 9 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 9 st18 = false := by"
+    },
+    {
+      "warning_line": 4781,
+      "declaration_line": 4783,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 10 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 10 st19 = false := by"
+    },
+    {
+      "warning_line": 4892,
+      "declaration_line": 4894,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 8 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 8 st0 = false := by"
+    },
+    {
+      "warning_line": 4897,
+      "declaration_line": 4899,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 8 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 8 st1 = false := by"
+    },
+    {
+      "warning_line": 4902,
+      "declaration_line": 4904,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 8 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 8 st2 = false := by"
+    },
+    {
+      "warning_line": 4907,
+      "declaration_line": 4909,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 8 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 8 st3 = false := by"
+    },
+    {
+      "warning_line": 4912,
+      "declaration_line": 4914,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 9 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 9 st4 = false := by"
+    },
+    {
+      "warning_line": 4952,
+      "declaration_line": 4954,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 8 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 8 st5 = false := by"
+    },
+    {
+      "warning_line": 4957,
+      "declaration_line": 4959,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 8 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 8 st6 = false := by"
+    },
+    {
+      "warning_line": 4962,
+      "declaration_line": 4964,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 8 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 8 st7 = false := by"
+    },
+    {
+      "warning_line": 4967,
+      "declaration_line": 4969,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 9 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 9 st8 = false := by"
+    },
+    {
+      "warning_line": 5007,
+      "declaration_line": 5009,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 8 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 8 st9 = false := by"
+    },
+    {
+      "warning_line": 5012,
+      "declaration_line": 5014,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 8 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 8 st10 = false := by"
+    },
+    {
+      "warning_line": 5017,
+      "declaration_line": 5019,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 8 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 8 st11 = false := by"
+    },
+    {
+      "warning_line": 5022,
+      "declaration_line": 5024,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 8 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 8 st12 = false := by"
+    },
+    {
+      "warning_line": 5027,
+      "declaration_line": 5029,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 9 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 9 st13 = false := by"
+    },
+    {
+      "warning_line": 5067,
+      "declaration_line": 5069,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 8 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 8 st14 = false := by"
+    },
+    {
+      "warning_line": 5072,
+      "declaration_line": 5074,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 8 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 8 st15 = false := by"
+    },
+    {
+      "warning_line": 5077,
+      "declaration_line": 5079,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 8 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 8 st16 = false := by"
+    },
+    {
+      "warning_line": 5082,
+      "declaration_line": 5084,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 9 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 9 st17 = false := by"
+    },
+    {
+      "warning_line": 5122,
+      "declaration_line": 5124,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 8 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 8 st18 = false := by"
+    },
+    {
+      "warning_line": 5127,
+      "declaration_line": 5129,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 9 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 9 st19 = false := by"
+    },
+    {
+      "warning_line": 5170,
+      "declaration_line": 5172,
+      "name": "ok20",
+      "old": "def ok20 : bitSearch source target 19 8 st20 = false := by",
+      "new": "theorem ok20 : bitSearch source target 19 8 st20 = false := by"
+    },
+    {
+      "warning_line": 5175,
+      "declaration_line": 5177,
+      "name": "ok21",
+      "old": "def ok21 : bitSearch source target 19 9 st21 = false := by",
+      "new": "theorem ok21 : bitSearch source target 19 9 st21 = false := by"
+    },
+    {
+      "warning_line": 5218,
+      "declaration_line": 5220,
+      "name": "ok22",
+      "old": "def ok22 : bitSearch source target 19 8 st22 = false := by",
+      "new": "theorem ok22 : bitSearch source target 19 8 st22 = false := by"
+    },
+    {
+      "warning_line": 5223,
+      "declaration_line": 5225,
+      "name": "ok23",
+      "old": "def ok23 : bitSearch source target 19 8 st23 = false := by",
+      "new": "theorem ok23 : bitSearch source target 19 8 st23 = false := by"
+    },
+    {
+      "warning_line": 5228,
+      "declaration_line": 5230,
+      "name": "ok24",
+      "old": "def ok24 : bitSearch source target 19 8 st24 = false := by",
+      "new": "theorem ok24 : bitSearch source target 19 8 st24 = false := by"
+    },
+    {
+      "warning_line": 5233,
+      "declaration_line": 5235,
+      "name": "ok25",
+      "old": "def ok25 : bitSearch source target 19 8 st25 = false := by",
+      "new": "theorem ok25 : bitSearch source target 19 8 st25 = false := by"
+    },
+    {
+      "warning_line": 5238,
+      "declaration_line": 5240,
+      "name": "ok26",
+      "old": "def ok26 : bitSearch source target 19 9 st26 = false := by",
+      "new": "theorem ok26 : bitSearch source target 19 9 st26 = false := by"
+    },
+    {
+      "warning_line": 5281,
+      "declaration_line": 5283,
+      "name": "ok27",
+      "old": "def ok27 : bitSearch source target 19 8 st27 = false := by",
+      "new": "theorem ok27 : bitSearch source target 19 8 st27 = false := by"
+    },
+    {
+      "warning_line": 5286,
+      "declaration_line": 5288,
+      "name": "ok28",
+      "old": "def ok28 : bitSearch source target 19 8 st28 = false := by",
+      "new": "theorem ok28 : bitSearch source target 19 8 st28 = false := by"
+    },
+    {
+      "warning_line": 5291,
+      "declaration_line": 5293,
+      "name": "ok29",
+      "old": "def ok29 : bitSearch source target 19 8 st29 = false := by",
+      "new": "theorem ok29 : bitSearch source target 19 8 st29 = false := by"
+    },
+    {
+      "warning_line": 5296,
+      "declaration_line": 5298,
+      "name": "ok30",
+      "old": "def ok30 : bitSearch source target 19 8 st30 = false := by",
+      "new": "theorem ok30 : bitSearch source target 19 8 st30 = false := by"
+    },
+    {
+      "warning_line": 5301,
+      "declaration_line": 5303,
+      "name": "ok31",
+      "old": "def ok31 : bitSearch source target 19 9 st31 = false := by",
+      "new": "theorem ok31 : bitSearch source target 19 9 st31 = false := by"
+    },
+    {
+      "warning_line": 5344,
+      "declaration_line": 5346,
+      "name": "ok32",
+      "old": "def ok32 : bitSearch source target 19 9 st32 = false := by",
+      "new": "theorem ok32 : bitSearch source target 19 9 st32 = false := by"
+    },
+    {
+      "warning_line": 5349,
+      "declaration_line": 5351,
+      "name": "ok33",
+      "old": "def ok33 : bitSearch source target 19 8 st33 = false := by",
+      "new": "theorem ok33 : bitSearch source target 19 8 st33 = false := by"
+    },
+    {
+      "warning_line": 5354,
+      "declaration_line": 5356,
+      "name": "ok34",
+      "old": "def ok34 : bitSearch source target 19 8 st34 = false := by",
+      "new": "theorem ok34 : bitSearch source target 19 8 st34 = false := by"
+    },
+    {
+      "warning_line": 5359,
+      "declaration_line": 5361,
+      "name": "ok35",
+      "old": "def ok35 : bitSearch source target 19 8 st35 = false := by",
+      "new": "theorem ok35 : bitSearch source target 19 8 st35 = false := by"
+    },
+    {
+      "warning_line": 5364,
+      "declaration_line": 5366,
+      "name": "ok36",
+      "old": "def ok36 : bitSearch source target 19 8 st36 = false := by",
+      "new": "theorem ok36 : bitSearch source target 19 8 st36 = false := by"
+    },
+    {
+      "warning_line": 5369,
+      "declaration_line": 5371,
+      "name": "ok37",
+      "old": "def ok37 : bitSearch source target 19 9 st37 = false := by",
+      "new": "theorem ok37 : bitSearch source target 19 9 st37 = false := by"
+    },
+    {
+      "warning_line": 5415,
+      "declaration_line": 5417,
+      "name": "ok38",
+      "old": "def ok38 : bitSearch source target 19 8 st38 = false := by",
+      "new": "theorem ok38 : bitSearch source target 19 8 st38 = false := by"
+    },
+    {
+      "warning_line": 5420,
+      "declaration_line": 5422,
+      "name": "ok39",
+      "old": "def ok39 : bitSearch source target 19 8 st39 = false := by",
+      "new": "theorem ok39 : bitSearch source target 19 8 st39 = false := by"
+    },
+    {
+      "warning_line": 5425,
+      "declaration_line": 5427,
+      "name": "ok40",
+      "old": "def ok40 : bitSearch source target 19 8 st40 = false := by",
+      "new": "theorem ok40 : bitSearch source target 19 8 st40 = false := by"
+    },
+    {
+      "warning_line": 5430,
+      "declaration_line": 5432,
+      "name": "ok41",
+      "old": "def ok41 : bitSearch source target 19 8 st41 = false := by",
+      "new": "theorem ok41 : bitSearch source target 19 8 st41 = false := by"
+    },
+    {
+      "warning_line": 5435,
+      "declaration_line": 5437,
+      "name": "ok42",
+      "old": "def ok42 : bitSearch source target 19 9 st42 = false := by",
+      "new": "theorem ok42 : bitSearch source target 19 9 st42 = false := by"
+    },
+    {
+      "warning_line": 5481,
+      "declaration_line": 5483,
+      "name": "ok43",
+      "old": "def ok43 : bitSearch source target 19 8 st43 = false := by",
+      "new": "theorem ok43 : bitSearch source target 19 8 st43 = false := by"
+    },
+    {
+      "warning_line": 5486,
+      "declaration_line": 5488,
+      "name": "ok44",
+      "old": "def ok44 : bitSearch source target 19 9 st44 = false := by",
+      "new": "theorem ok44 : bitSearch source target 19 9 st44 = false := by"
+    },
+    {
+      "warning_line": 5523,
+      "declaration_line": 5525,
+      "name": "ok45",
+      "old": "def ok45 : bitSearch source target 19 8 st45 = false := by",
+      "new": "theorem ok45 : bitSearch source target 19 8 st45 = false := by"
+    },
+    {
+      "warning_line": 5528,
+      "declaration_line": 5530,
+      "name": "ok46",
+      "old": "def ok46 : bitSearch source target 19 9 st46 = false := by",
+      "new": "theorem ok46 : bitSearch source target 19 9 st46 = false := by"
+    },
+    {
+      "warning_line": 5565,
+      "declaration_line": 5567,
+      "name": "ok47",
+      "old": "def ok47 : bitSearch source target 19 9 st47 = false := by",
+      "new": "theorem ok47 : bitSearch source target 19 9 st47 = false := by"
+    },
+    {
+      "warning_line": 5602,
+      "declaration_line": 5604,
+      "name": "ok48",
+      "old": "def ok48 : bitSearch source target 19 8 st48 = false := by",
+      "new": "theorem ok48 : bitSearch source target 19 8 st48 = false := by"
+    },
+    {
+      "warning_line": 5607,
+      "declaration_line": 5609,
+      "name": "ok49",
+      "old": "def ok49 : bitSearch source target 19 9 st49 = false := by",
+      "new": "theorem ok49 : bitSearch source target 19 9 st49 = false := by"
+    },
+    {
+      "warning_line": 5644,
+      "declaration_line": 5646,
+      "name": "ok50",
+      "old": "def ok50 : bitSearch source target 19 9 st50 = false := by",
+      "new": "theorem ok50 : bitSearch source target 19 9 st50 = false := by"
+    },
+    {
+      "warning_line": 5681,
+      "declaration_line": 5683,
+      "name": "ok51",
+      "old": "def ok51 : bitSearch source target 19 8 st51 = false := by",
+      "new": "theorem ok51 : bitSearch source target 19 8 st51 = false := by"
+    },
+    {
+      "warning_line": 5686,
+      "declaration_line": 5688,
+      "name": "ok52",
+      "old": "def ok52 : bitSearch source target 19 9 st52 = false := by",
+      "new": "theorem ok52 : bitSearch source target 19 9 st52 = false := by"
+    },
+    {
+      "warning_line": 5723,
+      "declaration_line": 5725,
+      "name": "ok53",
+      "old": "def ok53 : bitSearch source target 19 9 st53 = false := by",
+      "new": "theorem ok53 : bitSearch source target 19 9 st53 = false := by"
+    },
+    {
+      "warning_line": 5760,
+      "declaration_line": 5762,
+      "name": "ok54",
+      "old": "def ok54 : bitSearch source target 19 9 st54 = false := by",
+      "new": "theorem ok54 : bitSearch source target 19 9 st54 = false := by"
+    },
+    {
+      "warning_line": 5797,
+      "declaration_line": 5799,
+      "name": "ok55",
+      "old": "def ok55 : bitSearch source target 19 10 st55 = false := by",
+      "new": "theorem ok55 : bitSearch source target 19 10 st55 = false := by"
+    },
+    {
+      "warning_line": 5908,
+      "declaration_line": 5910,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 9 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 9 st0 = false := by"
+    },
+    {
+      "warning_line": 5913,
+      "declaration_line": 5915,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 9 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 9 st1 = false := by"
+    },
+    {
+      "warning_line": 5918,
+      "declaration_line": 5920,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 9 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 9 st2 = false := by"
+    },
+    {
+      "warning_line": 5923,
+      "declaration_line": 5925,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 9 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 9 st3 = false := by"
+    },
+    {
+      "warning_line": 5928,
+      "declaration_line": 5930,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 9 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 9 st4 = false := by"
+    },
+    {
+      "warning_line": 5933,
+      "declaration_line": 5935,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 9 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 9 st5 = false := by"
+    },
+    {
+      "warning_line": 5938,
+      "declaration_line": 5940,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 9 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 9 st6 = false := by"
+    },
+    {
+      "warning_line": 5943,
+      "declaration_line": 5945,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 9 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 9 st7 = false := by"
+    },
+    {
+      "warning_line": 5948,
+      "declaration_line": 5950,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 9 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 9 st8 = false := by"
+    },
+    {
+      "warning_line": 5953,
+      "declaration_line": 5955,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 9 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 9 st9 = false := by"
+    },
+    {
+      "warning_line": 5958,
+      "declaration_line": 5960,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 9 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 9 st10 = false := by"
+    },
+    {
+      "warning_line": 5963,
+      "declaration_line": 5965,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 9 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 9 st11 = false := by"
+    },
+    {
+      "warning_line": 5968,
+      "declaration_line": 5970,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 9 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 9 st12 = false := by"
+    },
+    {
+      "warning_line": 5973,
+      "declaration_line": 5975,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 9 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 9 st13 = false := by"
+    },
+    {
+      "warning_line": 5978,
+      "declaration_line": 5980,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 9 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 9 st14 = false := by"
+    },
+    {
+      "warning_line": 5983,
+      "declaration_line": 5985,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 9 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 9 st15 = false := by"
+    },
+    {
+      "warning_line": 5988,
+      "declaration_line": 5990,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 9 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 9 st16 = false := by"
+    },
+    {
+      "warning_line": 5993,
+      "declaration_line": 5995,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 9 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 9 st17 = false := by"
+    },
+    {
+      "warning_line": 5998,
+      "declaration_line": 6000,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 9 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 9 st18 = false := by"
+    },
+    {
+      "warning_line": 6003,
+      "declaration_line": 6005,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 10 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 10 st19 = false := by"
+    },
+    {
+      "warning_line": 6114,
+      "declaration_line": 6116,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 9 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 9 st0 = false := by"
+    },
+    {
+      "warning_line": 6119,
+      "declaration_line": 6121,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 9 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 9 st1 = false := by"
+    },
+    {
+      "warning_line": 6124,
+      "declaration_line": 6126,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 9 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 9 st2 = false := by"
+    },
+    {
+      "warning_line": 6129,
+      "declaration_line": 6131,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 9 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 9 st3 = false := by"
+    },
+    {
+      "warning_line": 6134,
+      "declaration_line": 6136,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 9 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 9 st4 = false := by"
+    },
+    {
+      "warning_line": 6139,
+      "declaration_line": 6141,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 9 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 9 st5 = false := by"
+    },
+    {
+      "warning_line": 6144,
+      "declaration_line": 6146,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 9 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 9 st6 = false := by"
+    },
+    {
+      "warning_line": 6149,
+      "declaration_line": 6151,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 9 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 9 st7 = false := by"
+    },
+    {
+      "warning_line": 6154,
+      "declaration_line": 6156,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 9 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 9 st8 = false := by"
+    },
+    {
+      "warning_line": 6159,
+      "declaration_line": 6161,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 9 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 9 st9 = false := by"
+    },
+    {
+      "warning_line": 6164,
+      "declaration_line": 6166,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 9 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 9 st10 = false := by"
+    },
+    {
+      "warning_line": 6169,
+      "declaration_line": 6171,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 9 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 9 st11 = false := by"
+    },
+    {
+      "warning_line": 6174,
+      "declaration_line": 6176,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 9 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 9 st12 = false := by"
+    },
+    {
+      "warning_line": 6179,
+      "declaration_line": 6181,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 9 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 9 st13 = false := by"
+    },
+    {
+      "warning_line": 6184,
+      "declaration_line": 6186,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 9 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 9 st14 = false := by"
+    },
+    {
+      "warning_line": 6189,
+      "declaration_line": 6191,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 9 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 9 st15 = false := by"
+    },
+    {
+      "warning_line": 6194,
+      "declaration_line": 6196,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 9 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 9 st16 = false := by"
+    },
+    {
+      "warning_line": 6199,
+      "declaration_line": 6201,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 9 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 9 st17 = false := by"
+    },
+    {
+      "warning_line": 6204,
+      "declaration_line": 6206,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 9 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 9 st18 = false := by"
+    },
+    {
+      "warning_line": 6209,
+      "declaration_line": 6211,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 10 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 10 st19 = false := by"
+    },
+    {
+      "warning_line": 6320,
+      "declaration_line": 6322,
+      "name": "ok0",
+      "old": "def ok0 : bitSearch source target 19 9 st0 = false := by",
+      "new": "theorem ok0 : bitSearch source target 19 9 st0 = false := by"
+    },
+    {
+      "warning_line": 6325,
+      "declaration_line": 6327,
+      "name": "ok1",
+      "old": "def ok1 : bitSearch source target 19 9 st1 = false := by",
+      "new": "theorem ok1 : bitSearch source target 19 9 st1 = false := by"
+    },
+    {
+      "warning_line": 6330,
+      "declaration_line": 6332,
+      "name": "ok2",
+      "old": "def ok2 : bitSearch source target 19 9 st2 = false := by",
+      "new": "theorem ok2 : bitSearch source target 19 9 st2 = false := by"
+    },
+    {
+      "warning_line": 6335,
+      "declaration_line": 6337,
+      "name": "ok3",
+      "old": "def ok3 : bitSearch source target 19 9 st3 = false := by",
+      "new": "theorem ok3 : bitSearch source target 19 9 st3 = false := by"
+    },
+    {
+      "warning_line": 6340,
+      "declaration_line": 6342,
+      "name": "ok4",
+      "old": "def ok4 : bitSearch source target 19 9 st4 = false := by",
+      "new": "theorem ok4 : bitSearch source target 19 9 st4 = false := by"
+    },
+    {
+      "warning_line": 6345,
+      "declaration_line": 6347,
+      "name": "ok5",
+      "old": "def ok5 : bitSearch source target 19 9 st5 = false := by",
+      "new": "theorem ok5 : bitSearch source target 19 9 st5 = false := by"
+    },
+    {
+      "warning_line": 6350,
+      "declaration_line": 6352,
+      "name": "ok6",
+      "old": "def ok6 : bitSearch source target 19 9 st6 = false := by",
+      "new": "theorem ok6 : bitSearch source target 19 9 st6 = false := by"
+    },
+    {
+      "warning_line": 6355,
+      "declaration_line": 6357,
+      "name": "ok7",
+      "old": "def ok7 : bitSearch source target 19 9 st7 = false := by",
+      "new": "theorem ok7 : bitSearch source target 19 9 st7 = false := by"
+    },
+    {
+      "warning_line": 6360,
+      "declaration_line": 6362,
+      "name": "ok8",
+      "old": "def ok8 : bitSearch source target 19 9 st8 = false := by",
+      "new": "theorem ok8 : bitSearch source target 19 9 st8 = false := by"
+    },
+    {
+      "warning_line": 6365,
+      "declaration_line": 6367,
+      "name": "ok9",
+      "old": "def ok9 : bitSearch source target 19 9 st9 = false := by",
+      "new": "theorem ok9 : bitSearch source target 19 9 st9 = false := by"
+    },
+    {
+      "warning_line": 6370,
+      "declaration_line": 6372,
+      "name": "ok10",
+      "old": "def ok10 : bitSearch source target 19 9 st10 = false := by",
+      "new": "theorem ok10 : bitSearch source target 19 9 st10 = false := by"
+    },
+    {
+      "warning_line": 6375,
+      "declaration_line": 6377,
+      "name": "ok11",
+      "old": "def ok11 : bitSearch source target 19 9 st11 = false := by",
+      "new": "theorem ok11 : bitSearch source target 19 9 st11 = false := by"
+    },
+    {
+      "warning_line": 6380,
+      "declaration_line": 6382,
+      "name": "ok12",
+      "old": "def ok12 : bitSearch source target 19 9 st12 = false := by",
+      "new": "theorem ok12 : bitSearch source target 19 9 st12 = false := by"
+    },
+    {
+      "warning_line": 6385,
+      "declaration_line": 6387,
+      "name": "ok13",
+      "old": "def ok13 : bitSearch source target 19 9 st13 = false := by",
+      "new": "theorem ok13 : bitSearch source target 19 9 st13 = false := by"
+    },
+    {
+      "warning_line": 6390,
+      "declaration_line": 6392,
+      "name": "ok14",
+      "old": "def ok14 : bitSearch source target 19 9 st14 = false := by",
+      "new": "theorem ok14 : bitSearch source target 19 9 st14 = false := by"
+    },
+    {
+      "warning_line": 6395,
+      "declaration_line": 6397,
+      "name": "ok15",
+      "old": "def ok15 : bitSearch source target 19 9 st15 = false := by",
+      "new": "theorem ok15 : bitSearch source target 19 9 st15 = false := by"
+    },
+    {
+      "warning_line": 6400,
+      "declaration_line": 6402,
+      "name": "ok16",
+      "old": "def ok16 : bitSearch source target 19 9 st16 = false := by",
+      "new": "theorem ok16 : bitSearch source target 19 9 st16 = false := by"
+    },
+    {
+      "warning_line": 6405,
+      "declaration_line": 6407,
+      "name": "ok17",
+      "old": "def ok17 : bitSearch source target 19 9 st17 = false := by",
+      "new": "theorem ok17 : bitSearch source target 19 9 st17 = false := by"
+    },
+    {
+      "warning_line": 6410,
+      "declaration_line": 6412,
+      "name": "ok18",
+      "old": "def ok18 : bitSearch source target 19 9 st18 = false := by",
+      "new": "theorem ok18 : bitSearch source target 19 9 st18 = false := by"
+    },
+    {
+      "warning_line": 6415,
+      "declaration_line": 6417,
+      "name": "ok19",
+      "old": "def ok19 : bitSearch source target 19 10 st19 = false := by",
+      "new": "theorem ok19 : bitSearch source target 19 10 st19 = false := by"
+    },
+    {
+      "warning_line": 6570,
+      "declaration_line": 6570,
+      "name": "reject_A02404_0_0",
+      "old": "def reject_A02404_0_0 : NoEmbed (rowGraph rows_A02404_0_0) Order10Common.target := by",
+      "new": "theorem reject_A02404_0_0 : NoEmbed (rowGraph rows_A02404_0_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6574,
+      "declaration_line": 6574,
+      "name": "reject_A02404_1_0",
+      "old": "def reject_A02404_1_0 : NoEmbed (rowGraph rows_A02404_1_0) Order10Common.target := by",
+      "new": "theorem reject_A02404_1_0 : NoEmbed (rowGraph rows_A02404_1_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6578,
+      "declaration_line": 6578,
+      "name": "reject_A02404_1_1",
+      "old": "def reject_A02404_1_1 : NoEmbed (rowGraph rows_A02404_1_1) Order10Common.target := by",
+      "new": "theorem reject_A02404_1_1 : NoEmbed (rowGraph rows_A02404_1_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6582,
+      "declaration_line": 6582,
+      "name": "reject_A02404_1_2",
+      "old": "def reject_A02404_1_2 : NoEmbed (rowGraph rows_A02404_1_2) Order10Common.target := by",
+      "new": "theorem reject_A02404_1_2 : NoEmbed (rowGraph rows_A02404_1_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6586,
+      "declaration_line": 6586,
+      "name": "reject_A02404_1_3",
+      "old": "def reject_A02404_1_3 : NoEmbed (rowGraph rows_A02404_1_3) Order10Common.target := by",
+      "new": "theorem reject_A02404_1_3 : NoEmbed (rowGraph rows_A02404_1_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6590,
+      "declaration_line": 6590,
+      "name": "reject_A02404_1_4",
+      "old": "def reject_A02404_1_4 : NoEmbed (rowGraph rows_A02404_1_4) Order10Common.target := by",
+      "new": "theorem reject_A02404_1_4 : NoEmbed (rowGraph rows_A02404_1_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6594,
+      "declaration_line": 6594,
+      "name": "reject_A02404_2_0",
+      "old": "def reject_A02404_2_0 : NoEmbed (rowGraph rows_A02404_2_0) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_0 : NoEmbed (rowGraph rows_A02404_2_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6598,
+      "declaration_line": 6598,
+      "name": "reject_A02404_2_1",
+      "old": "def reject_A02404_2_1 : NoEmbed (rowGraph rows_A02404_2_1) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_1 : NoEmbed (rowGraph rows_A02404_2_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6602,
+      "declaration_line": 6602,
+      "name": "reject_A02404_2_2",
+      "old": "def reject_A02404_2_2 : NoEmbed (rowGraph rows_A02404_2_2) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_2 : NoEmbed (rowGraph rows_A02404_2_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6606,
+      "declaration_line": 6606,
+      "name": "reject_A02404_2_3",
+      "old": "def reject_A02404_2_3 : NoEmbed (rowGraph rows_A02404_2_3) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_3 : NoEmbed (rowGraph rows_A02404_2_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6610,
+      "declaration_line": 6610,
+      "name": "reject_A02404_2_4",
+      "old": "def reject_A02404_2_4 : NoEmbed (rowGraph rows_A02404_2_4) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_4 : NoEmbed (rowGraph rows_A02404_2_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6614,
+      "declaration_line": 6614,
+      "name": "reject_A02404_2_5",
+      "old": "def reject_A02404_2_5 : NoEmbed (rowGraph rows_A02404_2_5) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_5 : NoEmbed (rowGraph rows_A02404_2_5) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6618,
+      "declaration_line": 6618,
+      "name": "reject_A02404_2_6",
+      "old": "def reject_A02404_2_6 : NoEmbed (rowGraph rows_A02404_2_6) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_6 : NoEmbed (rowGraph rows_A02404_2_6) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6622,
+      "declaration_line": 6622,
+      "name": "reject_A02404_2_7",
+      "old": "def reject_A02404_2_7 : NoEmbed (rowGraph rows_A02404_2_7) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_7 : NoEmbed (rowGraph rows_A02404_2_7) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6626,
+      "declaration_line": 6626,
+      "name": "reject_A02404_2_8",
+      "old": "def reject_A02404_2_8 : NoEmbed (rowGraph rows_A02404_2_8) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_8 : NoEmbed (rowGraph rows_A02404_2_8) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6630,
+      "declaration_line": 6630,
+      "name": "reject_A02404_2_9",
+      "old": "def reject_A02404_2_9 : NoEmbed (rowGraph rows_A02404_2_9) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_9 : NoEmbed (rowGraph rows_A02404_2_9) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6634,
+      "declaration_line": 6634,
+      "name": "reject_A02404_2_10",
+      "old": "def reject_A02404_2_10 : NoEmbed (rowGraph rows_A02404_2_10) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_10 : NoEmbed (rowGraph rows_A02404_2_10) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6638,
+      "declaration_line": 6638,
+      "name": "reject_A02404_2_11",
+      "old": "def reject_A02404_2_11 : NoEmbed (rowGraph rows_A02404_2_11) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_11 : NoEmbed (rowGraph rows_A02404_2_11) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6642,
+      "declaration_line": 6642,
+      "name": "reject_A02404_2_12",
+      "old": "def reject_A02404_2_12 : NoEmbed (rowGraph rows_A02404_2_12) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_12 : NoEmbed (rowGraph rows_A02404_2_12) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6646,
+      "declaration_line": 6646,
+      "name": "reject_A02404_2_13",
+      "old": "def reject_A02404_2_13 : NoEmbed (rowGraph rows_A02404_2_13) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_13 : NoEmbed (rowGraph rows_A02404_2_13) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6650,
+      "declaration_line": 6650,
+      "name": "reject_A02404_2_14",
+      "old": "def reject_A02404_2_14 : NoEmbed (rowGraph rows_A02404_2_14) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_14 : NoEmbed (rowGraph rows_A02404_2_14) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6654,
+      "declaration_line": 6654,
+      "name": "reject_A02404_2_15",
+      "old": "def reject_A02404_2_15 : NoEmbed (rowGraph rows_A02404_2_15) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_15 : NoEmbed (rowGraph rows_A02404_2_15) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6658,
+      "declaration_line": 6658,
+      "name": "reject_A02404_2_16",
+      "old": "def reject_A02404_2_16 : NoEmbed (rowGraph rows_A02404_2_16) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_16 : NoEmbed (rowGraph rows_A02404_2_16) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6662,
+      "declaration_line": 6662,
+      "name": "reject_A02404_2_17",
+      "old": "def reject_A02404_2_17 : NoEmbed (rowGraph rows_A02404_2_17) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_17 : NoEmbed (rowGraph rows_A02404_2_17) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6666,
+      "declaration_line": 6666,
+      "name": "reject_A02404_2_18",
+      "old": "def reject_A02404_2_18 : NoEmbed (rowGraph rows_A02404_2_18) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_18 : NoEmbed (rowGraph rows_A02404_2_18) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6670,
+      "declaration_line": 6670,
+      "name": "reject_A02404_2_19",
+      "old": "def reject_A02404_2_19 : NoEmbed (rowGraph rows_A02404_2_19) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_19 : NoEmbed (rowGraph rows_A02404_2_19) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6674,
+      "declaration_line": 6674,
+      "name": "reject_A02404_2_20",
+      "old": "def reject_A02404_2_20 : NoEmbed (rowGraph rows_A02404_2_20) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_20 : NoEmbed (rowGraph rows_A02404_2_20) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6678,
+      "declaration_line": 6678,
+      "name": "reject_A02404_2_21",
+      "old": "def reject_A02404_2_21 : NoEmbed (rowGraph rows_A02404_2_21) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_21 : NoEmbed (rowGraph rows_A02404_2_21) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6682,
+      "declaration_line": 6682,
+      "name": "reject_A02404_2_22",
+      "old": "def reject_A02404_2_22 : NoEmbed (rowGraph rows_A02404_2_22) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_22 : NoEmbed (rowGraph rows_A02404_2_22) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6686,
+      "declaration_line": 6686,
+      "name": "reject_A02404_2_23",
+      "old": "def reject_A02404_2_23 : NoEmbed (rowGraph rows_A02404_2_23) Order10Common.target := by",
+      "new": "theorem reject_A02404_2_23 : NoEmbed (rowGraph rows_A02404_2_23) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6690,
+      "declaration_line": 6690,
+      "name": "reject_A02404_3_0",
+      "old": "def reject_A02404_3_0 : NoEmbed (rowGraph rows_A02404_3_0) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_0 : NoEmbed (rowGraph rows_A02404_3_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6694,
+      "declaration_line": 6694,
+      "name": "reject_A02404_3_1",
+      "old": "def reject_A02404_3_1 : NoEmbed (rowGraph rows_A02404_3_1) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_1 : NoEmbed (rowGraph rows_A02404_3_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6698,
+      "declaration_line": 6698,
+      "name": "reject_A02404_3_2",
+      "old": "def reject_A02404_3_2 : NoEmbed (rowGraph rows_A02404_3_2) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_2 : NoEmbed (rowGraph rows_A02404_3_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6702,
+      "declaration_line": 6702,
+      "name": "reject_A02404_3_3",
+      "old": "def reject_A02404_3_3 : NoEmbed (rowGraph rows_A02404_3_3) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_3 : NoEmbed (rowGraph rows_A02404_3_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6706,
+      "declaration_line": 6706,
+      "name": "reject_A02404_3_4",
+      "old": "def reject_A02404_3_4 : NoEmbed (rowGraph rows_A02404_3_4) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_4 : NoEmbed (rowGraph rows_A02404_3_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6710,
+      "declaration_line": 6710,
+      "name": "reject_A02404_3_5",
+      "old": "def reject_A02404_3_5 : NoEmbed (rowGraph rows_A02404_3_5) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_5 : NoEmbed (rowGraph rows_A02404_3_5) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6714,
+      "declaration_line": 6714,
+      "name": "reject_A02404_3_6",
+      "old": "def reject_A02404_3_6 : NoEmbed (rowGraph rows_A02404_3_6) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_6 : NoEmbed (rowGraph rows_A02404_3_6) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6718,
+      "declaration_line": 6718,
+      "name": "reject_A02404_3_7",
+      "old": "def reject_A02404_3_7 : NoEmbed (rowGraph rows_A02404_3_7) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_7 : NoEmbed (rowGraph rows_A02404_3_7) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6722,
+      "declaration_line": 6722,
+      "name": "reject_A02404_3_8",
+      "old": "def reject_A02404_3_8 : NoEmbed (rowGraph rows_A02404_3_8) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_8 : NoEmbed (rowGraph rows_A02404_3_8) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6726,
+      "declaration_line": 6726,
+      "name": "reject_A02404_3_9",
+      "old": "def reject_A02404_3_9 : NoEmbed (rowGraph rows_A02404_3_9) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_9 : NoEmbed (rowGraph rows_A02404_3_9) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6730,
+      "declaration_line": 6730,
+      "name": "reject_A02404_3_10",
+      "old": "def reject_A02404_3_10 : NoEmbed (rowGraph rows_A02404_3_10) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_10 : NoEmbed (rowGraph rows_A02404_3_10) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6734,
+      "declaration_line": 6734,
+      "name": "reject_A02404_3_11",
+      "old": "def reject_A02404_3_11 : NoEmbed (rowGraph rows_A02404_3_11) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_11 : NoEmbed (rowGraph rows_A02404_3_11) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6738,
+      "declaration_line": 6738,
+      "name": "reject_A02404_3_12",
+      "old": "def reject_A02404_3_12 : NoEmbed (rowGraph rows_A02404_3_12) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_12 : NoEmbed (rowGraph rows_A02404_3_12) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6742,
+      "declaration_line": 6742,
+      "name": "reject_A02404_3_13",
+      "old": "def reject_A02404_3_13 : NoEmbed (rowGraph rows_A02404_3_13) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_13 : NoEmbed (rowGraph rows_A02404_3_13) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6746,
+      "declaration_line": 6746,
+      "name": "reject_A02404_3_14",
+      "old": "def reject_A02404_3_14 : NoEmbed (rowGraph rows_A02404_3_14) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_14 : NoEmbed (rowGraph rows_A02404_3_14) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6750,
+      "declaration_line": 6750,
+      "name": "reject_A02404_3_15",
+      "old": "def reject_A02404_3_15 : NoEmbed (rowGraph rows_A02404_3_15) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_15 : NoEmbed (rowGraph rows_A02404_3_15) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6754,
+      "declaration_line": 6754,
+      "name": "reject_A02404_3_16",
+      "old": "def reject_A02404_3_16 : NoEmbed (rowGraph rows_A02404_3_16) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_16 : NoEmbed (rowGraph rows_A02404_3_16) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6758,
+      "declaration_line": 6758,
+      "name": "reject_A02404_3_17",
+      "old": "def reject_A02404_3_17 : NoEmbed (rowGraph rows_A02404_3_17) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_17 : NoEmbed (rowGraph rows_A02404_3_17) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6762,
+      "declaration_line": 6762,
+      "name": "reject_A02404_3_18",
+      "old": "def reject_A02404_3_18 : NoEmbed (rowGraph rows_A02404_3_18) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_18 : NoEmbed (rowGraph rows_A02404_3_18) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6766,
+      "declaration_line": 6766,
+      "name": "reject_A02404_3_19",
+      "old": "def reject_A02404_3_19 : NoEmbed (rowGraph rows_A02404_3_19) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_19 : NoEmbed (rowGraph rows_A02404_3_19) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6770,
+      "declaration_line": 6770,
+      "name": "reject_A02404_3_20",
+      "old": "def reject_A02404_3_20 : NoEmbed (rowGraph rows_A02404_3_20) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_20 : NoEmbed (rowGraph rows_A02404_3_20) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6774,
+      "declaration_line": 6774,
+      "name": "reject_A02404_3_21",
+      "old": "def reject_A02404_3_21 : NoEmbed (rowGraph rows_A02404_3_21) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_21 : NoEmbed (rowGraph rows_A02404_3_21) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6778,
+      "declaration_line": 6778,
+      "name": "reject_A02404_3_22",
+      "old": "def reject_A02404_3_22 : NoEmbed (rowGraph rows_A02404_3_22) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_22 : NoEmbed (rowGraph rows_A02404_3_22) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6782,
+      "declaration_line": 6782,
+      "name": "reject_A02404_3_23",
+      "old": "def reject_A02404_3_23 : NoEmbed (rowGraph rows_A02404_3_23) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_23 : NoEmbed (rowGraph rows_A02404_3_23) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6786,
+      "declaration_line": 6786,
+      "name": "reject_A02404_3_24",
+      "old": "def reject_A02404_3_24 : NoEmbed (rowGraph rows_A02404_3_24) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_24 : NoEmbed (rowGraph rows_A02404_3_24) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6790,
+      "declaration_line": 6790,
+      "name": "reject_A02404_3_25",
+      "old": "def reject_A02404_3_25 : NoEmbed (rowGraph rows_A02404_3_25) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_25 : NoEmbed (rowGraph rows_A02404_3_25) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6794,
+      "declaration_line": 6794,
+      "name": "reject_A02404_3_26",
+      "old": "def reject_A02404_3_26 : NoEmbed (rowGraph rows_A02404_3_26) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_26 : NoEmbed (rowGraph rows_A02404_3_26) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6798,
+      "declaration_line": 6798,
+      "name": "reject_A02404_3_27",
+      "old": "def reject_A02404_3_27 : NoEmbed (rowGraph rows_A02404_3_27) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_27 : NoEmbed (rowGraph rows_A02404_3_27) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6802,
+      "declaration_line": 6802,
+      "name": "reject_A02404_3_28",
+      "old": "def reject_A02404_3_28 : NoEmbed (rowGraph rows_A02404_3_28) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_28 : NoEmbed (rowGraph rows_A02404_3_28) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6806,
+      "declaration_line": 6806,
+      "name": "reject_A02404_3_29",
+      "old": "def reject_A02404_3_29 : NoEmbed (rowGraph rows_A02404_3_29) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_29 : NoEmbed (rowGraph rows_A02404_3_29) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6810,
+      "declaration_line": 6810,
+      "name": "reject_A02404_3_30",
+      "old": "def reject_A02404_3_30 : NoEmbed (rowGraph rows_A02404_3_30) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_30 : NoEmbed (rowGraph rows_A02404_3_30) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6814,
+      "declaration_line": 6814,
+      "name": "reject_A02404_3_31",
+      "old": "def reject_A02404_3_31 : NoEmbed (rowGraph rows_A02404_3_31) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_31 : NoEmbed (rowGraph rows_A02404_3_31) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6818,
+      "declaration_line": 6818,
+      "name": "reject_A02404_3_32",
+      "old": "def reject_A02404_3_32 : NoEmbed (rowGraph rows_A02404_3_32) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_32 : NoEmbed (rowGraph rows_A02404_3_32) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6822,
+      "declaration_line": 6822,
+      "name": "reject_A02404_3_33",
+      "old": "def reject_A02404_3_33 : NoEmbed (rowGraph rows_A02404_3_33) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_33 : NoEmbed (rowGraph rows_A02404_3_33) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6826,
+      "declaration_line": 6826,
+      "name": "reject_A02404_3_34",
+      "old": "def reject_A02404_3_34 : NoEmbed (rowGraph rows_A02404_3_34) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_34 : NoEmbed (rowGraph rows_A02404_3_34) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6830,
+      "declaration_line": 6830,
+      "name": "reject_A02404_3_35",
+      "old": "def reject_A02404_3_35 : NoEmbed (rowGraph rows_A02404_3_35) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_35 : NoEmbed (rowGraph rows_A02404_3_35) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6834,
+      "declaration_line": 6834,
+      "name": "reject_A02404_3_36",
+      "old": "def reject_A02404_3_36 : NoEmbed (rowGraph rows_A02404_3_36) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_36 : NoEmbed (rowGraph rows_A02404_3_36) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6838,
+      "declaration_line": 6838,
+      "name": "reject_A02404_3_37",
+      "old": "def reject_A02404_3_37 : NoEmbed (rowGraph rows_A02404_3_37) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_37 : NoEmbed (rowGraph rows_A02404_3_37) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6842,
+      "declaration_line": 6842,
+      "name": "reject_A02404_3_38",
+      "old": "def reject_A02404_3_38 : NoEmbed (rowGraph rows_A02404_3_38) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_38 : NoEmbed (rowGraph rows_A02404_3_38) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6846,
+      "declaration_line": 6846,
+      "name": "reject_A02404_3_39",
+      "old": "def reject_A02404_3_39 : NoEmbed (rowGraph rows_A02404_3_39) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_39 : NoEmbed (rowGraph rows_A02404_3_39) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6850,
+      "declaration_line": 6850,
+      "name": "reject_A02404_3_40",
+      "old": "def reject_A02404_3_40 : NoEmbed (rowGraph rows_A02404_3_40) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_40 : NoEmbed (rowGraph rows_A02404_3_40) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6854,
+      "declaration_line": 6854,
+      "name": "reject_A02404_3_41",
+      "old": "def reject_A02404_3_41 : NoEmbed (rowGraph rows_A02404_3_41) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_41 : NoEmbed (rowGraph rows_A02404_3_41) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6858,
+      "declaration_line": 6858,
+      "name": "reject_A02404_3_42",
+      "old": "def reject_A02404_3_42 : NoEmbed (rowGraph rows_A02404_3_42) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_42 : NoEmbed (rowGraph rows_A02404_3_42) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6862,
+      "declaration_line": 6862,
+      "name": "reject_A02404_3_43",
+      "old": "def reject_A02404_3_43 : NoEmbed (rowGraph rows_A02404_3_43) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_43 : NoEmbed (rowGraph rows_A02404_3_43) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6866,
+      "declaration_line": 6866,
+      "name": "reject_A02404_3_44",
+      "old": "def reject_A02404_3_44 : NoEmbed (rowGraph rows_A02404_3_44) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_44 : NoEmbed (rowGraph rows_A02404_3_44) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6870,
+      "declaration_line": 6870,
+      "name": "reject_A02404_3_45",
+      "old": "def reject_A02404_3_45 : NoEmbed (rowGraph rows_A02404_3_45) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_45 : NoEmbed (rowGraph rows_A02404_3_45) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6874,
+      "declaration_line": 6874,
+      "name": "reject_A02404_3_46",
+      "old": "def reject_A02404_3_46 : NoEmbed (rowGraph rows_A02404_3_46) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_46 : NoEmbed (rowGraph rows_A02404_3_46) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6878,
+      "declaration_line": 6878,
+      "name": "reject_A02404_3_47",
+      "old": "def reject_A02404_3_47 : NoEmbed (rowGraph rows_A02404_3_47) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_47 : NoEmbed (rowGraph rows_A02404_3_47) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6882,
+      "declaration_line": 6882,
+      "name": "reject_A02404_3_48",
+      "old": "def reject_A02404_3_48 : NoEmbed (rowGraph rows_A02404_3_48) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_48 : NoEmbed (rowGraph rows_A02404_3_48) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6886,
+      "declaration_line": 6886,
+      "name": "reject_A02404_3_49",
+      "old": "def reject_A02404_3_49 : NoEmbed (rowGraph rows_A02404_3_49) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_49 : NoEmbed (rowGraph rows_A02404_3_49) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6890,
+      "declaration_line": 6890,
+      "name": "reject_A02404_3_50",
+      "old": "def reject_A02404_3_50 : NoEmbed (rowGraph rows_A02404_3_50) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_50 : NoEmbed (rowGraph rows_A02404_3_50) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6894,
+      "declaration_line": 6894,
+      "name": "reject_A02404_3_51",
+      "old": "def reject_A02404_3_51 : NoEmbed (rowGraph rows_A02404_3_51) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_51 : NoEmbed (rowGraph rows_A02404_3_51) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6898,
+      "declaration_line": 6898,
+      "name": "reject_A02404_3_52",
+      "old": "def reject_A02404_3_52 : NoEmbed (rowGraph rows_A02404_3_52) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_52 : NoEmbed (rowGraph rows_A02404_3_52) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6902,
+      "declaration_line": 6902,
+      "name": "reject_A02404_3_53",
+      "old": "def reject_A02404_3_53 : NoEmbed (rowGraph rows_A02404_3_53) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_53 : NoEmbed (rowGraph rows_A02404_3_53) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6906,
+      "declaration_line": 6906,
+      "name": "reject_A02404_3_54",
+      "old": "def reject_A02404_3_54 : NoEmbed (rowGraph rows_A02404_3_54) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_54 : NoEmbed (rowGraph rows_A02404_3_54) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6910,
+      "declaration_line": 6910,
+      "name": "reject_A02404_3_55",
+      "old": "def reject_A02404_3_55 : NoEmbed (rowGraph rows_A02404_3_55) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_55 : NoEmbed (rowGraph rows_A02404_3_55) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6914,
+      "declaration_line": 6914,
+      "name": "reject_A02404_3_57",
+      "old": "def reject_A02404_3_57 : NoEmbed (rowGraph rows_A02404_3_57) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_57 : NoEmbed (rowGraph rows_A02404_3_57) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6918,
+      "declaration_line": 6918,
+      "name": "reject_A02404_3_58",
+      "old": "def reject_A02404_3_58 : NoEmbed (rowGraph rows_A02404_3_58) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_58 : NoEmbed (rowGraph rows_A02404_3_58) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6922,
+      "declaration_line": 6922,
+      "name": "reject_A02404_3_59",
+      "old": "def reject_A02404_3_59 : NoEmbed (rowGraph rows_A02404_3_59) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_59 : NoEmbed (rowGraph rows_A02404_3_59) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6926,
+      "declaration_line": 6926,
+      "name": "reject_A02404_3_60",
+      "old": "def reject_A02404_3_60 : NoEmbed (rowGraph rows_A02404_3_60) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_60 : NoEmbed (rowGraph rows_A02404_3_60) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6930,
+      "declaration_line": 6930,
+      "name": "reject_A02404_3_61",
+      "old": "def reject_A02404_3_61 : NoEmbed (rowGraph rows_A02404_3_61) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_61 : NoEmbed (rowGraph rows_A02404_3_61) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6934,
+      "declaration_line": 6934,
+      "name": "reject_A02404_3_62",
+      "old": "def reject_A02404_3_62 : NoEmbed (rowGraph rows_A02404_3_62) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_62 : NoEmbed (rowGraph rows_A02404_3_62) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6938,
+      "declaration_line": 6938,
+      "name": "reject_A02404_3_63",
+      "old": "def reject_A02404_3_63 : NoEmbed (rowGraph rows_A02404_3_63) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_63 : NoEmbed (rowGraph rows_A02404_3_63) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6942,
+      "declaration_line": 6942,
+      "name": "reject_A02404_3_64",
+      "old": "def reject_A02404_3_64 : NoEmbed (rowGraph rows_A02404_3_64) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_64 : NoEmbed (rowGraph rows_A02404_3_64) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6946,
+      "declaration_line": 6946,
+      "name": "reject_A02404_3_65",
+      "old": "def reject_A02404_3_65 : NoEmbed (rowGraph rows_A02404_3_65) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_65 : NoEmbed (rowGraph rows_A02404_3_65) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6950,
+      "declaration_line": 6950,
+      "name": "reject_A02404_3_66",
+      "old": "def reject_A02404_3_66 : NoEmbed (rowGraph rows_A02404_3_66) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_66 : NoEmbed (rowGraph rows_A02404_3_66) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6954,
+      "declaration_line": 6954,
+      "name": "reject_A02404_3_67",
+      "old": "def reject_A02404_3_67 : NoEmbed (rowGraph rows_A02404_3_67) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_67 : NoEmbed (rowGraph rows_A02404_3_67) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6958,
+      "declaration_line": 6958,
+      "name": "reject_A02404_3_68",
+      "old": "def reject_A02404_3_68 : NoEmbed (rowGraph rows_A02404_3_68) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_68 : NoEmbed (rowGraph rows_A02404_3_68) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6962,
+      "declaration_line": 6962,
+      "name": "reject_A02404_3_69",
+      "old": "def reject_A02404_3_69 : NoEmbed (rowGraph rows_A02404_3_69) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_69 : NoEmbed (rowGraph rows_A02404_3_69) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6966,
+      "declaration_line": 6966,
+      "name": "reject_A02404_3_70",
+      "old": "def reject_A02404_3_70 : NoEmbed (rowGraph rows_A02404_3_70) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_70 : NoEmbed (rowGraph rows_A02404_3_70) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6970,
+      "declaration_line": 6970,
+      "name": "reject_A02404_3_71",
+      "old": "def reject_A02404_3_71 : NoEmbed (rowGraph rows_A02404_3_71) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_71 : NoEmbed (rowGraph rows_A02404_3_71) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6974,
+      "declaration_line": 6974,
+      "name": "reject_A02404_3_73",
+      "old": "def reject_A02404_3_73 : NoEmbed (rowGraph rows_A02404_3_73) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_73 : NoEmbed (rowGraph rows_A02404_3_73) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6978,
+      "declaration_line": 6978,
+      "name": "reject_A02404_3_74",
+      "old": "def reject_A02404_3_74 : NoEmbed (rowGraph rows_A02404_3_74) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_74 : NoEmbed (rowGraph rows_A02404_3_74) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6982,
+      "declaration_line": 6982,
+      "name": "reject_A02404_3_75",
+      "old": "def reject_A02404_3_75 : NoEmbed (rowGraph rows_A02404_3_75) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_75 : NoEmbed (rowGraph rows_A02404_3_75) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6986,
+      "declaration_line": 6986,
+      "name": "reject_A02404_3_76",
+      "old": "def reject_A02404_3_76 : NoEmbed (rowGraph rows_A02404_3_76) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_76 : NoEmbed (rowGraph rows_A02404_3_76) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6990,
+      "declaration_line": 6990,
+      "name": "reject_A02404_3_77",
+      "old": "def reject_A02404_3_77 : NoEmbed (rowGraph rows_A02404_3_77) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_77 : NoEmbed (rowGraph rows_A02404_3_77) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6994,
+      "declaration_line": 6994,
+      "name": "reject_A02404_3_78",
+      "old": "def reject_A02404_3_78 : NoEmbed (rowGraph rows_A02404_3_78) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_78 : NoEmbed (rowGraph rows_A02404_3_78) Order10Common.target := by"
+    },
+    {
+      "warning_line": 6998,
+      "declaration_line": 6998,
+      "name": "reject_A02404_3_79",
+      "old": "def reject_A02404_3_79 : NoEmbed (rowGraph rows_A02404_3_79) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_79 : NoEmbed (rowGraph rows_A02404_3_79) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7002,
+      "declaration_line": 7002,
+      "name": "reject_A02404_3_80",
+      "old": "def reject_A02404_3_80 : NoEmbed (rowGraph rows_A02404_3_80) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_80 : NoEmbed (rowGraph rows_A02404_3_80) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7006,
+      "declaration_line": 7006,
+      "name": "reject_A02404_3_81",
+      "old": "def reject_A02404_3_81 : NoEmbed (rowGraph rows_A02404_3_81) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_81 : NoEmbed (rowGraph rows_A02404_3_81) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7010,
+      "declaration_line": 7010,
+      "name": "reject_A02404_3_82",
+      "old": "def reject_A02404_3_82 : NoEmbed (rowGraph rows_A02404_3_82) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_82 : NoEmbed (rowGraph rows_A02404_3_82) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7014,
+      "declaration_line": 7014,
+      "name": "reject_A02404_3_83",
+      "old": "def reject_A02404_3_83 : NoEmbed (rowGraph rows_A02404_3_83) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_83 : NoEmbed (rowGraph rows_A02404_3_83) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7018,
+      "declaration_line": 7018,
+      "name": "reject_A02404_3_84",
+      "old": "def reject_A02404_3_84 : NoEmbed (rowGraph rows_A02404_3_84) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_84 : NoEmbed (rowGraph rows_A02404_3_84) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7022,
+      "declaration_line": 7022,
+      "name": "reject_A02404_3_85",
+      "old": "def reject_A02404_3_85 : NoEmbed (rowGraph rows_A02404_3_85) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_85 : NoEmbed (rowGraph rows_A02404_3_85) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7026,
+      "declaration_line": 7026,
+      "name": "reject_A02404_3_86",
+      "old": "def reject_A02404_3_86 : NoEmbed (rowGraph rows_A02404_3_86) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_86 : NoEmbed (rowGraph rows_A02404_3_86) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7030,
+      "declaration_line": 7030,
+      "name": "reject_A02404_3_87",
+      "old": "def reject_A02404_3_87 : NoEmbed (rowGraph rows_A02404_3_87) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_87 : NoEmbed (rowGraph rows_A02404_3_87) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7034,
+      "declaration_line": 7034,
+      "name": "reject_A02404_3_88",
+      "old": "def reject_A02404_3_88 : NoEmbed (rowGraph rows_A02404_3_88) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_88 : NoEmbed (rowGraph rows_A02404_3_88) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7038,
+      "declaration_line": 7038,
+      "name": "reject_A02404_3_89",
+      "old": "def reject_A02404_3_89 : NoEmbed (rowGraph rows_A02404_3_89) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_89 : NoEmbed (rowGraph rows_A02404_3_89) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7042,
+      "declaration_line": 7042,
+      "name": "reject_A02404_3_90",
+      "old": "def reject_A02404_3_90 : NoEmbed (rowGraph rows_A02404_3_90) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_90 : NoEmbed (rowGraph rows_A02404_3_90) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7046,
+      "declaration_line": 7046,
+      "name": "reject_A02404_3_91",
+      "old": "def reject_A02404_3_91 : NoEmbed (rowGraph rows_A02404_3_91) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_91 : NoEmbed (rowGraph rows_A02404_3_91) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7050,
+      "declaration_line": 7050,
+      "name": "reject_A02404_3_92",
+      "old": "def reject_A02404_3_92 : NoEmbed (rowGraph rows_A02404_3_92) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_92 : NoEmbed (rowGraph rows_A02404_3_92) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7054,
+      "declaration_line": 7054,
+      "name": "reject_A02404_3_93",
+      "old": "def reject_A02404_3_93 : NoEmbed (rowGraph rows_A02404_3_93) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_93 : NoEmbed (rowGraph rows_A02404_3_93) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7058,
+      "declaration_line": 7058,
+      "name": "reject_A02404_3_95",
+      "old": "def reject_A02404_3_95 : NoEmbed (rowGraph rows_A02404_3_95) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_95 : NoEmbed (rowGraph rows_A02404_3_95) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7062,
+      "declaration_line": 7062,
+      "name": "reject_A02404_3_96",
+      "old": "def reject_A02404_3_96 : NoEmbed (rowGraph rows_A02404_3_96) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_96 : NoEmbed (rowGraph rows_A02404_3_96) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7066,
+      "declaration_line": 7066,
+      "name": "reject_A02404_3_97",
+      "old": "def reject_A02404_3_97 : NoEmbed (rowGraph rows_A02404_3_97) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_97 : NoEmbed (rowGraph rows_A02404_3_97) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7070,
+      "declaration_line": 7070,
+      "name": "reject_A02404_3_98",
+      "old": "def reject_A02404_3_98 : NoEmbed (rowGraph rows_A02404_3_98) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_98 : NoEmbed (rowGraph rows_A02404_3_98) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7074,
+      "declaration_line": 7074,
+      "name": "reject_A02404_3_99",
+      "old": "def reject_A02404_3_99 : NoEmbed (rowGraph rows_A02404_3_99) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_99 : NoEmbed (rowGraph rows_A02404_3_99) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7078,
+      "declaration_line": 7078,
+      "name": "reject_A02404_3_100",
+      "old": "def reject_A02404_3_100 : NoEmbed (rowGraph rows_A02404_3_100) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_100 : NoEmbed (rowGraph rows_A02404_3_100) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7082,
+      "declaration_line": 7082,
+      "name": "reject_A02404_3_101",
+      "old": "def reject_A02404_3_101 : NoEmbed (rowGraph rows_A02404_3_101) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_101 : NoEmbed (rowGraph rows_A02404_3_101) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7086,
+      "declaration_line": 7086,
+      "name": "reject_A02404_3_102",
+      "old": "def reject_A02404_3_102 : NoEmbed (rowGraph rows_A02404_3_102) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_102 : NoEmbed (rowGraph rows_A02404_3_102) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7090,
+      "declaration_line": 7090,
+      "name": "reject_A02404_3_104",
+      "old": "def reject_A02404_3_104 : NoEmbed (rowGraph rows_A02404_3_104) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_104 : NoEmbed (rowGraph rows_A02404_3_104) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7094,
+      "declaration_line": 7094,
+      "name": "reject_A02404_3_105",
+      "old": "def reject_A02404_3_105 : NoEmbed (rowGraph rows_A02404_3_105) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_105 : NoEmbed (rowGraph rows_A02404_3_105) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7098,
+      "declaration_line": 7098,
+      "name": "reject_A02404_3_107",
+      "old": "def reject_A02404_3_107 : NoEmbed (rowGraph rows_A02404_3_107) Order10Common.target := by",
+      "new": "theorem reject_A02404_3_107 : NoEmbed (rowGraph rows_A02404_3_107) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7102,
+      "declaration_line": 7102,
+      "name": "reject_A03304_0_0",
+      "old": "def reject_A03304_0_0 : NoEmbed (rowGraph rows_A03304_0_0) Order10Common.target := by",
+      "new": "theorem reject_A03304_0_0 : NoEmbed (rowGraph rows_A03304_0_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7106,
+      "declaration_line": 7106,
+      "name": "reject_A03304_1_0",
+      "old": "def reject_A03304_1_0 : NoEmbed (rowGraph rows_A03304_1_0) Order10Common.target := by",
+      "new": "theorem reject_A03304_1_0 : NoEmbed (rowGraph rows_A03304_1_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7110,
+      "declaration_line": 7110,
+      "name": "reject_A03304_1_1",
+      "old": "def reject_A03304_1_1 : NoEmbed (rowGraph rows_A03304_1_1) Order10Common.target := by",
+      "new": "theorem reject_A03304_1_1 : NoEmbed (rowGraph rows_A03304_1_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7114,
+      "declaration_line": 7114,
+      "name": "reject_A03304_1_2",
+      "old": "def reject_A03304_1_2 : NoEmbed (rowGraph rows_A03304_1_2) Order10Common.target := by",
+      "new": "theorem reject_A03304_1_2 : NoEmbed (rowGraph rows_A03304_1_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7118,
+      "declaration_line": 7118,
+      "name": "reject_A03304_1_3",
+      "old": "def reject_A03304_1_3 : NoEmbed (rowGraph rows_A03304_1_3) Order10Common.target := by",
+      "new": "theorem reject_A03304_1_3 : NoEmbed (rowGraph rows_A03304_1_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7122,
+      "declaration_line": 7122,
+      "name": "reject_A03304_1_4",
+      "old": "def reject_A03304_1_4 : NoEmbed (rowGraph rows_A03304_1_4) Order10Common.target := by",
+      "new": "theorem reject_A03304_1_4 : NoEmbed (rowGraph rows_A03304_1_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7126,
+      "declaration_line": 7126,
+      "name": "reject_A03304_2_0",
+      "old": "def reject_A03304_2_0 : NoEmbed (rowGraph rows_A03304_2_0) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_0 : NoEmbed (rowGraph rows_A03304_2_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7130,
+      "declaration_line": 7130,
+      "name": "reject_A03304_2_1",
+      "old": "def reject_A03304_2_1 : NoEmbed (rowGraph rows_A03304_2_1) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_1 : NoEmbed (rowGraph rows_A03304_2_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7134,
+      "declaration_line": 7134,
+      "name": "reject_A03304_2_2",
+      "old": "def reject_A03304_2_2 : NoEmbed (rowGraph rows_A03304_2_2) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_2 : NoEmbed (rowGraph rows_A03304_2_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7138,
+      "declaration_line": 7138,
+      "name": "reject_A03304_2_3",
+      "old": "def reject_A03304_2_3 : NoEmbed (rowGraph rows_A03304_2_3) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_3 : NoEmbed (rowGraph rows_A03304_2_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7142,
+      "declaration_line": 7142,
+      "name": "reject_A03304_2_4",
+      "old": "def reject_A03304_2_4 : NoEmbed (rowGraph rows_A03304_2_4) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_4 : NoEmbed (rowGraph rows_A03304_2_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7146,
+      "declaration_line": 7146,
+      "name": "reject_A03304_2_5",
+      "old": "def reject_A03304_2_5 : NoEmbed (rowGraph rows_A03304_2_5) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_5 : NoEmbed (rowGraph rows_A03304_2_5) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7150,
+      "declaration_line": 7150,
+      "name": "reject_A03304_2_6",
+      "old": "def reject_A03304_2_6 : NoEmbed (rowGraph rows_A03304_2_6) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_6 : NoEmbed (rowGraph rows_A03304_2_6) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7154,
+      "declaration_line": 7154,
+      "name": "reject_A03304_2_7",
+      "old": "def reject_A03304_2_7 : NoEmbed (rowGraph rows_A03304_2_7) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_7 : NoEmbed (rowGraph rows_A03304_2_7) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7158,
+      "declaration_line": 7158,
+      "name": "reject_A03304_2_8",
+      "old": "def reject_A03304_2_8 : NoEmbed (rowGraph rows_A03304_2_8) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_8 : NoEmbed (rowGraph rows_A03304_2_8) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7162,
+      "declaration_line": 7162,
+      "name": "reject_A03304_2_9",
+      "old": "def reject_A03304_2_9 : NoEmbed (rowGraph rows_A03304_2_9) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_9 : NoEmbed (rowGraph rows_A03304_2_9) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7166,
+      "declaration_line": 7166,
+      "name": "reject_A03304_2_10",
+      "old": "def reject_A03304_2_10 : NoEmbed (rowGraph rows_A03304_2_10) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_10 : NoEmbed (rowGraph rows_A03304_2_10) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7170,
+      "declaration_line": 7170,
+      "name": "reject_A03304_2_11",
+      "old": "def reject_A03304_2_11 : NoEmbed (rowGraph rows_A03304_2_11) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_11 : NoEmbed (rowGraph rows_A03304_2_11) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7174,
+      "declaration_line": 7174,
+      "name": "reject_A03304_2_12",
+      "old": "def reject_A03304_2_12 : NoEmbed (rowGraph rows_A03304_2_12) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_12 : NoEmbed (rowGraph rows_A03304_2_12) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7178,
+      "declaration_line": 7178,
+      "name": "reject_A03304_2_13",
+      "old": "def reject_A03304_2_13 : NoEmbed (rowGraph rows_A03304_2_13) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_13 : NoEmbed (rowGraph rows_A03304_2_13) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7182,
+      "declaration_line": 7182,
+      "name": "reject_A03304_2_14",
+      "old": "def reject_A03304_2_14 : NoEmbed (rowGraph rows_A03304_2_14) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_14 : NoEmbed (rowGraph rows_A03304_2_14) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7186,
+      "declaration_line": 7186,
+      "name": "reject_A03304_2_15",
+      "old": "def reject_A03304_2_15 : NoEmbed (rowGraph rows_A03304_2_15) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_15 : NoEmbed (rowGraph rows_A03304_2_15) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7190,
+      "declaration_line": 7190,
+      "name": "reject_A03304_2_16",
+      "old": "def reject_A03304_2_16 : NoEmbed (rowGraph rows_A03304_2_16) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_16 : NoEmbed (rowGraph rows_A03304_2_16) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7194,
+      "declaration_line": 7194,
+      "name": "reject_A03304_2_17",
+      "old": "def reject_A03304_2_17 : NoEmbed (rowGraph rows_A03304_2_17) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_17 : NoEmbed (rowGraph rows_A03304_2_17) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7198,
+      "declaration_line": 7198,
+      "name": "reject_A03304_2_18",
+      "old": "def reject_A03304_2_18 : NoEmbed (rowGraph rows_A03304_2_18) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_18 : NoEmbed (rowGraph rows_A03304_2_18) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7202,
+      "declaration_line": 7202,
+      "name": "reject_A03304_2_19",
+      "old": "def reject_A03304_2_19 : NoEmbed (rowGraph rows_A03304_2_19) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_19 : NoEmbed (rowGraph rows_A03304_2_19) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7206,
+      "declaration_line": 7206,
+      "name": "reject_A03304_2_20",
+      "old": "def reject_A03304_2_20 : NoEmbed (rowGraph rows_A03304_2_20) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_20 : NoEmbed (rowGraph rows_A03304_2_20) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7210,
+      "declaration_line": 7210,
+      "name": "reject_A03304_2_22",
+      "old": "def reject_A03304_2_22 : NoEmbed (rowGraph rows_A03304_2_22) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_22 : NoEmbed (rowGraph rows_A03304_2_22) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7214,
+      "declaration_line": 7214,
+      "name": "reject_A03304_2_23",
+      "old": "def reject_A03304_2_23 : NoEmbed (rowGraph rows_A03304_2_23) Order10Common.target := by",
+      "new": "theorem reject_A03304_2_23 : NoEmbed (rowGraph rows_A03304_2_23) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7218,
+      "declaration_line": 7218,
+      "name": "reject_A04114_0_0",
+      "old": "def reject_A04114_0_0 : NoEmbed (rowGraph rows_A04114_0_0) Order10Common.target := by",
+      "new": "theorem reject_A04114_0_0 : NoEmbed (rowGraph rows_A04114_0_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7222,
+      "declaration_line": 7222,
+      "name": "reject_A04114_1_0",
+      "old": "def reject_A04114_1_0 : NoEmbed (rowGraph rows_A04114_1_0) Order10Common.target := by",
+      "new": "theorem reject_A04114_1_0 : NoEmbed (rowGraph rows_A04114_1_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7226,
+      "declaration_line": 7226,
+      "name": "reject_A04114_1_1",
+      "old": "def reject_A04114_1_1 : NoEmbed (rowGraph rows_A04114_1_1) Order10Common.target := by",
+      "new": "theorem reject_A04114_1_1 : NoEmbed (rowGraph rows_A04114_1_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7230,
+      "declaration_line": 7230,
+      "name": "reject_A04114_1_2",
+      "old": "def reject_A04114_1_2 : NoEmbed (rowGraph rows_A04114_1_2) Order10Common.target := by",
+      "new": "theorem reject_A04114_1_2 : NoEmbed (rowGraph rows_A04114_1_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7234,
+      "declaration_line": 7234,
+      "name": "reject_A04114_1_3",
+      "old": "def reject_A04114_1_3 : NoEmbed (rowGraph rows_A04114_1_3) Order10Common.target := by",
+      "new": "theorem reject_A04114_1_3 : NoEmbed (rowGraph rows_A04114_1_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7238,
+      "declaration_line": 7238,
+      "name": "reject_A04114_1_4",
+      "old": "def reject_A04114_1_4 : NoEmbed (rowGraph rows_A04114_1_4) Order10Common.target := by",
+      "new": "theorem reject_A04114_1_4 : NoEmbed (rowGraph rows_A04114_1_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7242,
+      "declaration_line": 7242,
+      "name": "reject_A04114_2_0",
+      "old": "def reject_A04114_2_0 : NoEmbed (rowGraph rows_A04114_2_0) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_0 : NoEmbed (rowGraph rows_A04114_2_0) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7246,
+      "declaration_line": 7246,
+      "name": "reject_A04114_2_1",
+      "old": "def reject_A04114_2_1 : NoEmbed (rowGraph rows_A04114_2_1) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_1 : NoEmbed (rowGraph rows_A04114_2_1) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7250,
+      "declaration_line": 7250,
+      "name": "reject_A04114_2_2",
+      "old": "def reject_A04114_2_2 : NoEmbed (rowGraph rows_A04114_2_2) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_2 : NoEmbed (rowGraph rows_A04114_2_2) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7254,
+      "declaration_line": 7254,
+      "name": "reject_A04114_2_3",
+      "old": "def reject_A04114_2_3 : NoEmbed (rowGraph rows_A04114_2_3) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_3 : NoEmbed (rowGraph rows_A04114_2_3) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7258,
+      "declaration_line": 7258,
+      "name": "reject_A04114_2_4",
+      "old": "def reject_A04114_2_4 : NoEmbed (rowGraph rows_A04114_2_4) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_4 : NoEmbed (rowGraph rows_A04114_2_4) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7262,
+      "declaration_line": 7262,
+      "name": "reject_A04114_2_5",
+      "old": "def reject_A04114_2_5 : NoEmbed (rowGraph rows_A04114_2_5) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_5 : NoEmbed (rowGraph rows_A04114_2_5) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7266,
+      "declaration_line": 7266,
+      "name": "reject_A04114_2_6",
+      "old": "def reject_A04114_2_6 : NoEmbed (rowGraph rows_A04114_2_6) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_6 : NoEmbed (rowGraph rows_A04114_2_6) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7270,
+      "declaration_line": 7270,
+      "name": "reject_A04114_2_7",
+      "old": "def reject_A04114_2_7 : NoEmbed (rowGraph rows_A04114_2_7) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_7 : NoEmbed (rowGraph rows_A04114_2_7) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7274,
+      "declaration_line": 7274,
+      "name": "reject_A04114_2_8",
+      "old": "def reject_A04114_2_8 : NoEmbed (rowGraph rows_A04114_2_8) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_8 : NoEmbed (rowGraph rows_A04114_2_8) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7278,
+      "declaration_line": 7278,
+      "name": "reject_A04114_2_9",
+      "old": "def reject_A04114_2_9 : NoEmbed (rowGraph rows_A04114_2_9) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_9 : NoEmbed (rowGraph rows_A04114_2_9) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7282,
+      "declaration_line": 7282,
+      "name": "reject_A04114_2_10",
+      "old": "def reject_A04114_2_10 : NoEmbed (rowGraph rows_A04114_2_10) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_10 : NoEmbed (rowGraph rows_A04114_2_10) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7286,
+      "declaration_line": 7286,
+      "name": "reject_A04114_2_11",
+      "old": "def reject_A04114_2_11 : NoEmbed (rowGraph rows_A04114_2_11) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_11 : NoEmbed (rowGraph rows_A04114_2_11) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7290,
+      "declaration_line": 7290,
+      "name": "reject_A04114_2_12",
+      "old": "def reject_A04114_2_12 : NoEmbed (rowGraph rows_A04114_2_12) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_12 : NoEmbed (rowGraph rows_A04114_2_12) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7294,
+      "declaration_line": 7294,
+      "name": "reject_A04114_2_13",
+      "old": "def reject_A04114_2_13 : NoEmbed (rowGraph rows_A04114_2_13) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_13 : NoEmbed (rowGraph rows_A04114_2_13) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7298,
+      "declaration_line": 7298,
+      "name": "reject_A04114_2_14",
+      "old": "def reject_A04114_2_14 : NoEmbed (rowGraph rows_A04114_2_14) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_14 : NoEmbed (rowGraph rows_A04114_2_14) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7302,
+      "declaration_line": 7302,
+      "name": "reject_A04114_2_15",
+      "old": "def reject_A04114_2_15 : NoEmbed (rowGraph rows_A04114_2_15) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_15 : NoEmbed (rowGraph rows_A04114_2_15) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7306,
+      "declaration_line": 7306,
+      "name": "reject_A04114_2_16",
+      "old": "def reject_A04114_2_16 : NoEmbed (rowGraph rows_A04114_2_16) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_16 : NoEmbed (rowGraph rows_A04114_2_16) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7310,
+      "declaration_line": 7310,
+      "name": "reject_A04114_2_17",
+      "old": "def reject_A04114_2_17 : NoEmbed (rowGraph rows_A04114_2_17) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_17 : NoEmbed (rowGraph rows_A04114_2_17) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7314,
+      "declaration_line": 7314,
+      "name": "reject_A04114_2_18",
+      "old": "def reject_A04114_2_18 : NoEmbed (rowGraph rows_A04114_2_18) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_18 : NoEmbed (rowGraph rows_A04114_2_18) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7318,
+      "declaration_line": 7318,
+      "name": "reject_A04114_2_19",
+      "old": "def reject_A04114_2_19 : NoEmbed (rowGraph rows_A04114_2_19) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_19 : NoEmbed (rowGraph rows_A04114_2_19) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7322,
+      "declaration_line": 7322,
+      "name": "reject_A04114_2_20",
+      "old": "def reject_A04114_2_20 : NoEmbed (rowGraph rows_A04114_2_20) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_20 : NoEmbed (rowGraph rows_A04114_2_20) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7326,
+      "declaration_line": 7326,
+      "name": "reject_A04114_2_21",
+      "old": "def reject_A04114_2_21 : NoEmbed (rowGraph rows_A04114_2_21) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_21 : NoEmbed (rowGraph rows_A04114_2_21) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7330,
+      "declaration_line": 7330,
+      "name": "reject_A04114_2_22",
+      "old": "def reject_A04114_2_22 : NoEmbed (rowGraph rows_A04114_2_22) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_22 : NoEmbed (rowGraph rows_A04114_2_22) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7334,
+      "declaration_line": 7334,
+      "name": "reject_A04114_2_23",
+      "old": "def reject_A04114_2_23 : NoEmbed (rowGraph rows_A04114_2_23) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_23 : NoEmbed (rowGraph rows_A04114_2_23) Order10Common.target := by"
+    },
+    {
+      "warning_line": 7338,
+      "declaration_line": 7338,
+      "name": "reject_A04114_2_24",
+      "old": "def reject_A04114_2_24 : NoEmbed (rowGraph rows_A04114_2_24) Order10Common.target := by",
+      "new": "theorem reject_A04114_2_24 : NoEmbed (rowGraph rows_A04114_2_24) Order10Common.target := by"
+    },
+    {
+      "warning_line": 8452,
+      "declaration_line": 8454,
+      "name": "A02404_baseEdges",
+      "old": "def A02404_baseEdges : Order10Orbit.A02404.baseEdges = A02404_base.edgeFinset := by",
+      "new": "theorem A02404_baseEdges : Order10Orbit.A02404.baseEdges = A02404_base.edgeFinset := by"
+    },
+    {
+      "warning_line": 8463,
+      "declaration_line": 8465,
+      "name": "A02404_depth",
+      "old": "def A02404_depth : Order10Orbit.A02404.baseEdges.card - 34 \u2264 Order10Orbit.A02404.depth := by",
+      "new": "theorem A02404_depth : Order10Orbit.A02404.baseEdges.card - 34 \u2264 Order10Orbit.A02404.depth := by"
+    },
+    {
+      "warning_line": 8475,
+      "declaration_line": 8477,
+      "name": "A03304_baseEdges",
+      "old": "def A03304_baseEdges : Order10Orbit.A03304.baseEdges = A03304_base.edgeFinset := by",
+      "new": "theorem A03304_baseEdges : Order10Orbit.A03304.baseEdges = A03304_base.edgeFinset := by"
+    },
+    {
+      "warning_line": 8486,
+      "declaration_line": 8488,
+      "name": "A03304_depth",
+      "old": "def A03304_depth : Order10Orbit.A03304.baseEdges.card - 34 \u2264 Order10Orbit.A03304.depth := by",
+      "new": "theorem A03304_depth : Order10Orbit.A03304.baseEdges.card - 34 \u2264 Order10Orbit.A03304.depth := by"
+    },
+    {
+      "warning_line": 8498,
+      "declaration_line": 8500,
+      "name": "A04114_baseEdges",
+      "old": "def A04114_baseEdges : Order10Orbit.A04114.baseEdges = A04114_base.edgeFinset := by",
+      "new": "theorem A04114_baseEdges : Order10Orbit.A04114.baseEdges = A04114_base.edgeFinset := by"
+    },
+    {
+      "warning_line": 8509,
+      "declaration_line": 8511,
+      "name": "A04114_depth",
+      "old": "def A04114_depth : Order10Orbit.A04114.baseEdges.card - 34 \u2264 Order10Orbit.A04114.depth := by",
+      "new": "theorem A04114_depth : Order10Orbit.A04114.baseEdges.card - 34 \u2264 Order10Orbit.A04114.depth := by"
+    },
+    {
+      "warning_line": 8585,
+      "declaration_line": 8587,
+      "name": "balancedMask_eq",
+      "old": "def balancedMask_eq : siteHost balancedMask = balancedHost 19 := by",
+      "new": "theorem balancedMask_eq : siteHost balancedMask = balancedHost 19 := by"
+    }
+  ],
+  "new_abbreviations_or_type_annotations": false,
+  "original_source_recovered_byte_for_byte_by_reversing_keyword_edits": true,
+  "proof_bodies_data_and_types_changed": false,
+  "retained_defProp_warnings": 193,
+  "predicted_full_combined_output_bytes": 115881,
+  "predicted_submission_output_bytes": 42522,
+  "performance_note": "The607explicitly-typed proof declarations become theorems;193inferred proof defs stay unchanged. Async theorem scheduling is the only runtime concern; official full checker verifies it."
+}

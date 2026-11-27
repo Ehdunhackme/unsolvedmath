@@ -1,13 +1,16 @@
 {
   "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
-  "status": "unverified_complete_candidate",
+  "status": "warning-only amendment queued for exact check",
   "counted": false,
   "sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b",
-  "bytes": 494323,
+  "bytes": 496751,
   "reduction_pr": 14217,
   "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
   "note": "All source hypotheses discharged. Full combined exact audit pending; local component passes are not a complete result.",
   "local_combined_status": "passed_copied_target",
   "official_run": 46083556594,
-  "official_status": "in_progress"
+  "official_status": "reporting_fault_after_final_axiom_print",
+  "submission_sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+  "independent_edit_review": "607 explicitly typed Prop def keywords replaced by theorem; all other source bytes unchanged",
+  "first_attempt_fault": "../order10-official-attempt1/reporting-fault.json"
 }

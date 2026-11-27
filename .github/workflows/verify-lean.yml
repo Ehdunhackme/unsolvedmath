@@ -20,7 +20,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: lean-audit-${{ inputs.problem }}
+  group: lean-audit-${{ inputs.problem }}-${{ github.sha }}
   cancel-in-progress: false
 jobs:
   verify:

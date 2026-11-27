@@ -1,15 +1,15 @@
 {
-  "updated_utc": "2026-11-27T19:54:50.610144+00:00",
+  "updated_utc": "2026-11-27T20:03:41.003939+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 2,
-  "agents_created": 13,
+  "verified_component_steps": 3,
+  "agents_created": 14,
   "concurrent_subagent_limit": 3,
   "assignments": [
     {
       "agent": "problem01",
       "target": "riemannZeta.distinct_prop_lt.R1.H2",
-      "status": "core_verified_hosted_exact_audit_running",
-      "note": "Zeta finite-packing core passes Lean; exact hosted audit run46059099068 pending. Prior exact proof not found in scoped refreshed search."
+      "status": "exact_component_verified",
+      "note": "Finite zeta-kernel packing H2 accepted by official checker, run46060247767; third counted component."
     },
     {
       "agent": "problem02",
@@ -33,7 +33,7 @@
       "agent": "problem05",
       "target": "opg-forcing-a-2-regular-minor.R1.H1",
       "status": "exact_component_verified",
-      "note": "Long-cycle exact H1 is verified and counted. Independent423 transfer core also passes, but earlier PR10785 excludes it from the count; hosted audit still pending."
+      "note": "Long-cycle exact H1 counted. Independent423 exact proof passes, but prior PR10785 also passes and excludes duplicate from count."
     },
     {
       "agent": "problem06",
@@ -68,25 +68,31 @@
     {
       "agent": "problem11",
       "target": "candidate selection: finite combinatorics/additive algebra",
-      "status": "screening",
-      "note": "Additional user-requested agent; batches constrained to three concurrent subagents."
+      "status": "finite_certificate_development",
+      "note": "Erdos1 least_N_9 R2.H1: search soundness and one subtree kernel-checked; full certificate remains too expensive."
     },
     {
       "agent": "problem12",
       "target": "elementary finite algebra/number theory selection",
-      "status": "screening",
-      "note": "Prior-claim and finite-obstruction audit before proof work."
+      "status": "finite_certificate_development",
+      "note": "Erdos1182 small_values eight-vertex bound: structural invariance passes Lean; finite certificates under test."
     },
     {
       "agent": "problem13",
       "target": "audit prior proof claims",
-      "status": "auditing",
-      "note": "Verify whether earlier claimed proofs actually pass; queued CI alone is not grounds for reopening."
+      "status": "completed_audit",
+      "note": "Prior423 and Kedlaya exact proofs both accepted by pinned official checker; exclusions confirmed."
+    },
+    {
+      "agent": "problem14",
+      "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
+      "status": "finite_certificate_development",
+      "note": "Separate nine-vertex bound; seeking a compact separating graph invariant."
     }
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 2,
+  "eligible_lean_verified_results": 3,
   "site_accepted_results": 0,
   "requested_subagents": 20
 }

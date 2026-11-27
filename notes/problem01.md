@@ -53,3 +53,8 @@ Compile the main candidate in the shared Lean 4.33.1 environment; repair errors;
 The official static submission linter passed for `work/problem01/proofs/Erdos332.erdos_332.lean` with `ok: true` and no errors. It recognized the exact target and allowed answer-placeholder skip. `DensityCandidate.lean` remains the working source; the named proof copy must be refreshed after any repairs. `DensityAudit.lean` is a scratch-only audit file combining the candidate with a standard axiom report for the pure sufficient-condition theorem and the site's placeholder-aware audit for `OMA.solution`.
 
 Compilation is waiting for the shared Mathlib cache and parent-built upstream module. The shared invocation is `wsl -d Ubuntu -- bash /mnt/d/lefttosolve/work/run-lean.sh /mnt/d/lefttosolve/unsolvedmath/work/problem01/DensityCandidate.lean`. No successful Lean check has yet occurred.
+
+
+## Later eligible target: zeta-kernel finite packing
+
+The exact published component `riemannZeta.distinct_prop_lt.R1.H2` passed the official checker on 2026-11-27T20:03:41.003939+00:00. The proof and full input-hash receipt are under `proofs/` and `receipts/zeta-packing-official/`. It counts as the third previously unresolved component formalization. It does not resolve the full zeta-zero conjecture. See the source file for the kernel packing argument and attribution.

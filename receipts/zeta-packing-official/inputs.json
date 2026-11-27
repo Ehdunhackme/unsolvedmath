@@ -1,0 +1,21 @@
+{
+  "problem": "riemannZeta.distinct_prop_lt.R1.H2",
+  "checker_repository": "https://github.com/GuillaumeBAUD-coder/open-math-agents",
+  "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources_sha256": {
+    "tools/check.sh": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+    "tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "data/extra.json": "e2f5ce4f15d46e0fbc441b7d07209eb30f823937271e1b5d1d270a1e6dfe4ea6",
+    "data/extra2.json": "ea45c5801cc49213881fffd8b3efe19c3620ae7d454a2750629463c5d9e51744",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "reductions/riemannZeta.distinct_prop_lt.R1.lean": "67a5cfe6100522eb95e9cce1a4fb88f2e6dc37435747f0f87b4917bef4f1ee16"
+  },
+  "submission_sha256": "15702881427a07c86d02e7ebdd7a808509ec98291fb7bdd492e6a2f83457fd01",
+  "repository_commit": "3575786ce6049d4f8ae9de42fa236db30934fd2b",
+  "external_source_url": null,
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767"
+}

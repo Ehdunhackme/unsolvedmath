@@ -2,20 +2,21 @@
 
 Work on currently unresolved targets from [Left to Solve](https://lefttosolve.com), requested by Ehdunhackme.
 
-The goal is ten genuinely unresolved exact targets with complete Lean proofs and axiom audits. The owner explicitly allows unresolved published component lemmas to count, provided they are labelled clearly. Ten distinct subagents have been created and are reused in batches as targets change. A problem may already be known mathematically while still awaiting a Lean formalization; that is recorded separately from a genuinely open conjecture.
+The goal is ten genuinely unresolved exact targets with complete Lean proofs and axiom audits. The owner explicitly allows unresolved published component lemmas to count, provided they are labelled clearly. A problem may already be known mathematically while still awaiting a Lean formalization; that is recorded separately from a genuinely open conjecture.
 
 ## Current status
 
-**2/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately; it is currently zero because registration/submission endpoints are unavailable.
+**3/10 exact published component targets are Lean-verified.** No full original open conjecture is claimed solved. Site acceptance is tracked separately; it is currently zero because registration/submission endpoints are unavailable.
 
 | Verified component | What was proved | Evidence |
 |---|---|---|
 | Long-cycle bound, `opg-forcing-a-2-regular-minor.R1.H1` | A finite nonempty graph with `2 * |E| >= (k - 1) * |V|`, `k >= 3`, contains a cycle of length at least `k`. This formalizes the classical Erdős–Gallai theorem. | [Exact proof](proofs/opg-forcing-a-2-regular-minor.R1.H1.lean), [official checker verdict](receipts/long-cycle-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743) |
 | Polynomial-time padding, `DisjointNPPairs...R2.H2` | A complete finite Turing machine computes the published encoding with any two natural-coefficient polynomial unary paddings. | [Exact proof](proofs/DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2.lean), [official verdict](receipts/padding-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203) |
+| Finite zeta-kernel packing, `riemannZeta.distinct_prop_lt.R1.H2` | A sufficiently large finite real set in the stated interval admits linearly many units of positive kernel energy from disjoint bounded-diameter triples. | [Exact proof](proofs/riemannZeta.distinct_prop_lt.R1.H2.lean), [official verdict](receipts/zeta-packing-official/verdict.json), [run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767) |
 
-The zeta triple-packing core passes Lean and its exact-target audit is running. The independent Erdős423 transfer proof also passes the exact checker ([receipt](receipts/hofstadter-independent-official/verdict.json)), but an earlier exact proof claim (PR10785) was found, so it is conservatively excluded from the ten pending an audit of that claim. An independent Kedlaya proof core also passes Lean but is excluded because a prior exact proof submission predates its verification.
+The independent Erdős423 transfer proof also passes the exact checker ([receipt](receipts/hofstadter-independent-official/verdict.json)), but an earlier exact proof (PR10785) also passed our audit ([prior-proof receipt](receipts/prior-423-official/verdict.json)), so it is excluded from the ten. An independent Kedlaya core is likewise excluded: the earlier exact proof passed the same audit ([receipt](receipts/prior-kedlaya-official/verdict.json)).
 
-Thirteen distinct subagents have been created so far. The owner requested twenty; this session permits three active subagents at once, so further assignments run in batches. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
+Fourteen distinct subagents have been created so far. The owner requested twenty; this session permits three active subagents at once, so further assignments run in batches. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
 
 ## What counts as a result
 

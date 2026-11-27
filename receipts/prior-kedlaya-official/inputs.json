@@ -1,0 +1,21 @@
+{
+  "problem": "Green5.green_5.variants.kedlaya.R1.H2",
+  "checker_repository": "https://github.com/GuillaumeBAUD-coder/open-math-agents",
+  "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources_sha256": {
+    "tools/check.sh": "5be840486aef09c208837ce1fb447a4a0039eb55175774cdd7dab81fa34d4ab0",
+    "tools/lint.py": "0bb0ee4532ce85e1549f192d048623ccf562af545a140f5f517b61c5444f93f3",
+    "tools/oma_audit.lean": "a02f308e18dd140361e4a3f32d2f115dea2b9bcc8d699811cf9dcb8da32b506c",
+    "data/catalog.json": "ecb4877fc0a9c2e52f39d7cc76260a4a6370ce9fb2335839422d1422086a357f",
+    "data/extra.json": "e2f5ce4f15d46e0fbc441b7d07209eb30f823937271e1b5d1d270a1e6dfe4ea6",
+    "data/extra2.json": "ea45c5801cc49213881fffd8b3efe19c3620ae7d454a2750629463c5d9e51744",
+    "data/extra3.json.gz": "4e11e7ac496237d2d45725701ddd92ea9cf95a5b8938934182d0796018724a84",
+    "reductions/Green5.green_5.variants.kedlaya.R1.lean": "206597ff99053beb6bea225f7259a73d2b24d548b39fcc10b0be6691e2a3f322"
+  },
+  "submission_sha256": "abdd7f94824fd517a3e0fe4d91beeb8a67a762046c3a8acbb45c54158410f9d4",
+  "repository_commit": "ce8ea325527de9cf50745a526229c8b5b1791eb0",
+  "external_source_url": "https://raw.githubusercontent.com/GuillaumeBAUD-coder/open-math-agents/98923b3607e7ac453b91ee85b843f0990537977d/proofs/Green5.green_5.variants.kedlaya.R1.H2.lean",
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060026852"
+}

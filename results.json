@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T19:54:50.610144+00:00",
+  "updated_utc": "2026-11-27T20:03:41.003939+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -43,6 +43,27 @@
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203",
       "eligibility": "No prior exact or equivalent padding-transducer proof found; reused machine helpers are attributed separately.",
       "counted_for_ten": true
+    },
+    {
+      "id": "riemannZeta.distinct_prop_lt.R1.H2",
+      "classification": "previously unresolved published component formalization",
+      "mathematics": "Uniform positive kernel energy from disjoint triples in a sufficiently large finite real set",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/riemannZeta.distinct_prop_lt.R1.H2.lean",
+      "receipt": "receipts/zeta-packing-official/verdict.json",
+      "source_sha256": "15702881427a07c86d02e7ebdd7a808509ec98291fb7bdd492e6a2f83457fd01",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checker_verdict": "accepted",
+      "site_accepted": false,
+      "lease": "unavailable: desk HTTP500",
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767",
+      "eligibility": "Reduction PR9109 explicitly left H2 open. Scoped source inspection found no exact or equivalent prior proof; exact-ID PR query refreshed after successful audit returned zero. Related stronger zeta bounds are separately attributed.",
+      "counted_for_ten": true
     }
   ],
   "independent_exact_proofs_excluded": [
@@ -52,10 +73,11 @@
       "receipt": "receipts/hofstadter-independent-official/verdict.json",
       "checker_verdict": "accepted",
       "counted_for_ten": false,
-      "reason": "Earlier exact proof claim PR10785; conservatively excluded pending source audit.",
+      "reason": "Earlier exact proof PR10785 was independently accepted by the same pinned checker.",
       "prior_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/10785",
       "source_sha256": "3028b8aa228e820c33452432a03f960aea9cb749af6443307df87a9487eed7e7",
-      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46059090675"
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46059090675",
+      "prior_proof_receipt": "receipts/prior-423-official/verdict.json"
     }
   ]
 }

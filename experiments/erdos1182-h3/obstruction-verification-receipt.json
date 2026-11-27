@@ -1,0 +1,70 @@
+{
+  "status": "Generic bridges and closed common-neighbor host certificate verified; K6 numerical pair certificate pending",
+  "verified": [
+    {
+      "file": "HostOneCommonParams.lean",
+      "log": "HostOneCommonParams.log",
+      "elapsed_seconds": 3.28,
+      "exit_code": 0,
+      "source_sha256": "f5f48a6d9f66cf54c88259521f7626b14db1c93a172eb467560f71beb64e5f1d",
+      "scope": "Finite numerical certificates are explicit theorem parameters"
+    },
+    {
+      "file": "HostOneK6Params.lean",
+      "log": "HostOneK6Params.log",
+      "elapsed_seconds": 3.16,
+      "exit_code": 0,
+      "source_sha256": "07645edee7c8635236d0a8c6482925d31b0ed0940ff3ad96986d8bbf9671645b",
+      "scope": "Finite numerical certificates are explicit theorem parameters"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "generic_helpers": [
+    "CrossObstruction.no_embedding_clique_pair",
+    "CrossObstruction.rawCross_eq",
+    "CommonObstruction.no_embedding_common",
+    "HostOneCommon.common_bound_of_checked",
+    "HostOneK6.pair_bound"
+  ],
+  "closed_common_certificate": {
+    "source": "VerifiedHostOneCommon.lean",
+    "log": "HostOneCommon.log",
+    "exit_code": 0,
+    "elapsed_seconds": 19.65,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "source_sha256": "9f6b2f6a120a91d9bb6da183f7bea17af7d1860a95d1d3cd60a29694203d04e1",
+    "log_sha256": "ab06a28a736a1a7f1acdad4e2074003da79fef7c70fb84a49d6892e7e8f1d845",
+    "bounds": {
+      "3-clique_common_neighbors": 8,
+      "4-clique_common_neighbors": 5,
+      "5-clique_common_neighbors": 3
+    },
+    "closed_nonembedding_pilot_census_index": 2216,
+    "scope": "Verified finite obstruction component only; not the complete published H3 theorem"
+  },
+  "k6_worst_row_pilot": {
+    "source": "HostOneK6RowPilot.lean",
+    "log": "HostOneK6RowPilot.log",
+    "exit_code": 0,
+    "elapsed_seconds": 19.42,
+    "source_sha256": "e36d3d65131b7cb9d2c18010d7084aa5fa70a374b4e3be78a62323436870c3cd",
+    "scope": "Actual218-clique covering check and4largest cross-count rows; full28-group pair bound not yet checked",
+    "row_indices": [
+      16,
+      0,
+      8,
+      4
+    ],
+    "numeric_axioms": [
+      "propext"
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # Problem 12: Erdős 1182, eight-vertex finite obstruction
 
-Status: COMPLETE CLOSED LOCAL KERNEL PROOF. OrbitAuditProgress.lean passed exit0 in658.27seconds, proving the exact published H1 definition with only propext, Classical.choice and Quot.sound. The official-import candidate OrbitSubmission.lean passes the repository's static gate; its official full-import/checker audit is pending. Earlier partial/timeout entries below are historical development records.
+Status: OFFICIALLY ACCEPTED. The unchanged official checker accepted the exact published H1 theorem in run46076051287, with only propext, Classical.choice, and Quot.sound. Candidate LF SHA256: 8e569941b753d9742f1d99babec5381cb244dd9434187ff904a9b2e50433c6ed. Earlier partial, timeout, and import-diagnostic entries below are historical development records.
 
 Target: `Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1`.
 
@@ -98,3 +98,5 @@ The local compiler slot was explicitly released to agent17, then agent14. No com
 ### Full-import qualification repair
 
 The official full-output diagnostic isolated one error: `map_sdiff` became ambiguous between `Finset.map_sdiff` and `CoheytingHomClass.map_sdiff` under the full Mathlib import. The candidate and matching audit now qualify the intended theorem as `Finset.map_sdiff`. This is the only source change (7 added bytes); all finite data and numerical proofs are unchanged. `h1-import-fix-receipt.json` records exact before/after hashes. The pre-fix source corresponding to the successful 658.27-second local run is preserved separately. Official lint passes; the corrected official audit is pending.
+
+Official acceptance receipt: `receipts/erdos1182-h1-official/verdict.json` and `inputs.json`; run https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076051287 .

@@ -1,0 +1,1 @@
+{"file": "proofs/OeisA234360.conjecture_3.lean", "type": "proof", "problem": "OeisA234360.conjecture_3", "ok": true, "kind": "open", "polarity": "disproof", "theorem": "OMA.disproof", "imports": "FormalConjectures.OEIS.«234360»", "errors": [], "decl": "OeisA234360.conjecture_3"}

@@ -96,3 +96,13 @@ Completed or superseded large experiments have reproducibility/hash receipts. `s
 `VerifiedOrbitBridge.lean` is the frozen successful standalone source (37,869 bytes; SHA25610ce220291df5e1b9f6d73a54b7ba7a000815d8ebc41c036738a687019174797). Lean completed with exit0 in4.8536 seconds. Its actual log is `VerifiedOrbitBridge.log`; receipt is `VerifiedOrbitBridge.verification.json`. Key theorems `ListEncodedOrbit.checked_coverage`, `NumericPermutations.checked_vertex_orbit_coverage`, and `NumericPermutations.deleted_graph_row` have only propext, Classical.choice, and Quot.sound.
 
 The first real packed numerical pilot remains unverified: kernel `decide` stopped at a reduction blockage, while the first full parent reduced to true under `#reduce`. A suspected source is the library merge sort's well-founded recursion; the next draft replaces it with structural insertion sort. No numerical orbit coverage or new component solve is claimed yet. The successful generic source/log are frozen separately from evolving drafts.
+
+### First complete packed numerical orbit pilot verified
+
+`SmallFastPilot.lean` now passes the complete local Lean run with exit0 in22.977 seconds. The file includes the generic soundness bridge, the original compact N10_A03304 orbit data, and compact lookup tables. It checks211 raw extensions represented by45 stored witnesses, validates39 genuine vertex permutations and their edge actions, and proves coverage through two deletions with layer sizes1/5/25. Both numeric certificates use only propext; the final `SmallFastPilot.packedCoverage` theorem uses only propext, Classical.choice, and Quot.sound. The actual log and SHA256 receipt are `SmallFastPilot.log` and `SmallFastPilot.verification.json`.
+
+The earlier dynamically rebuilt factoradic/list-action implementation exceeded kernel memory. Literal nibble-packed vertex images plus a tiny edge-index lookup resolved that small pilot. This is verified coverage for one allocation, not a complete H3 obstruction and not a counted component. Remaining work is efficient coverage for all allocations plus the separate leaf obstruction certificates.
+
+### Disk-space cleanup
+
+Removed eight generated CNF/LRAT files from the superseded SAT approaches, freeing30,668,042 bytes. Their SHA256 hashes, names and sizes are retained in `superseded-sat-cleanup-receipt.json`; generation scripts and the small mathematical/checker sources remain. Current orbit data, verified proofs, logs and receipts were preserved.

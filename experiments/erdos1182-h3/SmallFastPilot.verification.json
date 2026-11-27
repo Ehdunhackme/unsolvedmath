@@ -1,0 +1,43 @@
+{
+  "status": "Lean verified packed orbit coverage for one allocation; uncounted H3 helper",
+  "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\SmallFastPilot.lean",
+  "source_sha256": "c737a4b55dd370ffeb35ddd6a399851dcabda19256830043d4568df73f7f56a9",
+  "source_bytes": 42494,
+  "repository_toolchain": "leanprover/lean4:v4.33.1",
+  "exit_code": 0,
+  "wall_seconds": 22.9772481,
+  "successful_tool_chunk": "e4515a",
+  "output_file": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\SmallFastPilot.log",
+  "allocation": [
+    0,
+    3,
+    3,
+    0,
+    4
+  ],
+  "vertices": 10,
+  "allowed_edges": 36,
+  "deletion_depth": 2,
+  "layer_sizes": [
+    1,
+    5,
+    25
+  ],
+  "raw_extensions_checked": 211,
+  "stored_witnesses": 45,
+  "validated_generators": 39,
+  "axioms": {
+    "SmallFastPilot.closedCoverage": [
+      "propext"
+    ],
+    "SmallFastPilot.checkedGenerators": [
+      "propext"
+    ],
+    "SmallFastPilot.packedCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "limitations": "Only orbit coverage for one allocation. No complete H3 obstruction or countable problem result is asserted."
+}

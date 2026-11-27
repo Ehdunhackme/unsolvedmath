@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T22:32:52.347272+00:00",
+  "updated_utc": "2026-11-27T22:45:14.916222+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 4,
   "agents_created": 20,
@@ -85,9 +85,9 @@
     },
     {
       "agent": "problem14",
-      "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "new_target_scout",
-      "note": "H3 allocation normalization and axiom audit passed. Local H2 full audit interrupted due swap at734s; hosted full audit46076206844 active. Screening a new component."
+      "target": "OeisA234360.conjecture_3",
+      "status": "exact_candidate_official_audit_pending",
+      "note": "Prior incomplete PR3802 witnesses retained and credited; sequential kernel evaluation change, missing k23 verified locally. Full target not yet verified. Also drafting independent-set helper for lower1182."
     },
     {
       "agent": "problem15",

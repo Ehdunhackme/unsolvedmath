@@ -1,0 +1,79 @@
+{
+  "target": "OeisA234360.conjecture_3",
+  "polarity": "disproof",
+  "declaration": "OMA.disproof",
+  "created_utc": "2026-11-27T22:44:56.904850+00:00",
+  "candidate": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\SunSequentialSubmission.lean",
+  "source_bytes": 505480,
+  "source_sha256": "98d0f435cdd4d605fa41545da36eacb9a739879a937f4d26116db53496ea284a",
+  "checker_commit": "ce7379457a81e8110c49a50f8113cd519f1227ba",
+  "fetched_origin_main": "6ba92ef2a4967aa0c2e5b62a3ab36b378498c76e",
+  "lint_identical_between_commits": true,
+  "lint": {
+    "file": "proofs/OeisA234360.conjecture_3.lean",
+    "type": "proof",
+    "problem": "OeisA234360.conjecture_3",
+    "ok": true,
+    "kind": "open",
+    "polarity": "disproof",
+    "theorem": "OMA.disproof",
+    "imports": "FormalConjectures.OEIS.\u00ab234360\u00bb",
+    "errors": [],
+    "decl": "OeisA234360.conjecture_3"
+  },
+  "lint_log": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\sun-sequential-lint.json",
+  "full_exact_import_audit": "pending; not claimed as a solved component",
+  "prior_exact_source": {
+    "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/3802",
+    "revision": "267598e550bec68532650b2d9d3f0889fb184a9f",
+    "local_source": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\Prior234360.lean",
+    "sha256": "b3f30ca5723499e6e1ddd4c3bae15f499b64719844e35bb0a7b38876bd8be82e",
+    "official_runs_rejected_timeout": [
+      45959682935,
+      45974298949
+    ],
+    "reported_locally_certified_cases": 7011,
+    "total_cases": 7587
+  },
+  "attribution": {
+    "counterexample_and_witnesses": "Dev Pratap Singh; DevSingh05/oeis-a234360 at 2dd137006c176c1b8780f50452e9a102f695d80c (MIT license retained)",
+    "totient_and_modular_evaluator": "coracle-us; PR3375 at 52eb8c1721d0c3f50edce3fb1ab3dfefc0bab2c9",
+    "prior_exact_port_and_131_factors": "DomTheDeveloper; PR3802 at 267598e550bec68532650b2d9d3f0889fb184a9f",
+    "current_work": "Sequential proof-valued definitions and direct kernel evaluation; full-file computational completion attempt"
+  },
+  "changes": {
+    "numeric_theorems_to_definitions": 1046,
+    "rfl_to_decide_kernel": 1032,
+    "mathematical_body_unchanged_after_reversing_those_changes": true,
+    "all_witnesses_and_midpoint_residues_preserved": true
+  },
+  "verified_large_case": {
+    "k": 23,
+    "modulus_bits": 25828,
+    "source": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\SunCase23.lean",
+    "source_sha256": "4d5a381f5f993d1beb8d751d22d40c87dca0d9df499522e17eef035f8c7bdf5d",
+    "log": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\sun-case23.log",
+    "exit_log": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\sun-case23.exit",
+    "exit_code": 0,
+    "seconds": 24.33,
+    "declaration": "Sun7588.newlyChecked23",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scope": "Full soundness layer plus this one closed arithmetic case; does not establish complete target"
+  },
+  "independent_divisor_replay": {
+    "cases": 6584,
+    "failures": 0,
+    "meaning": "sanity check, not a Lean verification substitute"
+  },
+  "benchmarks": {
+    "k3_rfl_seconds": 4.9,
+    "k3_decide_kernel_seconds": 2.39,
+    "strict_all_seconds": 11.04,
+    "barrett_seconds": 16.77,
+    "discarded_strict_and_barrett": true
+  }
+}

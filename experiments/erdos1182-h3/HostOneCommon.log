@@ -1,0 +1,32 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneCommon.lean:244:43: warning: This simp argument is unused:
+  and_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [commonMask, Nat.testBit_and, ih, and_left_comm, and_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneCommon.lean:244:69: warning: This simp argument is unused:
+  and_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [commonMask, Nat.testBit_and, ih, and_assoc, and_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneCommon.lean:300:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneCommon.lean:318:0: warning: Definition `checked3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneCommon.lean:326:0: warning: Definition `checked4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/h3/HostOneCommon.lean:334:0: warning: Definition `checked5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'HostOneCommon.bound3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCommon.bound4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCommon.bound5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HostOneCommon.pilot_no_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]
+Elapsed 19.65 s

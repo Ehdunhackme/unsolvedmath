@@ -1,0 +1,121 @@
+{
+  "native_only": true,
+  "results": {
+    "10": {
+      "raw_allocations": 13,
+      "allocation_orbits": 3,
+      "final_representatives": 158,
+      "transitions": 399,
+      "data": [
+        {
+          "parts": [
+            0,
+            2,
+            4,
+            0,
+            4
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=24 transitions=38 total=43 iso=14 nodes=154 seconds=0.000\nlevel=3 reps=108 transitions=265 total=308 iso=171 nodes=1881 seconds=0.000\nDONE parts=0,2,4,0,4 allowed=37 deletions=3 final=108 transitions=308\n"
+        },
+        {
+          "parts": [
+            0,
+            3,
+            3,
+            0,
+            4
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=25 transitions=40 total=45 iso=15 nodes=165 seconds=0.000\nDONE parts=0,3,3,0,4 allowed=36 deletions=2 final=25 transitions=45\n"
+        },
+        {
+          "parts": [
+            0,
+            4,
+            1,
+            1,
+            4
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=25 transitions=41 total=46 iso=16 nodes=176 seconds=0.000\nDONE parts=0,4,1,1,4 allowed=36 deletions=2 final=25 transitions=46\n"
+        }
+      ]
+    },
+    "11": {
+      "raw_allocations": 21,
+      "allocation_orbits": 7,
+      "final_representatives": 2926,
+      "transitions": 14116,
+      "data": [
+        {
+          "parts": [
+            0,
+            1,
+            4,
+            1,
+            5
+          ],
+          "log": "DONE parts=0,1,4,1,5 allowed=42 deletions=0 final=1 transitions=0\n"
+        },
+        {
+          "parts": [
+            0,
+            2,
+            4,
+            0,
+            5
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=24 transitions=38 total=43 iso=14 nodes=168 seconds=0.000\nlevel=3 reps=111 transitions=272 total=315 iso=175 nodes=2100 seconds=0.001\nlevel=4 reps=497 transitions=1665 total=1980 iso=1408 nodes=16402 seconds=0.003\nlevel=5 reps=2150 transitions=9304 total=11284 iso=9878 nodes=107244 seconds=0.022\nDONE parts=0,2,4,0,5 allowed=47 deletions=5 final=2150 transitions=11284\n"
+        },
+        {
+          "parts": [
+            0,
+            2,
+            5,
+            0,
+            4
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=24 transitions=38 total=43 iso=14 nodes=168 seconds=0.000\nlevel=3 reps=110 transitions=270 total=313 iso=174 nodes=2088 seconds=0.001\nDONE parts=0,2,5,0,4 allowed=45 deletions=3 final=110 transitions=313\n"
+        },
+        {
+          "parts": [
+            0,
+            3,
+            2,
+            1,
+            5
+          ],
+          "log": "DONE parts=0,3,2,1,5 allowed=42 deletions=0 final=1 transitions=0\n"
+        },
+        {
+          "parts": [
+            0,
+            3,
+            3,
+            0,
+            5
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=25 transitions=40 total=45 iso=15 nodes=180 seconds=0.000\nlevel=3 reps=119 transitions=294 total=339 iso=190 nodes=2280 seconds=0.001\nlevel=4 reps=540 transitions=1831 total=2170 iso=1554 nodes=18006 seconds=0.004\nDONE parts=0,3,3,0,5 allowed=46 deletions=4 final=540 transitions=2170\n"
+        },
+        {
+          "parts": [
+            0,
+            3,
+            4,
+            0,
+            4
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nDONE parts=0,3,4,0,4 allowed=43 deletions=1 final=5 transitions=5\n"
+        },
+        {
+          "parts": [
+            0,
+            4,
+            1,
+            1,
+            5
+          ],
+          "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=25 transitions=41 total=46 iso=16 nodes=192 seconds=0.000\nlevel=3 reps=119 transitions=298 total=344 iso=195 nodes=2340 seconds=0.001\nDONE parts=0,4,1,1,5 allowed=45 deletions=3 final=119 transitions=344\n"
+        }
+      ]
+    }
+  }
+}

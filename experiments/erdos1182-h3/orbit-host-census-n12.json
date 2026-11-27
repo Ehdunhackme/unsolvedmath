@@ -1,0 +1,106 @@
+{
+  "status": "Native only; not Lean verified",
+  "n": 12,
+  "threshold_edges": 50,
+  "raw_allocations": 34,
+  "source_sha256": "400e72e16a689d973cc6921d203a1d2013399e613327d2996d5c320c4aa3ef6b",
+  "hosts_sha256": "6d61bc1614337c4fdc53b95b2d6602fd6c7f3f28ecb0de01f7809db11497aa22",
+  "data": [
+    {
+      "parts": [
+        0,
+        1,
+        5,
+        1,
+        5
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nDONE parts=0,1,5,1,5 allowed=51 deletions=1 final=5 transitions=5\nCLIQUE 9:3 10:2\nHOST index=1 clique=7 cliquePruned=5 from=5 to=0 unknown=0 nodes=0 seconds=0.000\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        2,
+        5,
+        0,
+        5
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=24 transitions=38 total=43 iso=14 nodes=182 seconds=0.000\nlevel=3 reps=113 transitions=277 total=320 iso=178 nodes=2314 seconds=0.001\nlevel=4 reps=522 transitions=1743 total=2063 iso=1470 nodes=18385 seconds=0.004\nlevel=5 reps=2351 transitions=10138 total=12201 iso=10737 nodes=123707 seconds=0.025\nlevel=6 reps=10329 transitions=54681 total=66882 iso=73032 nodes=749907 seconds=0.139\nDONE parts=5,0,5,0,2 allowed=56 deletions=6 final=10329 transitions=66882\nCLIQUE 5:21 6:958 7:4752 8:3979 9:607 10:12\nHOST index=1 clique=7 cliquePruned=4598 from=10329 to=266 unknown=0 nodes=434544587 seconds=49.709\nHOST index=4 clique=7 cliquePruned=0 from=266 to=262 unknown=0 nodes=8351392 seconds=50.802\nHOST index=5 clique=7 cliquePruned=0 from=262 to=196 unknown=0 nodes=15353201 seconds=52.458\nHOST index=0 clique=8 cliquePruned=0 from=196 to=52 unknown=0 nodes=64676004 seconds=59.892\nHOST index=2 clique=8 cliquePruned=0 from=52 to=52 unknown=0 nodes=160112 seconds=59.913\nHOST index=3 clique=8 cliquePruned=0 from=52 to=12 unknown=0 nodes=5892439 seconds=60.729\nHOST index=7 clique=8 cliquePruned=0 from=12 to=12 unknown=0 nodes=28827 seconds=60.735\nHOST index=6 clique=9 cliquePruned=0 from=12 to=0 unknown=0 nodes=7215534 seconds=61.545\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        3,
+        4,
+        0,
+        5
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=26 transitions=41 total=46 iso=15 nodes=195 seconds=0.000\nlevel=3 reps=128 transitions=313 total=359 iso=200 nodes=2600 seconds=0.001\nlevel=4 reps=606 transitions=2036 total=2395 iso=1710 nodes=21430 seconds=0.004\nDONE parts=0,3,4,0,5 allowed=54 deletions=4 final=606 transitions=2395\nCLIQUE 6:32 7:286 8:258 9:30\nHOST index=1 clique=7 cliquePruned=288 from=606 to=14 unknown=0 nodes=14645709 seconds=2.030\nHOST index=4 clique=7 cliquePruned=0 from=14 to=13 unknown=0 nodes=393156 seconds=2.086\nHOST index=5 clique=7 cliquePruned=0 from=13 to=13 unknown=0 nodes=2518 seconds=2.087\nHOST index=0 clique=8 cliquePruned=0 from=13 to=13 unknown=0 nodes=1164 seconds=2.087\nHOST index=2 clique=8 cliquePruned=0 from=13 to=13 unknown=0 nodes=217 seconds=2.087\nHOST index=3 clique=8 cliquePruned=0 from=13 to=4 unknown=0 nodes=727660 seconds=2.194\nHOST index=7 clique=8 cliquePruned=0 from=4 to=0 unknown=0 nodes=303302 seconds=2.237\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        3,
+        5,
+        0,
+        4
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nDONE parts=0,3,5,0,4 allowed=51 deletions=1 final=5 transitions=5\nCLIQUE 8:3 9:2\nHOST index=1 clique=7 cliquePruned=5 from=5 to=0 unknown=0 nodes=0 seconds=0.001\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        4,
+        0,
+        4,
+        4
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "DONE parts=0,4,0,4,4 allowed=50 deletions=0 final=1 transitions=0\nCLIQUE 8:1\nHOST index=1 clique=7 cliquePruned=1 from=1 to=0 unknown=0 nodes=0 seconds=0.000\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "DONE parts=0,4,1,2,5 allowed=50 deletions=0 final=1 transitions=0\nCLIQUE 9:1\nHOST index=1 clique=7 cliquePruned=1 from=1 to=0 unknown=0 nodes=0 seconds=0.000\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        4,
+        2,
+        1,
+        5
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "level=1 reps=6 transitions=6 total=6 iso=0 nodes=0 seconds=0.000\nDONE parts=0,4,2,1,5 allowed=51 deletions=1 final=6 transitions=6\nCLIQUE 8:3 9:3\nHOST index=1 clique=7 cliquePruned=6 from=6 to=0 unknown=0 nodes=0 seconds=0.000\nREMAINDER 0\n"
+    },
+    {
+      "parts": [
+        0,
+        5,
+        1,
+        1,
+        5
+      ],
+      "remaining": 0,
+      "unknown": 0,
+      "log": "level=1 reps=5 transitions=5 total=5 iso=0 nodes=0 seconds=0.000\nlevel=2 reps=25 transitions=41 total=46 iso=16 nodes=208 seconds=0.000\nlevel=3 reps=122 transitions=305 total=351 iso=199 nodes=2587 seconds=0.001\nlevel=4 reps=580 transitions=1970 total=2321 iso=1667 nodes=20918 seconds=0.004\nlevel=5 reps=2686 transitions=11722 total=14043 iso=12375 nodes=143662 seconds=0.026\nDONE parts=0,5,1,1,5 allowed=55 deletions=5 final=2686 transitions=14043\nCLIQUE 5:2 6:109 7:907 8:1386 9:276 10:6\nHOST index=1 clique=7 cliquePruned=1668 from=2686 to=15 unknown=0 nodes=94270615 seconds=10.160\nHOST index=4 clique=7 cliquePruned=0 from=15 to=15 unknown=0 nodes=191225 seconds=10.183\nHOST index=5 clique=7 cliquePruned=0 from=15 to=15 unknown=0 nodes=9238 seconds=10.184\nHOST index=0 clique=8 cliquePruned=0 from=15 to=0 unknown=0 nodes=16326764 seconds=11.819\nREMAINDER 0\n"
+    }
+  ]
+}

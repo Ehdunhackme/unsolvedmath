@@ -1,32 +1,53 @@
-# Agent17: stronger certificates for the Erdős1 nine-element bound
+# Agent 17: certificates for the Erdős 1 nine-element bound
 
 Target: `Erdos1.erdos_1.variants.least_N_9.R2.H1`.
 
-No complete proof or countable result was obtained. All new work is in `work/problem17`; agent11's sources were preserved unchanged.
+**Status: no complete proof and no countable result.** Work continues on certificate verification. New files are confined to `work/problem17`; agent 11's sources are unchanged. No installs, commits, pushes, leases, or additional agents.
 
-## Search pruning investigated
+## Mathematical target and attribution
 
-Starting from agent11's signed-difference search, I tested two mathematically necessary conditions.
+Any nine-element subset of `[1,151]` satisfying the published maximum, square-sum and sum hypotheses must have two distinct subsets with the same sum. Prior PR 9920 by physbuzz supplies interval-growth bounds, and agent 11 supplied moment pruning and a sound search theorem. Their native complete search covers all 286 branches with maximum 148–151; it is not a kernel certificate.
 
-1. If the selected coefficients' signed-difference set contains every integer1 throughg−1, the2^r subset sums of any remainingr coefficients must be separated by at leastg. Their total span must therefore be at least(2^r−1)g. This condition has little effect on the expensive branches and adds overhead.
-2. Two prospective coefficientsx,y are incompatible if eitherx+y or|x−y| is already a selected signed difference. A valid remainder is a clique in the compatibility graph. Greedily partitioning candidates into mutually incompatible classes bounds its size and square-sum. This reduces the expensive rank2 calls for maximum148 from233,499,068 to54,541,466. Native runtime improved from55.656seconds to41.277seconds, but the surviving search remains too large for direct kernel evaluation.
+The valid maximum lower bounds for remaining cardinalities 0–9 are `[0,1,2,4,7,13,23,43,78,148]`. Only the branch with largest two values 148 and 100 has been kernel checked locally by the existing search route.
 
-These are native exploratory searches, not Lean proofs of their pruning rules. Sources and logs are retained. The original correctness proof and interval-growth bounds are due to the prior PR9920 byphysbuzz, augmented by agent11's moment pruning; this work does not claim those as new contributions.
+## Native pruning experiments
 
-## Kernel benchmark
+The following were exploratory native computations, with no new Lean proof of their pruning rules:
 
-`BitSearchBench.lean` implements a pure natural-number bitset search, avoiding repeated candidate-list filtering. Lean accepted its theorem`BitSearch.test`, which checks only the branch with largest coefficients148 and100; the axiom report contains only`propext`.
+- A lower bound on all remaining subset-sum gaps, using the selected signed-difference set.
+- A compatibility graph on prospective coefficients: two coefficients cannot coexist if their sum or difference is a selected signed difference. Greedy incompatible classes yield cardinality and square-sum bounds.
+- The published equal-cardinality span bounds from Borwein–Mossinghoff (2003), Section 3.1 and Algorithm 4: `p(1..9) = 0,1,2,4,7,13,22,40,73`. These numerical span bounds themselves need Lean certification before use.
+- Scaled interval-growth bounds and coloring bounds on intervals of possible remaining subset sums.
 
-This is another strict partial case, not the published H1. The complete new search has no formal soundness theorem yet. Even this small branch takes seconds in kernel evaluation, so its current implementation does not make a full search practical.
+Weighted coloring cuts maximum-148 rank-2 calls from 233,499,068 to 54,541,466. Native time drops from 55.656 to 41.277 seconds. The later span and packing variants give little additional reduction; full interval packing takes 258 seconds for the same maximum and still has 53.4 million rank-2 calls. This remains too large for the current direct kernel search.
 
-## SAT certificate experiment
+Primary source: https://www.researchgate.net/publication/220576238_Newman_polynomials_with_prescribed_vanishing_and_integer_sets_with_distinct_subset_sums (author-uploaded paper).
 
-The existing Lean runtime includes CaDiCaL; no software was installed. `encode_sat.py` generates a bit-level encoding with nine strictly increasing positive coefficients, largest coefficient in[148,151], distinct subset sums, total at least511, and square-sum at least87381. Majorization removes relations already forced by positivity and order.
+## SAT experiments
 
-The encoding contains59,956variables,228,977clauses and3,796 nontrivial disjoint-subset comparisons. Its DIMACS representation is4,493,306bytes. A circuit sanity check on the known witness at161 fails exactly the upper-bound151 clause and satisfies every other generated clause. This is a native validation, not a formal proof of encoding correctness.
+The existing Lean runtime includes CaDiCaL at `/var/tmp/lefttosolve-runtime/lean/bin/cadical`; no solver was installed. `encode_sat.py` is an exploratory custom binary encoding. A known nine-element set at maximum 161 satisfies every circuit clause except the upper-bound-151 clause. This is a native sanity check, not a formal encoding proof.
 
-CaDiCaL returned UNKNOWN at the120second wall-time test limit (60.03CPU seconds,77.93MB peak RSS). It did not produce an UNSAT result. The incomplete LRAT stream was39,212,610bytes. The generated DIMACS and incomplete LRAT files were deleted after their sizes and SHA256 hashes were recorded in`sat-run-receipt.json`; the small generator, validation receipt, and solver log suffice to reproduce the experiment.
+- Whole target: UNKNOWN after 120 s. Incomplete 39.2 MB LRAT and DIMACS were removed with hashes retained in `sat-run-receipt.json`.
+- Fixed largest values 151 and 150: UNKNOWN after 600.04 s, 597.31 CPU s, 84.33 MB peak RSS; no proof was requested. Small log and reproducible DIMACS retained.
+- Fixed largest values 148 and 100: custom encoding UNSAT in 8.69 s without proof. Raw LRAT 17.0 MB; dependency closure 6.7 MB. Original raw proof removed with a hash receipt.
+- Lean core BV encoding of 148/100: 265,741 variables, 796,997 clauses, 14.5 MB DIMACS; UNSAT in 20.01 CPU s without proof. Proof run: 21.36 CPU s, 53.75 wall s, 199.73 MB RSS; raw LRAT 22.85 MB. Dependency closure has 46,198 pure RUP additions, 3.08 MB; renumbered closure is 2.88 MB.
 
-For a future successful SAT search, the core theorem`Std.Tactic.BVDecide.LRAT.check_sound` proves CNF unsatisfiability from the boolean checker on an`Array IntAction`. This permits an explicit kernel-checked certificate without trusting native execution. The stock`bv_decide` frontend calls`nativeEqTrue`, so it cannot satisfy this project's axiom audit. A proof connecting any generated CNF to the exact mathematical target would also be required.
+The core native LRAT checker validates both the original proof and the renumbered trimmed proof. **Trimming must renumber clause IDs and hints** because Lean's compact checker appends clauses and ignores explicit IDs. The unrenumbered trimmed stream fails that checker.
 
-All native and Lean processes from this worker have finished. No installs, commits, pushes, new leases, or new counted results.
+`CoreCheck.lean` proves the generic core soundness bridge with exactly `propext`, `Classical.choice`, and `Quot.sound`, and reports native checking only. It does not prove the closed certificate in the kernel.
+
+## Concrete obstacles in the core route
+
+1. `Mathlib.Tactic` does not expose the core BV/LRAT APIs transitively. The official import gate permits only the designated first module followed by Mathlib imports.
+2. Lean's `mixHash` is opaque (`Init/Prelude.lean`), and the core BV bitblaster/AIG caches use it. Even kernel reduction of the CNF clause count gets stuck. Raising time or memory does not resolve this opacity.
+3. A proof connecting the chosen explicit circuit to the exact mathematical statement is still required.
+
+The native core result therefore cannot be counted or submitted as a finished theorem.
+
+## Transparent checker
+
+`PlainRUP.lean` contains an independently written transparent RUP checker and its soundness theorem, using only Mathlib imports. All recursion is structural. `PlainRUP.checkProof_sound` was Lean verified and audits to exactly the allowed three axioms. A small contradictory-CNF example passes `decide +kernel`.
+
+For a real certificate test, `encode_rup_data.py` extracts only the 42,725 initial clauses used by the core proof and consistently renames its 30,160 variables and all clause references. It emits 46,198 additions as packed natural-number data in `RUPData.lean` (~4.8 MB). The first validation load timed out at 60 s before a result. The declarations have now been split to reduce elaboration cost; a retry is pending. This is still a SAT checker experiment, not a proof of H1 or of its mathematical encoding.
+
+All bulky raw proofs have reproducibility/hash receipts; the current retained artifacts are below 40 MB. The parent controls the shared Lean compiler slot and final publication.

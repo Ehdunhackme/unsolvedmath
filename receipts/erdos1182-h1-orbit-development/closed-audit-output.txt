@@ -1,0 +1,326 @@
+Problem12.p127 : Equiv.Perm (Fin 15)
+Problem12.p255 : Equiv.Perm (Fin 15)
+Problem12.p383 : Equiv.Perm (Fin 15)
+Problem12.p511 : Equiv.Perm (Fin 15)
+Problem12.p639 : Equiv.Perm (Fin 15)
+Problem12.p767 : Equiv.Perm (Fin 15)
+Problem12.p895 : Equiv.Perm (Fin 15)
+Problem12.p1023 : Equiv.Perm (Fin 15)
+Problem12.p1151 : Equiv.Perm (Fin 15)
+Problem12.p1279 : Equiv.Perm (Fin 15)
+Problem12.p1309 : Equiv.Perm (Fin 15)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1899:0: warning: Definition `v0_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1905:8: warning: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1906:0: warning: Definition `z0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1910:0: warning: Definition `d0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1919:0: warning: Definition `e0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp0 : BasePoint (fastHost 0) 21 Allowed
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1947:0: warning: Definition `v1_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1952:0: warning: Definition `v1_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1957:0: warning: Definition `v1_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1962:0: warning: Definition `v1_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1967:0: warning: Definition `v1_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1974:0: warning: Definition `z1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1978:0: warning: Definition `d1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:1987:0: warning: Definition `e1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp1 : BasePoint (fastHost 0) 21 Allowed
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2015:0: warning: Definition `v2_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2020:0: warning: Definition `v2_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2025:0: warning: Definition `v2_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2030:0: warning: Definition `v2_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2037:0: warning: Definition `z2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2041:0: warning: Definition `d2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2050:0: warning: Definition `e2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp2 : BasePoint (fastHost 1) 21 N
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2063:0: warning: Definition `v3_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2069:8: warning: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2070:0: warning: Definition `z3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2074:0: warning: Definition `d3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2083:0: warning: Definition `e3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp3 : BasePoint (fastHost 1) 21 N
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2101:0: warning: Definition `v4_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2106:0: warning: Definition `v4_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2111:0: warning: Definition `v4_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2116:0: warning: Definition `v4_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2121:0: warning: Definition `v4_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2126:0: warning: Definition `v4_5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2131:0: warning: Definition `v4_6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2138:0: warning: Definition `z4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2142:0: warning: Definition `d4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2151:0: warning: Definition `e4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp4 : BasePoint (fastHost 1) 21 N
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2164:0: warning: Definition `v5_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2170:8: warning: Variable name `k` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _k
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2171:0: warning: Definition `z5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2175:0: warning: Definition `d5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2184:0: warning: Definition `e5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp5 : BasePoint (fastHost 1) 21 N
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2580:0: warning: Definition `v6_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2585:0: warning: Definition `v6_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2590:0: warning: Definition `v6_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2595:0: warning: Definition `v6_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2600:0: warning: Definition `v6_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2605:0: warning: Definition `v6_5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2610:0: warning: Definition `v6_6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2615:0: warning: Definition `v6_7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2620:0: warning: Definition `v6_8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2625:0: warning: Definition `v6_9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2630:0: warning: Definition `v6_10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2635:0: warning: Definition `v6_11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2640:0: warning: Definition `v6_12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2645:0: warning: Definition `v6_13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2650:0: warning: Definition `v6_14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2655:0: warning: Definition `v6_15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2662:0: warning: Definition `z6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2666:0: warning: Definition `d6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2675:0: warning: Definition `e6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bp6 : BasePoint (fastHost 1) 21 N
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2688:0: warning: Definition `bc0_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2694:0: warning: Definition `bc0_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2700:0: warning: Definition `bc0_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2706:0: warning: Definition `bc0_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc0_3 : baseChecks (fastHost 0) 21 Allowed vertexKey bl0 (partDomain {0, 1} tailEleven 8 bc0_3._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2713:0: warning: Definition `bc0_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2719:0: warning: Definition `bc0_5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2725:0: warning: Definition `bc0_6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2731:0: warning: Definition `bc0_7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc0_7 : baseChecks (fastHost 0) 21 Allowed vertexKey bl0 (partDomain {0, 1, 2} tailEleven 8 bc0_7._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2738:0: warning: Definition `bc0_8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2744:0: warning: Definition `bc0_9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2750:0: warning: Definition `bc0_10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2756:0: warning: Definition `bc0_11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc0_11 : baseChecks (fastHost 0) 21 Allowed vertexKey bl0 (partDomain {0, 1, 3} tailEleven 8 bc0_11._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2763:0: warning: Definition `bc0_12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2769:0: warning: Definition `bc0_13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2775:0: warning: Definition `bc0_14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2781:0: warning: Definition `bc0_15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc0_15 :
+  baseChecks (fastHost 0) 21 Allowed vertexKey bl0 (partDomain {0, 1, 2, 3} tailEleven 8 bc0_15._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2788:0: warning: Definition `cover0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2845:0: warning: Definition `cert0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2852:0: warning: Definition `bc1_0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2858:0: warning: Definition `bc1_1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2864:0: warning: Definition `bc1_2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2870:0: warning: Definition `bc1_3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc1_3 : baseChecks (fastHost 1) 21 N vertexKey bl1 (partDomain {0, 1} tailEleven 8 bc0_3._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2877:0: warning: Definition `bc1_4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2883:0: warning: Definition `bc1_5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2889:0: warning: Definition `bc1_6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2895:0: warning: Definition `bc1_7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc1_7 : baseChecks (fastHost 1) 21 N vertexKey bl1 (partDomain {0, 1, 2} tailEleven 8 bc0_7._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2902:0: warning: Definition `bc1_8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2908:0: warning: Definition `bc1_9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2914:0: warning: Definition `bc1_10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2920:0: warning: Definition `bc1_11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc1_11 : baseChecks (fastHost 1) 21 N vertexKey bl1 (partDomain {0, 1, 3} tailEleven 8 bc0_11._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2927:0: warning: Definition `bc1_12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2933:0: warning: Definition `bc1_13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2939:0: warning: Definition `bc1_14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2945:0: warning: Definition `bc1_15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.bc1_15 : baseChecks (fastHost 1) 21 N vertexKey bl1 (partDomain {0, 1, 2, 3} tailEleven 8 bc0_15._proof_1)
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:2952:0: warning: Definition `cover1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean:3009:0: warning: Definition `cert1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+Problem12.cert0 (S : Finset (Fin 15)) :
+  #S = 8 → ∀ F ⊆ (fastHost 0).edgeFinset ∩ S.sym2, #F = 21 → Allowed (smallCliques S (fromEdgeSet ↑F) 4)
+Problem12.cert1 (S : Finset (Fin 15)) :
+  #S = 8 → ∀ F ⊆ (fastHost 1).edgeFinset ∩ S.sym2, #F = 21 → N (smallCliques S (fromEdgeSet ↑F) 4)
+'exact_complete_target' depends on axioms: [propext, Classical.choice, Quot.sound]

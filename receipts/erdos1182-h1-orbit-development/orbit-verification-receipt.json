@@ -1,0 +1,87 @@
+{
+  "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
+  "status": "Closed exact published H1 target locally kernel-verified; official import/checker audit pending.",
+  "verified": [
+    "IsoBridge generic upper/deletion transport; allowed axioms only",
+    "OrbitParams exact copied-target assembly with two host certificate assumptions; exit0,5.24s",
+    "Largest class C1_4Bound:384automorphisms,16K4values,2024deletions; exit0,227.89s; allowed axioms only",
+    "Complete closed exact_complete_target; exit0;658.27seconds;standard three axioms only."
+  ],
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "files": {
+    "OrbitSubmission.lean": {
+      "bytes": 458583,
+      "sha256": "d95a33320de9a0ea4e45cb257e92204aec6d06f2521207c36278e0e5b2d52c49",
+      "lf_sha256": "1633b2f040cc1603991facfafa03b526037ff7279b4040a706ce63b6fb06411d"
+    },
+    "OrbitAuditProgress.lean": {
+      "bytes": 459481,
+      "sha256": "789010e4565221f4362c0aa8f5fd648b4e14cf86c81043a597716fc4a4867c5d",
+      "lf_sha256": "3a48a7e8919145ceaef6957a7a7962a7f65d063ac8ec7de4ea91f0807ab1bed1"
+    },
+    "OrbitParams.lean": {
+      "bytes": 28468,
+      "sha256": "4e818b0888cd802dec3ecdb02292eeec1d4cdbc94bd03a0fabb433a0b39e9ac4",
+      "lf_sha256": "6328b3826ecd732a39f9ed43036b2f56e15326f2f41303293aedd0d14c2318c0"
+    },
+    "IsoBridge.lean": {
+      "bytes": 18917,
+      "sha256": "46153283987b35a9be17e2ce3cca4fd1ac5d9bb69ec92717f2f820d701730adf",
+      "lf_sha256": "2f580b8bc672174b10416a6d5492754e8fc65ceab60936f7693041f6f6a0dc45"
+    },
+    "OrbitPilotProgress.lean": {
+      "bytes": 309565,
+      "sha256": "afad0558abbe7744f3ed67b29c67e42697262cfee1d43d35fe4ae57bc62b35a6",
+      "lf_sha256": "dd0637ebf68f7eac8e6c596155a226f751bb83eee4161692c91a3625558de7b5"
+    },
+    "h1-base-orbits.json": {
+      "bytes": 29157,
+      "sha256": "ef4ade03da6e06ac8387d620abb0d955f632079231354dea4d8f3565b55ae115",
+      "lf_sha256": "b9afed880f7ccaa9587a3ea1cb390fde882497d85482af654449da4cb196f8fb"
+    },
+    "h1-delete-orbits.json": {
+      "bytes": 179101,
+      "sha256": "cc2dadf90eba7ce4b1b4b32b7b5e09aaba604954b9bce76a119f3c7374e45dd7",
+      "lf_sha256": "cc2dadf90eba7ce4b1b4b32b7b5e09aaba604954b9bce76a119f3c7374e45dd7"
+    },
+    "generate-full-orbit.py": {
+      "bytes": 7146,
+      "sha256": "e45cac94e16a2a69257cca9018c2860d840b9a61352d16e427a856bdd0302d95",
+      "lf_sha256": "e45cac94e16a2a69257cca9018c2860d840b9a61352d16e427a856bdd0302d95"
+    },
+    "generate-h1-orbits.py": {
+      "bytes": 2743,
+      "sha256": "02cc88f8411896ca27118246ca328c296a1054e1007ef954dda833aa59f8947c",
+      "lf_sha256": "02cc88f8411896ca27118246ca328c296a1054e1007ef954dda833aa59f8947c"
+    },
+    "generate-delete-orbits.py": {
+      "bytes": 2542,
+      "sha256": "f50e7791844afe40ec82d21f63c53bc2203b4c3b47a6a5b10ac322b1346fda4a",
+      "lf_sha256": "f50e7791844afe40ec82d21f63c53bc2203b4c3b47a6a5b10ac322b1346fda4a"
+    }
+  },
+  "full_audit": {
+    "source": "OrbitAuditProgress.lean",
+    "exit_code": 0,
+    "elapsed_seconds": 658.27,
+    "command": "wsl -d Ubuntu -u root -- bash /mnt/d/lefttosolve/work/with-memory-limit.sh timeout 1200 /usr/bin/time -f Elapsed stdbuf -oL -eL bash /mnt/d/lefttosolve/work/run-lean-direct.sh -j1 -M3000 /mnt/d/lefttosolve/unsolvedmath/work/problem12/OrbitAuditProgress.lean",
+    "theorem": "exact_complete_target",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "log": "OrbitAuditProgress.log",
+    "log_sha256": "24488c2636ea259fd641181b878897ae515e4c097ce164ee45fbb33251ca0345",
+    "source_correspondence": {
+      "core_identical_ignoring_diagnostic_commands_and_blank_lines": true,
+      "copied_target_definition_byte_identical_after_newline_normalization_and_outer_trim": true,
+      "published_source_sha256": "c059bc2c11f830291c214b8e85d9da3a6b1a27d5bb3eda228f1c53f2f9b27635",
+      "target_definition_lf_sha256": "8ff5dd8eaf7b0c3b977698c3b9bb636c2f1278cc7edbac0923fc8b856b37e655"
+    }
+  }
+}

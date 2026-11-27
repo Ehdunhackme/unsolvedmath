@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T21:20:10.926462+00:00",
+  "updated_utc": "2026-11-27T21:49:43.359494+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 3,
   "agents_created": 20,
@@ -74,8 +74,8 @@
     {
       "agent": "problem12",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
-      "status": "symmetry_certificate_development",
-      "note": "Full partitioned check was stopped under memory pressure with no final verdict. Small numerical partitions and generic coverage pass. Native induced-host symmetry reduces15865extensions to2093; formal transport is in progress. Native H3 witness families now cover all three sizes, without Lean certificates."
+      "status": "closed_standalone_verified_official_pending",
+      "note": "Full copied exactH1 passed Lean in658.27s with only permitted axioms, all numerical certificates closed. Official import audit pending; no added count. Later competing PR12188 was submitted after our first public candidate."
     },
     {
       "agent": "problem13",
@@ -86,8 +86,8 @@
     {
       "agent": "problem14",
       "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
-      "status": "symmetry_certificate_development",
-      "note": "Sparse complement transport is Lean-verified. Native base and extension symmetries reduce66244candidate computations to1360orbits; exact coverage and numerical certificates remain pending."
+      "status": "official_compact_audit_running",
+      "note": "CompactH2 candidate passes lint, exact parameterized wrapper and full small pilot. Official audit46071357845 running. H3 allocation-normalization bridge drafted separately."
     },
     {
       "agent": "problem15",
@@ -104,8 +104,8 @@
     {
       "agent": "problem17",
       "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
-      "status": "orbit_bridge_development",
-      "note": "Transparent RUP soundness is Lean-verified but the Erd\u0151s1 certificate is too large; a second SAT encoding timed out. Graph pilots motivate an independent orbit-coverage bridge, drafted and awaiting compilation."
+      "status": "graph_certificate_bridge_development",
+      "note": "Generic orbit coverage and clique-intersection transport are Lean-verified and published as uncounted helpers. Exact host clique enumeration is being optimized; finalH3 obstruction certificates remain pending."
     },
     {
       "agent": "problem18",

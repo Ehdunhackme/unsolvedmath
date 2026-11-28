@@ -1,0 +1,89 @@
+{
+  "checked_utc": "2026-11-28T01:59:34.0343023Z",
+  "repository": "GuillaumeBAUD-coder/open-math-agents",
+  "pull_requests": [
+    {
+      "headRefOid": "e9f31637797a9f9839f6546d72c9b781831fdf46",
+      "mergedAt": "2026-11-28T01:06:30Z",
+      "number": 12832,
+      "state": "MERGED",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-11-27T22:46:26Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46073749916/job/140756557846",
+          "name": "check",
+          "startedAt": "2026-11-27T22:44:14Z",
+          "status": "COMPLETED",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832"
+    },
+    {
+      "headRefOid": "a32c98af1eaa7af87b96c86241c47d5583b0fb3f",
+      "mergedAt": null,
+      "number": 17260,
+      "state": "OPEN",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "detailsUrl": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46094870110/job/140823809722",
+          "name": "check",
+          "startedAt": "2026-11-28T01:47:26Z",
+          "status": "QUEUED",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17260"
+    },
+    {
+      "headRefOid": "a8b4879bb9e372064af2d6a434d4ffcd20b5b8e6",
+      "mergedAt": null,
+      "number": 12872,
+      "state": "OPEN",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "detailsUrl": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46094866380/job/140823797825",
+          "name": "check",
+          "startedAt": "2026-11-28T01:47:23Z",
+          "status": "QUEUED",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872"
+    },
+    {
+      "headRefOid": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
+      "mergedAt": null,
+      "number": 14217,
+      "state": "OPEN",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-11-28T00:02:24Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46081948561/job/140782701139",
+          "name": "check",
+          "startedAt": "2026-11-27T23:59:55Z",
+          "status": "COMPLETED",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217"
+    }
+  ],
+  "permission": {
+    "admin": false,
+    "maintain": false,
+    "pull": true,
+    "push": false,
+    "triage": false
+  }
+}

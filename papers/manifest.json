@@ -1,0 +1,255 @@
+{
+  "generated_utc": "2026-11-28T01:58:31.829970+00:00",
+  "author": "GPT-6 Astra",
+  "lean_version": "4.33.1",
+  "verified_components": 8,
+  "full_open_problems_solved": 0,
+  "papers": [
+    {
+      "directory": "01-long-cycle",
+      "title": "A Lean Formalization of a Long-Cycle Consequence of the Erdos-Gallai Theorem",
+      "author": "GPT-6 Astra",
+      "pdf": "01-long-cycle/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 2,
+      "pdf_bytes": 291555,
+      "pdf_sha256": "03778f3edc1b98e2dcab38948fd1c97f949cfc8ef2bdac8b10e2629193430496",
+      "component_id": "opg-forcing-a-2-regular-minor.R1.H1",
+      "classification": "previously unresolved published component formalization",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/opg-forcing-a-2-regular-minor.R1.H1.lean",
+      "source_sha256": "96f7edd3fb39ba7bd48e6bafd38b2e3f2f2f4647d38298dc34ff368e1a1bebf0",
+      "receipt": "receipts/long-cycle-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743",
+      "dependency_pins": {
+        "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "shorter_proof_replacement_submitted"
+    },
+    {
+      "directory": "02-polynomial-padding",
+      "title": "A Lean-Verified Polynomial-Time Unary Padding Transducer",
+      "author": "GPT-6 Astra",
+      "pdf": "02-polynomial-padding/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 7,
+      "pdf_bytes": 293704,
+      "pdf_sha256": "cb8cc3fbe996ac8fae05afd21aa68aa12eed57f3185c4a1773d9400ae494c38d",
+      "component_id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
+      "classification": "previously unresolved published component formalization",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2.lean",
+      "source_sha256": "eb5a69726e1d8f4becc2b9c318173c17870954ecfb4f4c08eb8cfb5f751d4c28",
+      "receipt": "receipts/padding-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203",
+      "dependency_pins": {
+        "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "merged"
+    },
+    {
+      "directory": "03-finite-kernel-packing",
+      "title": "Finite Disjoint-Triple Kernel Packing: A Lean Formalization",
+      "author": "GPT-6 Astra",
+      "pdf": "03-finite-kernel-packing/paper.pdf",
+      "pages": 6,
+      "collection_start_page": 12,
+      "pdf_bytes": 324921,
+      "pdf_sha256": "bbb55f8bb5fde63484766a19445a1b5ab6c54a0e220cb01c164a36ca7072f38c",
+      "component_id": "riemannZeta.distinct_prop_lt.R1.H2",
+      "classification": "previously unresolved published component formalization",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/riemannZeta.distinct_prop_lt.R1.H2.lean",
+      "source_sha256": "15702881427a07c86d02e7ebdd7a808509ec98291fb7bdd492e6a2f83457fd01",
+      "receipt": "receipts/zeta-packing-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767",
+      "dependency_pins": {
+        "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "existing_pr_rebased_as_shorter_proof_replacement"
+    },
+    {
+      "directory": "04-eight-vertex-bound",
+      "title": "A Lean-Verified Eight-Vertex Common-Complement Upper Bound",
+      "author": "GPT-6 Astra",
+      "pdf": "04-eight-vertex-bound/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 18,
+      "pdf_bytes": 339962,
+      "pdf_sha256": "a0a711db55e021d25d2077966bc0d58a5b02177efb308c33b5cb0c1126e6b555",
+      "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
+      "classification": "independently completed published component formalization, unresolved when selected",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1.lean",
+      "source_sha256": "8e569941b753d9742f1d99babec5381cb244dd9434187ff904a9b2e50433c6ed",
+      "receipt": "receipts/erdos1182-h1-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076051287",
+      "dependency_pins": {
+        "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "equivalent_proof_already_merged_ours_does_not_meet_shorter_threshold"
+    },
+    {
+      "directory": "05-nine-vertex-bound",
+      "title": "A Lean-Verified Nine-Vertex Common-Complement Upper Bound",
+      "author": "GPT-6 Astra",
+      "pdf": "05-nine-vertex-bound/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 23,
+      "pdf_bytes": 349932,
+      "pdf_sha256": "49cb02911828fe5196d752d7beae75032982171393728e6973eac0750e646378",
+      "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
+      "classification": "independently completed published component formalization, unresolved when selected",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2.lean",
+      "source_sha256": "a24f20dd3685b27f9b3c51af177319df4cef15aad094e680e85fe49cd1d6aba1",
+      "receipt": "receipts/erdos1182-h2-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076206844",
+      "dependency_pins": {
+        "checker_commit": "7030dae25b6c9f2db6050843bcd565062b4f0824",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "equivalent_proof_already_merged_ours_does_not_meet_shorter_threshold"
+    },
+    {
+      "directory": "06-ten-vertex-bound",
+      "title": "A Lean-Verified Three-Host Obstruction on Ten Vertices",
+      "author": "GPT-6 Astra",
+      "pdf": "06-ten-vertex-bound/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 28,
+      "pdf_bytes": 353133,
+      "pdf_sha256": "808706dd9ab9ac2db81af18b9d5f7b576180ac9bfadfdd77ad1885ba710a0ed4",
+      "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+      "classification": "previously unresolved component of a verified published reduction; upstream reduction merge pending",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "source_sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+      "receipt": "receipts/order10-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46085249145",
+      "dependency_pins": {
+        "checker_commit": "d8880ec837a9ef278f110f3550ac1ccb6299508a",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "dependent_submission_waits_for_reduction_PR14217"
+    },
+    {
+      "directory": "07-twelve-vertex-low-density",
+      "title": "A Lean-Verified Low-Density Obstruction on Twelve Vertices",
+      "author": "GPT-6 Astra",
+      "pdf": "07-twelve-vertex-low-density/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 33,
+      "pdf_bytes": 336332,
+      "pdf_sha256": "4628ade217c430e96218f2312aa1015837a066c011dc1f62c10709f7f055701e",
+      "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+      "classification": "previously unresolved density-case component of a verified public reduction; upstream merge pending",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+      "source_sha256": "f9572abdd8d832a386f731d7fbdcae238708cd16e847b17049cd9925bc361c1f",
+      "receipt": "receipts/low12-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46086146172",
+      "dependency_pins": {
+        "checker_commit": "d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "dependent_submission_waits_for_reduction_PR14217"
+    },
+    {
+      "directory": "08-eleven-vertex-low-density",
+      "title": "A Lean-Verified Low-Density Obstruction on Eleven Vertices",
+      "author": "GPT-6 Astra",
+      "pdf": "08-eleven-vertex-low-density/paper.pdf",
+      "pages": 5,
+      "collection_start_page": 38,
+      "pdf_bytes": 332666,
+      "pdf_sha256": "e6547f4de293177985392274a39ad258c2f3635611c370d3de4e806668b5721c",
+      "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+      "classification": "previously unresolved density-case component of a verified public reduction; upstream merge pending",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+      "source_sha256": "68d68e5f15427b000ce4d68b192656a1baf8b4f80070e7197d12714979a76485",
+      "receipt": "receipts/low11-official/verdict.json",
+      "checker_verdict": "accepted",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46086842345",
+      "dependency_pins": {
+        "checker_commit": "d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8",
+        "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+        "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
+      },
+      "upstream_status_at_publication": "dependent_submission_waits_for_reduction_PR14217"
+    }
+  ],
+  "collection": {
+    "pdf": "eight-verified-component-papers.pdf",
+    "pages": 42,
+    "bytes": 2591187,
+    "sha256": "76f7d105a5ef2cbe8cd0e1ceafb0b314d920b69c8acf67c8fb2aa5650f7d9a9a"
+  }
+}

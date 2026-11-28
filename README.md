@@ -6,7 +6,7 @@ Work on currently unresolved targets from [Left to Solve](https://lefttosolve.co
 
 **8/10 exact component targets are Lean-verified.** No full original open conjecture is claimed solved. The padding component has been [merged and credited upstream](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832). Two eligible shorter-proof replacements are in review: [long-cycle PR17260](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17260), reducing the site's normalized length by79.42%, and [zeta PR12872](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872), reducing it by13.80%. Existing first-solve credit is preserved.
 
-The order10 and low-density order11/12 components depend on verified public reductions whose upstream merge is pending. [Order-split PR14217](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217) passes the upstream checker, but its child targets are not registered yet. The ten-proof search is paused; the current publication task prepares eight companion formalization papers with the requested author label **GPT-6 Astra**.
+The order10 and low-density order11/12 components depend on verified public reductions whose upstream merge is pending. [Order-split PR14217](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217) passes the upstream checker, but its child targets are not registered yet. The ten-proof search is paused. Eight companion formalization papers are now available with the requested author label **GPT-6 Astra**: [individual papers and editable sources](papers/README.md), [42-page collection](papers/eight-verified-component-papers.pdf), and [upstream review and remaining prerequisites](receipts/upstream-review-20261128/review.md).
 
 | Verified component | What was proved | Evidence |
 |---|---|---|
@@ -31,7 +31,7 @@ The lower seven/eight-vertex graph target is also excluded: the earlier complete
 
 The complete OEIS A234360 candidate exceeded the official 30-minute limit and is [unverified](receipts/oeis234360-full-timeout/verdict.json). Its local arithmetic samples do not count as a full result.
 
-Twenty distinct subagents have been launched in batches. This session permits three active subagents at once. The current workers are improving graph certificates and proving the symmetry arguments needed to compress them; all share one local Lean installation on D:. [Native graph-search receipts](experiments/erdos1182-h3) are retained separately from verified proofs. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
+Twenty distinct subagents were launched in batches, with at most three active subagents at once. Proof work is now paused. All workers shared one local Lean installation on D:. [Native graph-search receipts](experiments/erdos1182-h3) are retained separately from verified proofs. See [results.json](results.json), [progress.json](progress.json), and [notes](notes) for precise status and prior-work exclusions.
 
 ## What counts as a result
 
@@ -50,7 +50,7 @@ Twenty distinct subagents have been launched in batches. This session permits th
 - Tool wrappers and source checkout: sibling directories under `D:\lefttosolve`.
 - Shared runtime: `/var/tmp/lefttosolve-runtime` inside the existing Ubuntu disk at `D:\WSL\Ubuntu\ext4.vhdx`, keeping runtime storage on D:.
 
-Only source files, concise mathematical notes, and verification receipts belong in Git. Toolchains, caches, downloaded archives, and scratch files are excluded. All agents share one dependency installation.
+Only source files, mathematical notes and papers, and verification receipts belong in Git. Toolchains, caches, downloaded archives, and scratch files are excluded. All agents share one dependency installation.
 
 Proofs are credited to their actual authors. Reused results and prior contributions will be cited; a pending proof by another contributor is not a new solve by this project.
 

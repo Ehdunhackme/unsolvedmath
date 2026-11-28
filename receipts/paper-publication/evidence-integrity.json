@@ -1,0 +1,87 @@
+{
+  "status": "evidence_integrity_passed",
+  "count": 8,
+  "is_new_lean_run": false,
+  "results": [
+    {
+      "id": "opg-forcing-a-2-regular-minor.R1.H1",
+      "sha256": "96f7edd3fb39ba7bd48e6bafd38b2e3f2f2f4647d38298dc34ff368e1a1bebf0",
+      "bytes": 30676,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
+      "sha256": "eb5a69726e1d8f4becc2b9c318173c17870954ecfb4f4c08eb8cfb5f751d4c28",
+      "bytes": 74332,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "riemannZeta.distinct_prop_lt.R1.H2",
+      "sha256": "15702881427a07c86d02e7ebdd7a808509ec98291fb7bdd492e6a2f83457fd01",
+      "bytes": 12387,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
+      "sha256": "8e569941b753d9742f1d99babec5381cb244dd9434187ff904a9b2e50433c6ed",
+      "bytes": 455574,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
+      "sha256": "a24f20dd3685b27f9b3c51af177319df4cef15aad094e680e85fe49cd1d6aba1",
+      "bytes": 502195,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+      "sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+      "bytes": 496751,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+      "sha256": "f9572abdd8d832a386f731d7fbdcae238708cd16e847b17049cd9925bc361c1f",
+      "bytes": 43642,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+      "sha256": "68d68e5f15427b000ce4d68b192656a1baf8b4f80070e7197d12714979a76485",
+      "bytes": 385123,
+      "axioms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "label": "order10",
+    "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+    "branch": "codex/ready-order10-component",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "a840c092a9c195ff155f0341eb44005e858c848a",
+    "sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+    "requires_upstream_paths": [
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean"
+    ],
+    "status": "prepared_single_file_branch; PR deferred until prerequisites merge and target registration succeeds",
+    "source_url": "https://github.com/Ehdunhackme/open-math-agents/blob/a840c092a9c195ff155f0341eb44005e858c848a/proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean"
+  },
+  {
+    "label": "density11",
+    "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+    "branch": "codex/ready-density11-component",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "8824e48ba6d0764f807c08a0ee7207461fc2bdc2",
+    "sha256": "7bd09de72fab05fea71c93fe1acdb6ca312986136a07db852ef72613b06b1d67",
+    "requires_upstream_paths": [
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean"
+    ],
+    "status": "prepared_single_file_branch; PR deferred until prerequisites merge and target registration succeeds",
+    "source_url": "https://github.com/Ehdunhackme/open-math-agents/blob/8824e48ba6d0764f807c08a0ee7207461fc2bdc2/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean"
+  },
+  {
+    "label": "density12",
+    "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+    "branch": "codex/ready-density12-component",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "d25d8649c155932ea84b069dce9869da76e03f21",
+    "sha256": "fdf74cbdbdfb4ebe466931a121f82062e22cd7e007f8fce512f04fd4b75ef10e",
+    "requires_upstream_paths": [
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean"
+    ],
+    "status": "prepared_single_file_branch; PR deferred until prerequisites merge and target registration succeeds",
+    "source_url": "https://github.com/Ehdunhackme/open-math-agents/blob/d25d8649c155932ea84b069dce9869da76e03f21/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean"
+  },
+  {
+    "label": "low11",
+    "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean",
+    "branch": "codex/ready-low11-component",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "d2b70343cb22d024821cc091426a043a6f45d0da",
+    "sha256": "68d68e5f15427b000ce4d68b192656a1baf8b4f80070e7197d12714979a76485",
+    "requires_upstream_paths": [
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean"
+    ],
+    "status": "prepared_single_file_branch; PR deferred until prerequisites merge and target registration succeeds",
+    "source_url": "https://github.com/Ehdunhackme/open-math-agents/blob/d2b70343cb22d024821cc091426a043a6f45d0da/proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean"
+  },
+  {
+    "label": "low12",
+    "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean",
+    "branch": "codex/ready-low12-component",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "2310d294b319933fc31d9ac852e7b5bbfc20b1e3",
+    "sha256": "f9572abdd8d832a386f731d7fbdcae238708cd16e847b17049cd9925bc361c1f",
+    "requires_upstream_paths": [
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+      "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean"
+    ],
+    "status": "prepared_single_file_branch; PR deferred until prerequisites merge and target registration succeeds",
+    "source_url": "https://github.com/Ehdunhackme/open-math-agents/blob/2310d294b319933fc31d9ac852e7b5bbfc20b1e3/proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean"
+  }
+]

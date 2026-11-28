@@ -11,6 +11,7 @@ import re
 import shlex
 import shutil
 import subprocess
+import time
 from pathlib import Path
 
 parser = argparse.ArgumentParser()
@@ -121,6 +122,8 @@ result = subprocess.Popen(['bash', 'tools/check.sh', f'{folder}/{args.problem}.l
 # checker still receives exactly the original stdout/stderr. This preserves
 # diagnostics if the runner terminates before artifact upload can execute.
 offset = 0
+started = time.monotonic()
+last_heartbeat = started
 while True:
     try:
         result.wait(timeout=15)
@@ -134,6 +137,11 @@ while True:
             offset = stream.tell()
         if chunk:
             print(chunk.decode('utf-8', errors='replace'), end='', flush=True)
+    now = time.monotonic()
+    if result.returncode is None and now - last_heartbeat >= 60:
+        print(f'Exact checker still running ({int(now - started)} seconds); '
+              'no proof verdict yet.', flush=True)
+        last_heartbeat = now
     if result.returncode is not None:
         break
 if (out / 'verdict.json').exists():

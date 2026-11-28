@@ -1,0 +1,20 @@
+{
+  "status": "kernel_verified_experiment",
+  "official_site_checker": false,
+  "counted_for_ten": false,
+  "source": "experiments/middle12/Middle12ContainmentChecks.lean",
+  "source_sha256": "bc7baa20c99656dc08f123c0a117f7ee2c3e200be08e8d82c441bf123b39a1fa",
+  "repository_commit": "2a42a2f16f22813c24733826429bd0cfaf89845c",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "exit_code": 0,
+  "elapsed_seconds": 74.976314723,
+  "printed_axiom_audits": {
+    "Order12MiddleLeaves.rejected_of_rows": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46088019546"
+}

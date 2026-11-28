@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:28:44.664997+00:00",
+  "updated_utc": "2026-11-28T00:33:47.902505+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -162,21 +162,27 @@
   "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof.",
   "development_checks_active": [
     {
-      "run": 46087893657,
-      "target": "middle11 orbit, all690 representatives"
-    },
-    {
-      "run": 46087898098,
-      "target": "middle11 all690 containment maps"
+      "run": 46088233507,
+      "target": "middle11 repaired complete containment"
     },
     {
       "run": 46088002177,
-      "target": "middle12 orbit, all766 representatives"
+      "target": "middle12 complete orbit"
+    }
+  ],
+  "development_checks_note": "Parallel larger-runner checks use the same pinned Lean/Mathlib. They are intermediate obligations only and explicitly do not count; final full targets must pass the unchanged official checker.",
+  "development_checks_completed": [
+    {
+      "run": 46087893657,
+      "target": "middle11 orbit",
+      "status": "kernel_verified_experiment",
+      "counted": false
     },
     {
       "run": 46088019546,
-      "target": "middle12 all766 containment maps"
+      "target": "middle12 containment",
+      "status": "kernel_verified_experiment",
+      "counted": false
     }
-  ],
-  "development_checks_note": "Parallel larger-runner checks use the same pinned Lean/Mathlib. They are intermediate obligations only and explicitly do not count; final full targets must pass the unchanged official checker."
+  ]
 }

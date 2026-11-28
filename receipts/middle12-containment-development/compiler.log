@@ -1,0 +1,688 @@
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:417:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:441:0: warning: automatically included section variable(s) unused in theorem `DeletionOrbit.preservingAction_preserves`:
+  [DecidableEq Edge]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Edge] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:958:0: warning: Definition `checked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:993:0: warning: Definition `pair_check` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1020:0: warning: Definition `checked_triangles` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1058:0: warning: Definition `listed_maps` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1062:0: warning: Definition `listed_good` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1104:0: warning: Definition `host_eq_published` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1212:0: warning: Definition `patternRowsChecked` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1220:0: warning: Definition `targetRowsChecked0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1222:0: warning: Definition `hostRowsChecked0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1224:0: warning: Definition `trianglesChecked0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1226:0: warning: Definition `maskChecked0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1228:0: warning: Definition `targetRowsChecked1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1230:0: warning: Definition `hostRowsChecked1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1232:0: warning: Definition `trianglesChecked1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1234:0: warning: Definition `maskChecked1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1236:0: warning: Definition `targetRowsChecked2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1238:0: warning: Definition `hostRowsChecked2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1240:0: warning: Definition `trianglesChecked2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1242:0: warning: Definition `maskChecked2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1244:0: warning: Definition `targetRowsChecked3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1246:0: warning: Definition `hostRowsChecked3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1248:0: warning: Definition `trianglesChecked3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1250:0: warning: Definition `maskChecked3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1252:0: warning: Definition `targetRowsChecked4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1254:0: warning: Definition `hostRowsChecked4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1256:0: warning: Definition `trianglesChecked4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1258:0: warning: Definition `maskChecked4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1260:0: warning: Definition `targetRowsChecked5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1262:0: warning: Definition `hostRowsChecked5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1264:0: warning: Definition `trianglesChecked5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1266:0: warning: Definition `maskChecked5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1324:0: warning: Definition `host5_eq` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1355:0: warning: Definition `checkedContainmentLayer0Block0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1361:0: warning: Definition `checkedContainmentLayer1Block0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1362:0: warning: Definition `checkedContainmentLayer1Block1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1369:0: warning: Definition `checkedContainmentLayer2Block0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1370:0: warning: Definition `checkedContainmentLayer2Block1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1371:0: warning: Definition `checkedContainmentLayer2Block2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1372:0: warning: Definition `checkedContainmentLayer2Block3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1373:0: warning: Definition `checkedContainmentLayer2Block4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1374:0: warning: Definition `checkedContainmentLayer2Block5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1375:0: warning: Definition `checkedContainmentLayer2Block6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1387:0: warning: Definition `checkedContainmentLayer3Block0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1388:0: warning: Definition `checkedContainmentLayer3Block1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1389:0: warning: Definition `checkedContainmentLayer3Block2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1390:0: warning: Definition `checkedContainmentLayer3Block3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1391:0: warning: Definition `checkedContainmentLayer3Block4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1392:0: warning: Definition `checkedContainmentLayer3Block5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1393:0: warning: Definition `checkedContainmentLayer3Block6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1394:0: warning: Definition `checkedContainmentLayer3Block7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1395:0: warning: Definition `checkedContainmentLayer3Block8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1396:0: warning: Definition `checkedContainmentLayer3Block9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1397:0: warning: Definition `checkedContainmentLayer3Block10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1398:0: warning: Definition `checkedContainmentLayer3Block11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1399:0: warning: Definition `checkedContainmentLayer3Block12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1400:0: warning: Definition `checkedContainmentLayer3Block13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1401:0: warning: Definition `checkedContainmentLayer3Block14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1402:0: warning: Definition `checkedContainmentLayer3Block15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1403:0: warning: Definition `checkedContainmentLayer3Block16` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1404:0: warning: Definition `checkedContainmentLayer3Block17` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1405:0: warning: Definition `checkedContainmentLayer3Block18` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1406:0: warning: Definition `checkedContainmentLayer3Block19` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1407:0: warning: Definition `checkedContainmentLayer3Block20` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1408:0: warning: Definition `checkedContainmentLayer3Block21` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1409:0: warning: Definition `checkedContainmentLayer3Block22` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1410:0: warning: Definition `checkedContainmentLayer3Block23` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1411:0: warning: Definition `checkedContainmentLayer3Block24` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1412:0: warning: Definition `checkedContainmentLayer3Block25` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1413:0: warning: Definition `checkedContainmentLayer3Block26` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1414:0: warning: Definition `checkedContainmentLayer3Block27` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1415:0: warning: Definition `checkedContainmentLayer3Block28` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1416:0: warning: Definition `checkedContainmentLayer3Block29` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1417:0: warning: Definition `checkedContainmentLayer3Block30` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1418:0: warning: Definition `checkedContainmentLayer3Block31` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1455:0: warning: Definition `checkedContainmentLayer4Block0` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1456:0: warning: Definition `checkedContainmentLayer4Block1` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1457:0: warning: Definition `checkedContainmentLayer4Block2` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1458:0: warning: Definition `checkedContainmentLayer4Block3` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1459:0: warning: Definition `checkedContainmentLayer4Block4` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1460:0: warning: Definition `checkedContainmentLayer4Block5` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1461:0: warning: Definition `checkedContainmentLayer4Block6` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1462:0: warning: Definition `checkedContainmentLayer4Block7` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1463:0: warning: Definition `checkedContainmentLayer4Block8` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1464:0: warning: Definition `checkedContainmentLayer4Block9` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1465:0: warning: Definition `checkedContainmentLayer4Block10` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1466:0: warning: Definition `checkedContainmentLayer4Block11` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1467:0: warning: Definition `checkedContainmentLayer4Block12` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1468:0: warning: Definition `checkedContainmentLayer4Block13` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1469:0: warning: Definition `checkedContainmentLayer4Block14` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1470:0: warning: Definition `checkedContainmentLayer4Block15` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1471:0: warning: Definition `checkedContainmentLayer4Block16` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1472:0: warning: Definition `checkedContainmentLayer4Block17` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1473:0: warning: Definition `checkedContainmentLayer4Block18` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1474:0: warning: Definition `checkedContainmentLayer4Block19` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1475:0: warning: Definition `checkedContainmentLayer4Block20` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1476:0: warning: Definition `checkedContainmentLayer4Block21` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1477:0: warning: Definition `checkedContainmentLayer4Block22` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1478:0: warning: Definition `checkedContainmentLayer4Block23` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1479:0: warning: Definition `checkedContainmentLayer4Block24` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1480:0: warning: Definition `checkedContainmentLayer4Block25` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1481:0: warning: Definition `checkedContainmentLayer4Block26` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1482:0: warning: Definition `checkedContainmentLayer4Block27` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1483:0: warning: Definition `checkedContainmentLayer4Block28` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1484:0: warning: Definition `checkedContainmentLayer4Block29` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1485:0: warning: Definition `checkedContainmentLayer4Block30` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1486:0: warning: Definition `checkedContainmentLayer4Block31` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1487:0: warning: Definition `checkedContainmentLayer4Block32` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1488:0: warning: Definition `checkedContainmentLayer4Block33` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1489:0: warning: Definition `checkedContainmentLayer4Block34` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1490:0: warning: Definition `checkedContainmentLayer4Block35` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1491:0: warning: Definition `checkedContainmentLayer4Block36` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1492:0: warning: Definition `checkedContainmentLayer4Block37` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1493:0: warning: Definition `checkedContainmentLayer4Block38` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1494:0: warning: Definition `checkedContainmentLayer4Block39` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1495:0: warning: Definition `checkedContainmentLayer4Block40` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1496:0: warning: Definition `checkedContainmentLayer4Block41` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1497:0: warning: Definition `checkedContainmentLayer4Block42` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1498:0: warning: Definition `checkedContainmentLayer4Block43` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1499:0: warning: Definition `checkedContainmentLayer4Block44` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1500:0: warning: Definition `checkedContainmentLayer4Block45` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1501:0: warning: Definition `checkedContainmentLayer4Block46` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1502:0: warning: Definition `checkedContainmentLayer4Block47` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1503:0: warning: Definition `checkedContainmentLayer4Block48` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1504:0: warning: Definition `checkedContainmentLayer4Block49` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1505:0: warning: Definition `checkedContainmentLayer4Block50` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1506:0: warning: Definition `checkedContainmentLayer4Block51` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1507:0: warning: Definition `checkedContainmentLayer4Block52` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1508:0: warning: Definition `checkedContainmentLayer4Block53` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1509:0: warning: Definition `checkedContainmentLayer4Block54` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1510:0: warning: Definition `checkedContainmentLayer4Block55` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1511:0: warning: Definition `checkedContainmentLayer4Block56` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1512:0: warning: Definition `checkedContainmentLayer4Block57` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1513:0: warning: Definition `checkedContainmentLayer4Block58` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1514:0: warning: Definition `checkedContainmentLayer4Block59` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1515:0: warning: Definition `checkedContainmentLayer4Block60` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1516:0: warning: Definition `checkedContainmentLayer4Block61` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1517:0: warning: Definition `checkedContainmentLayer4Block62` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1518:0: warning: Definition `checkedContainmentLayer4Block63` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1519:0: warning: Definition `checkedContainmentLayer4Block64` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1520:0: warning: Definition `checkedContainmentLayer4Block65` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1521:0: warning: Definition `checkedContainmentLayer4Block66` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1522:0: warning: Definition `checkedContainmentLayer4Block67` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1523:0: warning: Definition `checkedContainmentLayer4Block68` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1524:0: warning: Definition `checkedContainmentLayer4Block69` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1525:0: warning: Definition `checkedContainmentLayer4Block70` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1526:0: warning: Definition `checkedContainmentLayer4Block71` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1527:0: warning: Definition `checkedContainmentLayer4Block72` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1528:0: warning: Definition `checkedContainmentLayer4Block73` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1529:0: warning: Definition `checkedContainmentLayer4Block74` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1530:0: warning: Definition `checkedContainmentLayer4Block75` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1531:0: warning: Definition `checkedContainmentLayer4Block76` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1532:0: warning: Definition `checkedContainmentLayer4Block77` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1533:0: warning: Definition `checkedContainmentLayer4Block78` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1534:0: warning: Definition `checkedContainmentLayer4Block79` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1535:0: warning: Definition `checkedContainmentLayer4Block80` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1536:0: warning: Definition `checkedContainmentLayer4Block81` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1537:0: warning: Definition `checkedContainmentLayer4Block82` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1538:0: warning: Definition `checkedContainmentLayer4Block83` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1539:0: warning: Definition `checkedContainmentLayer4Block84` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1540:0: warning: Definition `checkedContainmentLayer4Block85` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1541:0: warning: Definition `checkedContainmentLayer4Block86` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1542:0: warning: Definition `checkedContainmentLayer4Block87` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1543:0: warning: Definition `checkedContainmentLayer4Block88` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1544:0: warning: Definition `checkedContainmentLayer4Block89` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1545:0: warning: Definition `checkedContainmentLayer4Block90` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1546:0: warning: Definition `checkedContainmentLayer4Block91` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1547:0: warning: Definition `checkedContainmentLayer4Block92` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1548:0: warning: Definition `checkedContainmentLayer4Block93` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1549:0: warning: Definition `checkedContainmentLayer4Block94` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1550:0: warning: Definition `checkedContainmentLayer4Block95` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1551:0: warning: Definition `checkedContainmentLayer4Block96` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1552:0: warning: Definition `checkedContainmentLayer4Block97` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1553:0: warning: Definition `checkedContainmentLayer4Block98` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1554:0: warning: Definition `checkedContainmentLayer4Block99` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1555:0: warning: Definition `checkedContainmentLayer4Block100` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1556:0: warning: Definition `checkedContainmentLayer4Block101` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1557:0: warning: Definition `checkedContainmentLayer4Block102` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1558:0: warning: Definition `checkedContainmentLayer4Block103` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1559:0: warning: Definition `checkedContainmentLayer4Block104` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1560:0: warning: Definition `checkedContainmentLayer4Block105` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1561:0: warning: Definition `checkedContainmentLayer4Block106` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1562:0: warning: Definition `checkedContainmentLayer4Block107` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1563:0: warning: Definition `checkedContainmentLayer4Block108` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1564:0: warning: Definition `checkedContainmentLayer4Block109` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1565:0: warning: Definition `checkedContainmentLayer4Block110` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1566:0: warning: Definition `checkedContainmentLayer4Block111` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1567:0: warning: Definition `checkedContainmentLayer4Block112` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1568:0: warning: Definition `checkedContainmentLayer4Block113` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1569:0: warning: Definition `checkedContainmentLayer4Block114` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1570:0: warning: Definition `checkedContainmentLayer4Block115` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1571:0: warning: Definition `checkedContainmentLayer4Block116` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1572:0: warning: Definition `checkedContainmentLayer4Block117` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1573:0: warning: Definition `checkedContainmentLayer4Block118` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1574:0: warning: Definition `checkedContainmentLayer4Block119` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1575:0: warning: Definition `checkedContainmentLayer4Block120` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1576:0: warning: Definition `checkedContainmentLayer4Block121` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1577:0: warning: Definition `checkedContainmentLayer4Block122` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1578:0: warning: Definition `checkedContainmentLayer4Block123` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1579:0: warning: Definition `checkedContainmentLayer4Block124` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1580:0: warning: Definition `checkedContainmentLayer4Block125` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1581:0: warning: Definition `checkedContainmentLayer4Block126` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1582:0: warning: Definition `checkedContainmentLayer4Block127` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1583:0: warning: Definition `checkedContainmentLayer4Block128` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1584:0: warning: Definition `checkedContainmentLayer4Block129` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1585:0: warning: Definition `checkedContainmentLayer4Block130` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1586:0: warning: Definition `checkedContainmentLayer4Block131` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1587:0: warning: Definition `checkedContainmentLayer4Block132` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1588:0: warning: Definition `checkedContainmentLayer4Block133` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1589:0: warning: Definition `checkedContainmentLayer4Block134` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1590:0: warning: Definition `checkedContainmentLayer4Block135` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1591:0: warning: Definition `checkedContainmentLayer4Block136` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1592:0: warning: Definition `checkedContainmentLayer4Block137` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1593:0: warning: Definition `checkedContainmentLayer4Block138` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1594:0: warning: Definition `checkedContainmentLayer4Block139` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1595:0: warning: Definition `checkedContainmentLayer4Block140` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1596:0: warning: Definition `checkedContainmentLayer4Block141` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1597:0: warning: Definition `checkedContainmentLayer4Block142` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1598:0: warning: Definition `checkedContainmentLayer4Block143` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1599:0: warning: Definition `checkedContainmentLayer4Block144` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1600:0: warning: Definition `checkedContainmentLayer4Block145` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1601:0: warning: Definition `checkedContainmentLayer4Block146` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1602:0: warning: Definition `checkedContainmentLayer4Block147` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1603:0: warning: Definition `checkedContainmentLayer4Block148` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1604:0: warning: Definition `checkedContainmentLayer4Block149` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1605:0: warning: Definition `checkedContainmentLayer4Block150` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle12/Middle12ContainmentChecks.lean:1606:0: warning: Definition `checkedContainmentLayer4Block151` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'Order12MiddleLeaves.rejected_of_rows' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T01:01:02.343101+00:00",
+  "updated_utc": "2026-11-28T01:19:28.174103+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -143,28 +143,21 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "8/10 verified. Original complete middle11/12 proofs and equivalent parallel-evaluation versions are under exact official audit. The first accepted exact source per target will be retained; redundant runs will then be canceled. No new mathematical splitting.",
+  "root_current_target": "8/10 verified. Earlier top-level GitHub statuses were stale: step details show interrupted compile jobs without mathematical verdicts. Three optimized exact audits currently run, two with live diagnostic mirroring, heartbeat, and always-upload. Exact checker and candidate proof bytes are unchanged.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [
     {
-      "run": 46089382493,
-      "target": "middle11 density46",
-      "candidate_sha256": "dad9d406549318beac63d12a388ddb971df8bdc8bc990e8ef2f615f582f1ea4f"
+      "run": 46092453118,
+      "target": "middle11 optimized; live diagnostics"
     },
     {
-      "run": 46089386501,
-      "target": "middle12 density52-54",
-      "candidate_sha256": "b852b445285c2062f88de0bc65296b1bc8a39727a4dd261b533ad3843ae0e500"
+      "run": 46092456974,
+      "target": "middle12 optimized; live diagnostics"
     },
     {
       "run": 46090868239,
-      "target": "middle11 density46, parallel proof groups",
-      "candidate_sha256": "0a89cf68ebe5a261da5f8209f82657c449450365ad7b9c117084ce8c8745254e"
-    },
-    {
-      "run": 46090872812,
-      "target": "middle12 density52-54, parallel proof groups",
-      "candidate_sha256": "2189b07f1790a608e314a1308e294087c58b62c132608eb8fdf1a2658a3a854d"
+      "attempt": 2,
+      "target": "middle11 optimized unchanged retry"
     }
   ],
   "submitted_reductions": [
@@ -213,6 +206,15 @@
       "target": "bothcanonicalbaseidentities/depths",
       "status": "kernel_verified_experiment",
       "counted": false
+    }
+  ],
+  "interrupted_middle_audits": [
+    46089382493,
+    46089386501,
+    46090872812,
+    {
+      "run": 46090868239,
+      "attempt": 1
     }
   ]
 }

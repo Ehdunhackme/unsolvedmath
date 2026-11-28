@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:44:53.592657+00:00",
+  "updated_utc": "2026-11-28T01:01:02.343101+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -143,7 +143,7 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "8/10 exact components verified. Both complete middle-density candidates are frozen, public, and undergoing the unchanged official checker in parallel. All 28 adapters and all orbit/containment obligations passed separate development checks.",
+  "root_current_target": "8/10 verified. Original complete middle11/12 proofs and equivalent parallel-evaluation versions are under exact official audit. The first accepted exact source per target will be retained; redundant runs will then be canceled. No new mathematical splitting.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [
     {
@@ -155,6 +155,16 @@
       "run": 46089386501,
       "target": "middle12 density52-54",
       "candidate_sha256": "b852b445285c2062f88de0bc65296b1bc8a39727a4dd261b533ad3843ae0e500"
+    },
+    {
+      "run": 46090868239,
+      "target": "middle11 density46, parallel proof groups",
+      "candidate_sha256": "0a89cf68ebe5a261da5f8209f82657c449450365ad7b9c117084ce8c8745254e"
+    },
+    {
+      "run": 46090872812,
+      "target": "middle12 density52-54, parallel proof groups",
+      "candidate_sha256": "2189b07f1790a608e314a1308e294087c58b62c132608eb8fdf1a2658a3a854d"
     }
   ],
   "submitted_reductions": [

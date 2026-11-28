@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:23:20.519134+00:00",
+  "updated_utc": "2026-11-28T00:28:44.664997+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -159,5 +159,24 @@
   "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
   "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
   "twin_symmetry_helper": "Both source-only and source+target normalized witness proofs passed with standard3axioms. Source-sorted backend also passed; target-prefix backend in development. Helpers are uncounted.",
-  "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof."
+  "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof.",
+  "development_checks_active": [
+    {
+      "run": 46087893657,
+      "target": "middle11 orbit, all690 representatives"
+    },
+    {
+      "run": 46087898098,
+      "target": "middle11 all690 containment maps"
+    },
+    {
+      "run": 46088002177,
+      "target": "middle12 orbit, all766 representatives"
+    },
+    {
+      "run": 46088019546,
+      "target": "middle12 all766 containment maps"
+    }
+  ],
+  "development_checks_note": "Parallel larger-runner checks use the same pinned Lean/Mathlib. They are intermediate obligations only and explicitly do not count; final full targets must pass the unchanged official checker."
 }

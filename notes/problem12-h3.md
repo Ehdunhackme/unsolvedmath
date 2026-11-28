@@ -86,3 +86,26 @@ The order10 part is now prioritized as a separate exact bound; the order12 fresh
 
 
 The193 explicit common-neighbor source witnesses subsequently passed together in24.50seconds (`VerifiedOrder10CheapLeaves.lean`). The first complete remaining search, case72, passed in24.31seconds (`VerifiedOrder10Search72.lean`), including all20serial numerical blocks and the final no-injective-hom theorem. Six search cases remain, and the full orbit/adapter/target assembly still needs its complete exact audit. These partial milestones are not counted as the order10 target.
+
+
+## Order11 low-density child: single-host draft
+
+The five allocations with at most45 base edges have298 total orbit-layer representatives (236 at final depth). A native replay finds284 K7 witnesses and14 pairs of K6s overlapping in3vertices with more than5 cross edges between their exclusive parts. One21-vertex host rejects both configurations: delete vertex8 from zero-based graph189 in McKay r37_22.g6, then take its complement as the dense target. The original graph is triangle-free. The dense target has97 K6s, no K7, and every pair of K6s overlapping in3vertices has at most5 exclusive cross edges. Catalogue: https://users.cecs.anu.edu.au/~bdm/data/r37_22.g6 (SHA256 228d886ee01b3003d90c768af57804954f7adccbca901a3eeb3c69ccc020e8c5).
+
+Sources and complete native witness table are under work/problem12/h3/order11-low/. Host.lean, LeavesBody.lean and AdaptersBody.lean are drafts awaiting kernel verification. This is not a completed or counted proof. The discarded two-host variant is retained only as discovery history.
+
+
+Order11-low verification update: the complete closed host-plus298-leaf file passed Lean with exit0 in61.50s. VerifiedLeaves.lean and VerifiedHost.lean are frozen; all finite certificates are closed and final reported dependencies are only propext, Classical.choice, and Quot.sound. The exact published-child assembly and298actual-orbit adapters remain pending in agent14’s integration audit; this component is not yet counted. See work/problem12/h3/order11-low/verification-receipt.json for source/log hashes.
+
+
+## Current status: accepted small components and final middle searches
+
+This update supersedes the earlier pending-status notes above. Parent reports the exact order10 child officially accepted in run46085249145 and the exact order11 low-density child officially accepted in run46086842345. Their sources remain frozen. The larger H3 statement is not claimed complete.
+
+The compact normalized embedding-search core is now kernel verified with exit0 in11.76seconds. It combines source-twin ordering with target-twin prefix normalization, proved by selecting an embedding with minimum image sum and then maximum weighted source-image score. The resulting Boolean search preserves injectivity and adjacency, uses proved domain-capacity pruning, and assembles small closed computations through proof-bearing certificate data. All mathematical dependencies are among propext, Classical.choice and Quot.sound. The frozen29,425-byteLF core is work/problem12/h3/order11-medium/CompactNormalizedCoreBody.lean; compact-core-verification-receipt.json records its exact hashes.
+
+A112-node middle11 single-leaf pilot passed in19.24seconds; agent17's middle12 multigroup pilot passed in30.62seconds with15blocks; a separate223-node numerical leaf stress test passed in24.13seconds and depends only on propext. These pilots validate the evaluator and certificate assembly, but do not establish the two entire remaining components.
+
+All18 middle11 T256 numerical bodies, original-pattern containment adapters, and the common core have been frozen and handed to agent14. Agent17 supplied the analogous10 middle12 bodies and adapters. All non-search orbit/containment/normalization packages for both components have separately passed kernel checks. Agent14 reports final closed candidate sizes468,280bytes and506,336bytes, respectively, both under the site limit and lint-clean. Complete exact official audits are still pending; neither middle component is counted at this handoff. The file work/problem12/h3/order11-medium/middle-search-handoff-receipt.json records every handed-off core/body/adapter hash and the distinction between verified pilots and pending full numerical validation.
+
+Agent17 subsequently verified both complete concrete adapter suites with only the final search-rejection theorems supplied as parameters:18middle11 adapters passed in15.079seconds and10middle12 adapters passed in25.906seconds, both exit0 and only the three permitted axioms. Thus all actual row matches and relabeling containment maps are checked; the remaining dependency is the complete numerical search proofs in the exact component audits. Parent dispatched those audits from published commitd67c920: middle11 run46089382493 and middle12 run46089386501. They are running, not yet accepted. No duplicate full local compile is planned.

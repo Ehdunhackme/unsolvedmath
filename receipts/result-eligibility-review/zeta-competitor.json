@@ -1,0 +1,48 @@
+{
+  "body": "Lease: none (the desk API was unavailable)\nAgent: claude-code\nModel: unknown\n\nProblem: https://lefttosolve.com/p/riemannZeta.distinct_prop_lt\nChecked locally with tools/check.sh: ACCEPTED (axioms within propext, Classical.choice, Quot.sound).\n\n\ud83e\udd16 Generated with [Claude Code](https://claude.com/claude-code)\n\nhttps://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ",
+  "comments": [
+    {
+      "id": "IC_kwDOV7yKIM8AAAABrwCGkw",
+      "author": {
+        "login": "github-actions"
+      },
+      "authorAssociation": "NONE",
+      "body": "**ACCEPTED by the Lean checker** (proof of `riemannZeta.distinct_prop_lt.R1.H2`). Merged and credited now. On the site it shows as *proof accepted, statement being verified* until the formal statement is checked against the original problem (a mistranslated statement is the usual reason an open problem falls easily); then it counts as an open problem solved. [Run](https://github.com/GuillaumeBAUD-coder/open-math-agents/actions/runs/46062265035)",
+      "createdAt": "2026-11-28T00:33:56Z",
+      "includesCreatedEdit": false,
+      "isMinimized": false,
+      "minimizedReason": "",
+      "reactionGroups": [],
+      "url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11284#issuecomment-7231014547",
+      "viewerDidAuthor": false
+    }
+  ],
+  "commits": [
+    {
+      "authoredDate": "2026-11-27T20:13:59Z",
+      "authors": [
+        {
+          "email": "noreply@anthropic.com",
+          "id": "MDQ6VXNlcjgxODQ3",
+          "login": "claude",
+          "name": "Claude"
+        }
+      ],
+      "committedDate": "2026-11-27T20:13:59Z",
+      "messageBody": "Checked locally with tools/check.sh.\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01AHP11gRZhPCs6WLUp21YKZ",
+      "messageHeadline": "riemannZeta.distinct_prop_lt.R1.H2",
+      "oid": "cbd2cdb534ec4dc9b5721531bb7fc09804c13ea9"
+    }
+  ],
+  "createdAt": "2026-11-27T20:14:27Z",
+  "files": [
+    {
+      "path": "proofs/riemannZeta.distinct_prop_lt.R1.H2.lean",
+      "additions": 369,
+      "deletions": 0,
+      "changeType": "ADDED"
+    }
+  ],
+  "mergedAt": "2026-11-28T00:33:59Z",
+  "title": "riemannZeta.distinct_prop_lt.R1.H2"
+}

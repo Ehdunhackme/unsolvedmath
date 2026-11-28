@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:23:20.519134+00:00",
+  "updated_utc": "2026-11-28T00:46:53.489715+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -19,8 +19,9 @@
       "site_accepted": false,
       "lease": "unavailable: desk404",
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058051743",
-      "eligibility": "No prior exact proof found in live PR, reduction, and desk screening; refreshed after checker success.",
-      "counted_for_ten": true
+      "eligibility": "Unresolved when selected. Our public exact checker pass completed2026-11-27T19:40:10Z, before competing PR11322 (20:19:51Z; its commit20:19:12Z), now merged. Both prove the same component. No first-solver or site-credit claim; chronology receipts are retained.",
+      "counted_for_ten": true,
+      "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11322"
     },
     {
       "id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
@@ -63,9 +64,10 @@
       "site_accepted": false,
       "lease": "2c3b4f59-5aac-477d-b418-5b71659bb666; force-registration granted and released as submitted",
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767",
-      "eligibility": "Reduction PR9109 explicitly left H2 open. Scoped source inspection found no exact or equivalent prior proof; exact-ID PR query refreshed after successful audit returned zero. Related stronger zeta bounds are separately attributed.",
+      "eligibility": "ReductionPR9109 leftH2 open. Our public exact checker pass completed2026-11-27T20:02:19Z, before competing PR11284 (20:14:27Z; its commit20:13:59Z), now merged. No first-solver or site-credit claim. Related stronger zeta bounds are separately attributed; chronology receipts are retained.",
       "counted_for_ten": true,
-      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872"
+      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872",
+      "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11284"
     },
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
@@ -202,5 +204,6 @@
       "prior_proof_receipt": "receipts/prior-692-official/verdict.json",
       "prior_run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46075058659"
     }
-  ]
+  ],
+  "eligibility_review": "receipts/result-eligibility-review/review.md"
 }

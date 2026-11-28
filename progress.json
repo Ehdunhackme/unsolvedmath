@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-11-28T00:14:39.470799+00:00",
+  "updated_utc": "2026-11-28T00:17:59.282618+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 6,
+  "verified_component_steps": 7,
   "agents_created": 20,
   "concurrent_subagent_limit": 3,
   "assignments": [
@@ -128,7 +128,7 @@
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 6,
+  "eligible_lean_verified_results": 7,
   "site_accepted_results": 0,
   "requested_subagents": 20,
   "upstream_submissions": [
@@ -143,12 +143,12 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "6/10 components verified. Order10 accepted46085249145. Low12 complete exact audit running; low11 closed385KB candidate awaiting clean integration. Middle11/12 compact pattern certificates and sorted-twin search in development.",
+  "root_current_target": "7/10 components verified. Low11 exact audit running. Middle11 density46 and middle12 density52\u201354 in development with complete native orbit coverage and compact pattern certificates.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [
     {
-      "run": 46086146172,
-      "target": "order12 low-density component"
+      "run": 46086842345,
+      "target": "order11 low-density component"
     }
   ],
   "submitted_reductions": [
@@ -162,7 +162,7 @@
   "oeis234360_status": "Fullcandidate rejected at30-minute limit; uncounted, receipt preserved, lease released note60124.",
   "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence.",
   "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
-  "low12_status": "Closed copied-target full proof passed38.80s,43642bytes,3axioms. Exact-import audit next; uncounted.",
+  "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
   "twin_symmetry_helper": "Finite-max-score sorted witness passed3.08s, standard3axioms; uncounted helper. New sorted-search completeness remains separate.",
   "low11_status": "Closed385123byte candidate published for exact audit; local integration pending. All host,298literal rejections,and2680orbit routes individually verified; combined wrapper remains under audit."
 }

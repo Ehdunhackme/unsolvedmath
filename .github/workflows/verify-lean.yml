@@ -70,7 +70,7 @@ jobs:
             --checker "$RUNNER_TEMP/checker" --fc "$RUNNER_TEMP/fc" \
             --stage "$RUNNER_TEMP/stage" --output "$RUNNER_TEMP/receipt"
       - name: Preserve compact verification receipt
-        if: ${{ !cancelled() }}
+        if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: lean-verdict

@@ -116,7 +116,26 @@ env['OMA_FULL_COMPILER_LOG'] = str(out / 'compiler-full.log')
     'compiler_arguments_modified': False,
     'purpose': 'Retain complete stdout/stderr in addition to the official truncated verdict log',
 }, indent=2) + '\n')
-result = subprocess.run(['bash', 'tools/check.sh', f'{folder}/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
+result = subprocess.Popen(['bash', 'tools/check.sh', f'{folder}/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
+# Mirror the externally captured log to the runner log while checking. The
+# checker still receives exactly the original stdout/stderr. This preserves
+# diagnostics if the runner terminates before artifact upload can execute.
+offset = 0
+while True:
+    try:
+        result.wait(timeout=15)
+    except subprocess.TimeoutExpired:
+        pass
+    full_log = out / 'compiler-full.log'
+    if full_log.exists():
+        with full_log.open('rb') as stream:
+            stream.seek(offset)
+            chunk = stream.read()
+            offset = stream.tell()
+        if chunk:
+            print(chunk.decode('utf-8', errors='replace'), end='', flush=True)
+    if result.returncode is not None:
+        break
 if (out / 'verdict.json').exists():
     verdict = json.loads((out / 'verdict.json').read_text())
     print(json.dumps(verdict, indent=2), flush=True)

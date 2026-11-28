@@ -1,0 +1,323 @@
+verify	Set up job	﻿2026-11-28T01:00:26.9174046Z Current runner version: '2.338.2'
+verify	Set up job	2026-11-28T01:00:26.9194975Z ##[group]Runner Image Provisioner
+verify	Set up job	2026-11-28T01:00:26.9195766Z Hosted Compute Agent
+verify	Set up job	2026-11-28T01:00:26.9196248Z Version: 20261111.635
+verify	Set up job	2026-11-28T01:00:26.9196823Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+verify	Set up job	2026-11-28T01:00:26.9197474Z Build Date: 2026-11-11T01:49:01Z
+verify	Set up job	2026-11-28T01:00:26.9198033Z Worker ID: {5e0883ec-d3d3-4948-b7ca-6ec78dd1b273}
+verify	Set up job	2026-11-28T01:00:26.9198662Z Region: westus2
+verify	Set up job	2026-11-28T01:00:26.9199278Z Cloud: Azure
+verify	Set up job	2026-11-28T01:00:26.9199750Z ##[endgroup]
+verify	Set up job	2026-11-28T01:00:26.9200871Z ##[group]Operating System
+verify	Set up job	2026-11-28T01:00:26.9201387Z Ubuntu
+verify	Set up job	2026-11-28T01:00:26.9201870Z 26.04.1
+verify	Set up job	2026-11-28T01:00:26.9202294Z LTS
+verify	Set up job	2026-11-28T01:00:26.9202743Z ##[endgroup]
+verify	Set up job	2026-11-28T01:00:26.9203242Z ##[group]Runner Image
+verify	Set up job	2026-11-28T01:00:26.9203780Z Image: ubuntu-26.04
+verify	Set up job	2026-11-28T01:00:26.9204268Z Version: 20261122.9.1
+verify	Set up job	2026-11-28T01:00:26.9205147Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+verify	Set up job	2026-11-28T01:00:26.9206571Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+verify	Set up job	2026-11-28T01:00:26.9207341Z ##[endgroup]
+verify	Set up job	2026-11-28T01:00:26.9208258Z ##[group]GITHUB_TOKEN Permissions
+verify	Set up job	2026-11-28T01:00:26.9210097Z Contents: read
+verify	Set up job	2026-11-28T01:00:26.9210685Z Metadata: read
+verify	Set up job	2026-11-28T01:00:26.9211154Z ##[endgroup]
+verify	Set up job	2026-11-28T01:00:26.9213101Z Secret source: Actions
+verify	Set up job	2026-11-28T01:00:26.9213978Z Cache mode: write
+verify	Set up job	2026-11-28T01:00:26.9214533Z Prepare workflow directory
+verify	Set up job	2026-11-28T01:00:26.9617854Z Prepare all required actions
+verify	Set up job	2026-11-28T01:00:26.9658788Z Getting action download info
+verify	Set up job	2026-11-28T01:00:27.3057005Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+verify	Set up job	2026-11-28T01:00:27.3829360Z Download action repository 'actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+verify	Set up job	2026-11-28T01:00:27.5756017Z Complete job name: verify
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-28T01:00:27.6390417Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6391249Z with:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6391619Z   persist-credentials: false
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6392061Z   repository: Ehdunhackme/unsolvedmath
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6395275Z   token: ***
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6395646Z   ssh-strict: true
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6396005Z   ssh-user: git
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6396346Z   clean: true
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6396703Z   sparse-checkout-cone-mode: true
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6397120Z   fetch-depth: 1
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6397471Z   fetch-tags: false
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6397828Z   show-progress: true
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6398191Z   lfs: false
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6398522Z   submodules: false
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6398881Z   set-safe-directory: true
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6399421Z   allow-unsafe-pr-checkout: false
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6400096Z env:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6400630Z   PROBLEM: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6401341Z   CHECKER_COMMIT: d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6401872Z   AUDIT_SOURCE_URL: 
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.6402234Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8747843Z Syncing repository: Ehdunhackme/unsolvedmath
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8750105Z ##[group]Getting Git version info
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8750878Z Working directory is '/home/runner/work/unsolvedmath/unsolvedmath'
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8751879Z [command]/usr/bin/git version
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8752349Z git version 2.56.1
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8760341Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8772442Z Temporarily overriding HOME='/home/runner/work/_temp/055fc69f-a271-460c-9ca1-42c69ecb075b' before making global git config changes
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8774201Z Adding repository directory to the temporary git global config as a safe directory
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8776504Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/unsolvedmath/unsolvedmath
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8842402Z Deleting the contents of '/home/runner/work/unsolvedmath/unsolvedmath'
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8846533Z ##[group]Initializing the repository
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.8850447Z [command]/usr/bin/git init /home/runner/work/unsolvedmath/unsolvedmath
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9004631Z hint: Using 'master' as the name for the initial branch. This default branch name
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9006253Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9007574Z hint: to use in all of your new repositories, which will suppress this warning,
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9008632Z hint: call:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9009359Z hint:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9010081Z hint: 	git config --global init.defaultBranch <name>
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9010938Z hint:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9011721Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9013013Z hint: 'development'. The just-created branch can be renamed via this command:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9014042Z hint:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9014611Z hint: 	git branch -m <name>
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9015353Z hint:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9016242Z hint: Disable this message with "git config set advice.defaultBranchName false"
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9017782Z Initialized empty Git repository in /home/runner/work/unsolvedmath/unsolvedmath/.git/
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9035223Z [command]/usr/bin/git remote add origin https://github.com/Ehdunhackme/unsolvedmath
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9091832Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9093037Z ##[group]Disabling automatic garbage collection
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9094770Z [command]/usr/bin/git config --local gc.auto 0
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9128337Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9129662Z ##[group]Setting up auth
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9134336Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9170754Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9585297Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9616393Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9856736Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:27.9892183Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.0141348Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.0185892Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.0186945Z ##[group]Fetching the repository
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.0196695Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +4709d9599ad79dee1576c00057f3eb45dbd12d65:refs/remotes/origin/main
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5105892Z From https://github.com/Ehdunhackme/unsolvedmath
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5107512Z  * [new ref]         4709d9599ad79dee1576c00057f3eb45dbd12d65 -> origin/main
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5110985Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5112322Z ##[group]Determining the checkout info
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5113892Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5116445Z [command]/usr/bin/git sparse-checkout disable
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5165511Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5192755Z ##[group]Checking out the ref
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5195599Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5458984Z Switched to a new branch 'main'
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5462264Z branch 'main' set up to track 'origin/main'.
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5470773Z ##[endgroup]
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5511919Z [command]/usr/bin/git log -1 --format=%H
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5533416Z 4709d9599ad79dee1576c00057f3eb45dbd12d65
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5542437Z ##[group]Removing auth
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5545691Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5572071Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5806162Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5826325Z http.https://github.com/.extraheader
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5832544Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.5861745Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.6088179Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.6114969Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+verify	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-28T01:00:28.6341935Z ##[endgroup]
+verify	Fetch pinned checker and Formal Conjectures	﻿2026-11-28T01:00:28.6560301Z ##[group]Run set -euo pipefail
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6561468Z ^[[36;1mset -euo pipefail^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6562505Z ^[[36;1m[[ "$CHECKER_COMMIT" =~ ^[0-9a-f]{40}$ ]]^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6563693Z ^[[36;1m[[ "$PROBLEM" =~ ^[A-Za-z0-9_.-]+$ ]]^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6564861Z ^[[36;1mif [ -n "$AUDIT_SOURCE_URL" ]; then^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6566977Z ^[[36;1m  [[ "$AUDIT_SOURCE_URL" =~ ^https://raw\.githubusercontent\.com/[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+/[0-9a-f]{40}/proofs/[A-Za-z0-9_.-]+\.lean$ ]]^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6569147Z ^[[36;1m  mkdir -p candidates^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6570759Z ^[[36;1m  curl -fsSL --retry 3 --max-filesize 1048576 "$AUDIT_SOURCE_URL" -o "candidates/$PROBLEM.lean"^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6572435Z ^[[36;1mfi^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6573317Z ^[[36;1mtest -f "candidates/$PROBLEM.lean"^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6574457Z ^[[36;1mgit init -q "$RUNNER_TEMP/checker"^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6576269Z ^[[36;1mgit -C "$RUNNER_TEMP/checker" remote add origin https://github.com/GuillaumeBAUD-coder/open-math-agents^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6578528Z ^[[36;1mgit -C "$RUNNER_TEMP/checker" fetch -q --depth 1 origin "$CHECKER_COMMIT"^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6580480Z ^[[36;1mgit -C "$RUNNER_TEMP/checker" checkout -q FETCH_HEAD^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6582906Z ^[[36;1mFC_COMMIT=$(python3 -c 'import json,os; print(json.load(open(os.environ["RUNNER_TEMP"]+"/checker/data/catalog.json"))["meta"]["upstreamCommit"])')^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6585446Z ^[[36;1mtest "$FC_COMMIT" = '9097e2f90e66d2f6244209cb1c07f7120d17ec53'^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6586812Z ^[[36;1mgit init -q "$RUNNER_TEMP/fc"^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6588520Z ^[[36;1mgit -C "$RUNNER_TEMP/fc" remote add origin https://github.com/google-deepmind/formal-conjectures^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6590713Z ^[[36;1mgit -C "$RUNNER_TEMP/fc" fetch -q --depth 1 origin "$FC_COMMIT"^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6592212Z ^[[36;1mgit -C "$RUNNER_TEMP/fc" checkout -q FETCH_HEAD^[[0m
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6626760Z shell: /usr/bin/bash -e {0}
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6627672Z env:
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6628892Z   PROBLEM: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6630825Z   CHECKER_COMMIT: d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6632008Z   AUDIT_SOURCE_URL: 
+verify	Fetch pinned checker and Formal Conjectures	2026-11-28T01:00:28.6632796Z ##[endgroup]
+verify	Install pinned Lean and obtain Mathlib cache	﻿2026-11-28T01:00:34.1427196Z ##[group]Run set -euo pipefail
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1427579Z ^[[36;1mset -euo pipefail^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1428211Z ^[[36;1mcurl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/3cc76985a1becb3c03cd65c1c5007e6f186ae474/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1428881Z ^[[36;1msh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1429514Z ^[[36;1mecho "$HOME/.elan/bin" >> "$GITHUB_PATH"^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1430019Z ^[[36;1mcd "$RUNNER_TEMP/fc"^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1430278Z ^[[36;1m"$HOME/.elan/bin/lake" exe cache get^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1430716Z ^[[36;1mtest "$(git -C .lake/packages/mathlib rev-parse HEAD)" = '0df444a360eaa60ab8c11dca51a86af692955474'^[[0m
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1461997Z shell: /usr/bin/bash -e {0}
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1462258Z env:
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1462580Z   PROBLEM: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1463006Z   CHECKER_COMMIT: d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1463345Z   AUDIT_SOURCE_URL: 
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.1463577Z ##[endgroup]
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.3043453Z info: downloading installer
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:34.7838556Z info: downloading https://releases.lean-lang.org/lean4/v4.33.1/lean-4.33.1-linux.tar.zst
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:46.7834277Z info: installing /home/runner/.elan/toolchains/leanprover--lean4---v4.33.1
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:00:53.4991581Z info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:18.3924667Z info: mathlib: checking out revision '0df444a360eaa60ab8c11dca51a86af692955474'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:20.1994883Z info: plausible: cloning https://github.com/leanprover-community/plausible
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:20.5045239Z info: plausible: checking out revision 'b7eb3304aeae834b12dda98993a37f6a41f6f0bb'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:20.5165216Z info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:20.7947251Z info: LeanSearchClient: checking out revision '5f4d51b81cbd3f6b32b156bfad9056621a040404'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:20.8061362Z info: importGraph: cloning https://github.com/leanprover-community/import-graph
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:21.1584442Z info: importGraph: checking out revision '16f02aa7642864af59f1ff0e384a015994db9118'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:21.1759899Z info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:21.6876323Z info: proofwidgets: checking out revision '4be2e3d5087eeb272cf5a8853b8f9dd025ef5957'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:22.1801669Z info: aesop: cloning https://github.com/leanprover-community/aesop
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:22.6110524Z info: aesop: checking out revision '3448c0bcc5ce01b2d1546e483ec3620e32df3d0e'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:22.6272722Z info: Qq: cloning https://github.com/leanprover-community/quote4
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:23.0476672Z info: Qq: checking out revision '92c15be17b7caf78c2ad767ec40f89052d908d81'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:23.0594605Z info: batteries: cloning https://github.com/leanprover-community/batteries
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:25.4076654Z info: batteries: checking out revision '4488d40d070b9700d4d5a6aa342f0d40c31b2a2d'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:25.4398587Z info: Cli: cloning https://github.com/leanprover/lean4-cli
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:25.7205531Z info: Cli: checking out revision '6130a47896ce867c6a4a55373441e59e565bad0f'
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:26.4326102Z ✔ [2/6] Built Cache.Cli (277ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:26.5327511Z ✔ [3/6] Built Cache.Lean (328ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:26.8353151Z ✔ [7/27] Built Cache.Cli:c.o (163ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:26.9354985Z ✔ [8/27] Built Cache.Lean:c.o (207ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:27.1357411Z ✔ [9/27] Built Cache.Infra (423ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:27.2358267Z ✔ [10/27] Built Cache.Infra:c.o (169ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:27.4370532Z ✔ [11/27] Built Batteries.Tactic.OpenPrivate (760ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:28.4392985Z ✔ [12/27] Built Batteries.Tactic.OpenPrivate:c.o (993ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:28.5394501Z ✔ [13/27] Built Cache.IO (1.1s)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:29.2413498Z ✔ [14/27] Built Cache.Hashing (662ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:29.6420929Z ✔ [15/27] Built Cache.Hashing:c.o (447ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:29.8422898Z ✔ [16/27] Built Cache.IO:c.o (1.3s)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:30.8422506Z ✔ [17/27] Built Cache.Requests (1.6s)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:31.3428570Z ✔ [18/27] Built Cache.Marker (517ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:31.4430318Z ✔ [19/27] Built Cache.Marker:c.o (125ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:31.9444600Z ✔ [20/27] Built Cache.Query (603ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:32.1447209Z ✔ [21/27] Built Cache.Query:c.o (242ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:32.5470334Z ✔ [22/27] Built Cache.Warning (640ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:32.8456534Z ✔ [23/27] Built Cache.Warning:c.o (283ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:33.1460009Z ✔ [24/27] Built Cache.Requests:c.o (2.3s)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:33.6465303Z ✔ [25/27] Built Cache.Main (1.1s)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:34.3472309Z ✔ [26/27] Built Cache.Main:c.o (716ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:34.9523675Z ✔ [27/27] Built cache:exe (644ms)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:37.3012314Z Current branch: HEAD
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:37.3013083Z Using cache from origin: (some leanprover-community/mathlib4)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:37.3013990Z Attempting to download 8690 file(s) from leanprover-community/mathlib4 cache at https://lakecache.blob.core.windows.net/mathlib4-master
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:37.8179414Z 
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:37.9222580Z Downloaded: 1 file(s) [attempted 1/8690 = 0%, 83 KB/s], Decompressed: 0
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.0329893Z Downloaded: 50 file(s) [attempted 50/8690 = 0%, 163 KB/s], Decompressed: 11
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.1667007Z Downloaded: 148 file(s) [attempted 148/8690 = 1%, 512 KB/s], Decompressed: 32
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.3223280Z Downloaded: 247 file(s) [attempted 247/8690 = 2%, 2289 KB/s], Decompressed: 70
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.4198359Z Downloaded: 344 file(s) [attempted 344/8690 = 3%, 432 KB/s], Decompressed: 70
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.5200844Z Downloaded: 418 file(s) [attempted 418/8690 = 4%, 770 KB/s], Decompressed: 70
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.6210019Z Downloaded: 485 file(s) [attempted 485/8690 = 5%, 4596 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.7330105Z Downloaded: 591 file(s) [attempted 591/8690 = 6%, 614 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.8317494Z Downloaded: 699 file(s) [attempted 699/8690 = 8%, 1039 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:38.9380945Z Downloaded: 824 file(s) [attempted 824/8690 = 9%, 1472 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.0421766Z Downloaded: 933 file(s) [attempted 933/8690 = 10%, 1915 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.2000181Z Downloaded: 1046 file(s) [attempted 1046/8690 = 12%, 618 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.3120327Z Downloaded: 1131 file(s) [attempted 1131/8690 = 13%, 1201 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.4169704Z Downloaded: 1182 file(s) [attempted 1182/8690 = 13%, 153 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.5182221Z Downloaded: 1268 file(s) [attempted 1268/8690 = 14%, 48 KB/s], Decompressed: 187
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.6242404Z Downloaded: 1366 file(s) [attempted 1366/8690 = 15%, 482 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.7271373Z Downloaded: 1466 file(s) [attempted 1466/8690 = 16%, 595 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.8314524Z Downloaded: 1568 file(s) [attempted 1568/8690 = 18%, 429 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:39.9474973Z Downloaded: 1622 file(s) [attempted 1622/8690 = 18%, 2162 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.0560302Z Downloaded: 1668 file(s) [attempted 1668/8690 = 19%, 329 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.1565684Z Downloaded: 1751 file(s) [attempted 1751/8690 = 20%, 2347 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.2783104Z Downloaded: 1845 file(s) [attempted 1845/8690 = 21%, 1799 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.3817317Z Downloaded: 1937 file(s) [attempted 1937/8690 = 22%, 9741 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.4824803Z Downloaded: 2041 file(s) [attempted 2041/8690 = 23%, 4088 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.5870568Z Downloaded: 2155 file(s) [attempted 2155/8690 = 24%, 826 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.6890206Z Downloaded: 2270 file(s) [attempted 2270/8690 = 26%, 1274 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.7924620Z Downloaded: 2388 file(s) [attempted 2388/8690 = 27%, 294 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.9000725Z Downloaded: 2494 file(s) [attempted 2494/8690 = 28%, 454 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:40.9987764Z Downloaded: 2612 file(s) [attempted 2612/8690 = 30%, 646 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.0990861Z Downloaded: 2716 file(s) [attempted 2716/8690 = 31%, 1954 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.2066780Z Downloaded: 2822 file(s) [attempted 2822/8690 = 32%, 870 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.3230935Z Downloaded: 2876 file(s) [attempted 2876/8690 = 33%, 526 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.4885010Z Downloaded: 2976 file(s) [attempted 2976/8690 = 34%, 494 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.6418065Z Downloaded: 3067 file(s) [attempted 3067/8690 = 35%, 389 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.7466709Z Downloaded: 3152 file(s) [attempted 3152/8690 = 36%, 2825 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.8640473Z Downloaded: 3215 file(s) [attempted 3215/8690 = 36%, 156 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:41.9633368Z Downloaded: 3292 file(s) [attempted 3292/8690 = 37%, 1340 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.1400554Z Downloaded: 3391 file(s) [attempted 3391/8690 = 39%, 71 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.2641867Z Downloaded: 3489 file(s) [attempted 3489/8690 = 40%, 634 KB/s], Decompressed: 475
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.3698209Z Downloaded: 3578 file(s) [attempted 3578/8690 = 41%, 296 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.4715103Z Downloaded: 3662 file(s) [attempted 3662/8690 = 42%, 131 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.5699385Z Downloaded: 3759 file(s) [attempted 3759/8690 = 43%, 3595 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.7010247Z Downloaded: 3830 file(s) [attempted 3830/8690 = 44%, 2211 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.8010292Z Downloaded: 3868 file(s) [attempted 3868/8690 = 44%, 1979 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:42.9051422Z Downloaded: 3949 file(s) [attempted 3949/8690 = 45%, 654 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.0111853Z Downloaded: 4003 file(s) [attempted 4003/8690 = 46%, 60 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.1135171Z Downloaded: 4115 file(s) [attempted 4115/8690 = 47%, 962 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.2161357Z Downloaded: 4231 file(s) [attempted 4231/8690 = 48%, 237 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.3250295Z Downloaded: 4338 file(s) [attempted 4338/8690 = 49%, 601 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.5220594Z Downloaded: 4440 file(s) [attempted 4440/8690 = 51%, 1029 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.6424046Z Downloaded: 4504 file(s) [attempted 4504/8690 = 51%, 2479 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.7580762Z Downloaded: 4544 file(s) [attempted 4544/8690 = 52%, 1063 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.8667346Z Downloaded: 4634 file(s) [attempted 4634/8690 = 53%, 304 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:43.9887838Z Downloaded: 4723 file(s) [attempted 4723/8690 = 54%, 495 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.0898118Z Downloaded: 4820 file(s) [attempted 4820/8690 = 55%, 1038 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.2020615Z Downloaded: 4907 file(s) [attempted 4907/8690 = 56%, 3951 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.3076568Z Downloaded: 4967 file(s) [attempted 4967/8690 = 57%, 522 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.4128029Z Downloaded: 5011 file(s) [attempted 5011/8690 = 57%, 67 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.5192456Z Downloaded: 5104 file(s) [attempted 5104/8690 = 58%, 128 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.6218395Z Downloaded: 5202 file(s) [attempted 5202/8690 = 59%, 8222 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.7260844Z Downloaded: 5302 file(s) [attempted 5302/8690 = 61%, 396 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.8284170Z Downloaded: 5413 file(s) [attempted 5413/8690 = 62%, 286 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:44.9340364Z Downloaded: 5520 file(s) [attempted 5520/8690 = 63%, 71 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.0370239Z Downloaded: 5646 file(s) [attempted 5646/8690 = 64%, 602 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.2660903Z Downloaded: 5728 file(s) [attempted 5728/8690 = 65%, 1115 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.3748588Z Downloaded: 5819 file(s) [attempted 5819/8690 = 66%, 4071 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.5108291Z Downloaded: 5910 file(s) [attempted 5910/8690 = 68%, 2198 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.6273024Z Downloaded: 5959 file(s) [attempted 5959/8690 = 68%, 725 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.7287649Z Downloaded: 6044 file(s) [attempted 6044/8690 = 69%, 99 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.8336380Z Downloaded: 6139 file(s) [attempted 6139/8690 = 70%, 1679 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:45.9391065Z Downloaded: 6244 file(s) [attempted 6244/8690 = 71%, 996 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:46.0380347Z Downloaded: 6357 file(s) [attempted 6357/8690 = 73%, 185 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:46.1452450Z Downloaded: 6477 file(s) [attempted 6477/8690 = 74%, 774 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:46.5627449Z Downloaded: 6579 file(s) [attempted 6579/8690 = 75%, 111 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:46.6671769Z Downloaded: 6677 file(s) [attempted 6677/8690 = 76%, 3942 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:46.8299611Z Downloaded: 6728 file(s) [attempted 6728/8690 = 77%, 519 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:46.9348295Z Downloaded: 6770 file(s) [attempted 6770/8690 = 77%, 3195 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.0398846Z Downloaded: 6854 file(s) [attempted 6854/8690 = 78%, 146 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.1440328Z Downloaded: 6952 file(s) [attempted 6952/8690 = 80%, 1293 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.2508866Z Downloaded: 7050 file(s) [attempted 7050/8690 = 81%, 451 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.3540897Z Downloaded: 7152 file(s) [attempted 7152/8690 = 82%, 150 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.5740417Z Downloaded: 7254 file(s) [attempted 7254/8690 = 83%, 929 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.6773092Z Downloaded: 7310 file(s) [attempted 7310/8690 = 84%, 540 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.7892149Z Downloaded: 7359 file(s) [attempted 7359/8690 = 84%, 949 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:47.9117252Z Downloaded: 7448 file(s) [attempted 7448/8690 = 85%, 195 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.0162955Z Downloaded: 7542 file(s) [attempted 7542/8690 = 86%, 989 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.1171958Z Downloaded: 7637 file(s) [attempted 7637/8690 = 87%, 318 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.2696849Z Downloaded: 7737 file(s) [attempted 7737/8690 = 89%, 385 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.3770586Z Downloaded: 7837 file(s) [attempted 7837/8690 = 90%, 7050 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.4760176Z Downloaded: 7939 file(s) [attempted 7939/8690 = 91%, 580 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.5880028Z Downloaded: 8059 file(s) [attempted 8059/8690 = 92%, 276 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.6882243Z Downloaded: 8134 file(s) [attempted 8134/8690 = 93%, 1232 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.8160840Z Downloaded: 8185 file(s) [attempted 8185/8690 = 94%, 214 KB/s], Decompressed: 1362
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:48.9154622Z Downloaded: 8230 file(s) [attempted 8230/8690 = 94%, 3378 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:49.0180139Z Downloaded: 8339 file(s) [attempted 8339/8690 = 95%, 493 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:49.1173301Z Downloaded: 8443 file(s) [attempted 8443/8690 = 97%, 2038 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:49.2199964Z Downloaded: 8554 file(s) [attempted 8554/8690 = 98%, 271 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:49.3280268Z Downloaded: 8678 file(s) [attempted 8678/8690 = 99%, 2448 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:49.3352973Z Downloaded: 8689 file(s) [attempted 8689/8690 = 99%, 2391 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:01:49.3354116Z Downloaded: 8690 file(s) [attempted 8690/8690 = 100%, 2391 KB/s], Decompressed: 3538
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:02:14.5509310Z Decompressed 8690 file(s)
+verify	Install pinned Lean and obtain Mathlib cache	2026-11-28T01:02:14.5509735Z Already decompressed 8690 file(s)
+verify	Compile exact target and audit transitive axioms	﻿2026-11-28T01:02:14.6376053Z ##[group]Run python3 tools/verify.py --problem "$PROBLEM" --source "candidates/$PROBLEM.lean" \
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6376712Z ^[[36;1mpython3 tools/verify.py --problem "$PROBLEM" --source "candidates/$PROBLEM.lean" \^[[0m
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6377360Z ^[[36;1m  --checker "$RUNNER_TEMP/checker" --fc "$RUNNER_TEMP/fc" \^[[0m
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6378103Z ^[[36;1m  --stage "$RUNNER_TEMP/stage" --output "$RUNNER_TEMP/receipt"^[[0m
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6411131Z shell: /usr/bin/bash -e {0}
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6411363Z env:
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6411647Z   PROBLEM: Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H2
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6412024Z   CHECKER_COMMIT: d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6412275Z   AUDIT_SOURCE_URL: 
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:02:14.6412454Z ##[endgroup]
+verify	Compile exact target and audit transitive axioms	2026-11-28T01:10:09.6149488Z ##[error]Process completed with exit code 143.
+verify	Complete job	﻿2026-11-28T01:10:09.6873650Z Cleaning up orphan processes
+verify	Complete job	2026-11-28T01:10:09.8548010Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

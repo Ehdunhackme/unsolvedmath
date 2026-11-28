@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T23:56:51.346434+00:00",
+  "updated_utc": "2026-11-28T00:06:51.358769+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 5,
   "agents_created": 20,
@@ -145,7 +145,12 @@
   ],
   "root_current_target": "Order10 warning-only amendment published for unchanged exact checker rerun. Count5. Low11 single-host certificate and low12 one-edge-clique canonical obstructions progressing.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [],
+  "official_checks_active": [
+    {
+      "run": 46085249145,
+      "target": "order10 warning-only rerun"
+    }
+  ],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
@@ -155,5 +160,7 @@
     }
   ],
   "oeis234360_status": "Fullcandidate rejected at30-minute limit; uncounted, receipt preserved, lease released note60124.",
-  "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence."
+  "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence.",
+  "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
+  "low12_status": "Closed copied-target full proof passed38.80s,43642bytes,3axioms. Exact-import audit next; uncounted."
 }

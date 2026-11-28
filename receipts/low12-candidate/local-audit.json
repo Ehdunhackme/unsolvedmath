@@ -1,0 +1,25 @@
+{
+  "status": "complete closed copied-target audit passed; exact-import audit pending",
+  "source": "LowTwelveSubmission.lean",
+  "source_bytes": 43642,
+  "source_sha256": "f9572abdd8d832a386f731d7fbdcae238708cd16e847b17049cd9925bc361c1f",
+  "audit": "LowTwelveAudit.lean",
+  "audit_sha256": "31ec3a9b452e7f28684eeee4f32162468381134d92e73e1152ca37672926d03f",
+  "local_result": {
+    "exit_code": 0,
+    "elapsed_seconds": 38.8036865
+  },
+  "log": "LowTwelveAudit.log",
+  "theorem": "OMA.solution",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "extra_hypotheses": 0,
+  "method": "one published23vertexhost; five finite canonical clique/card certificates; full base-isomorphism normalization and density transport",
+  "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+  "proof_body_matches_audited_file": true,
+  "imports_note": "Submission includes exactly the same narrow Mathlib imports as the successful local audit, after the exact target import",
+  "counted": false
+}

@@ -1,0 +1,45 @@
+{
+  "status": "kernel_verified_experiment",
+  "official_site_checker": false,
+  "counted_for_ten": false,
+  "source": "experiments/middle12/Order12MiddleOrbit.lean",
+  "source_sha256": "f3306d7c5b884fd4b0c970c9282ca91ea57e26d229cef7c1e2b26d3282a85095",
+  "repository_commit": "a295126ef4326a0a512ecbe74ff54fafb9759247",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "exit_code": 0,
+  "elapsed_seconds": 344.821654448,
+  "printed_axiom_audits": {
+    "Order12MiddleOrbit.A03405.allGenerators": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order12MiddleOrbit.A03405.checkedLayer0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order12MiddleOrbit.A03405.checkedLayer1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order12MiddleOrbit.A03405.checkedLayer2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order12MiddleOrbit.A03405.checkedLayer3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Order12MiddleOrbit.A03405.packedCoverage": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Order12MiddleOrbit.A03405.graph_adj_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46088002177"
+}

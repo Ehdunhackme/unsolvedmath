@@ -1,0 +1,35 @@
+{
+  "status": "kernel_verified_experiment",
+  "official_site_checker": false,
+  "counted_for_ten": false,
+  "source": "experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean",
+  "source_sha256": "465568c21272a1d6cca858699811f1e145bb71d661fdc2bcaeea67c1e3558f77",
+  "repository_commit": "94e908cf28681a2ce748d43d694ab8d56ea27b86",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "exit_code": 0,
+  "elapsed_seconds": 11.025731444000002,
+  "printed_axiom_audits": {
+    "Problem14.H3.A03305_middle_baseEdges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Problem14.H3.A03305_middle_depth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Problem14.H3.A03405_middle_baseEdges": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Problem14.H3.A03405_middle_depth": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46088557154"
+}

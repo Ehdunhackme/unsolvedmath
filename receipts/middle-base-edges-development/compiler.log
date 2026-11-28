@@ -1,0 +1,56 @@
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:37:8: warning: automatically included section variable(s) unused in theorem `Problem14.H3.fiberEquiv_color`:
+  [Fintype I]
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:40:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.sum_fiberSize`:
+  [DecidableEq V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:44:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.fiberSize_le`:
+  [Fintype I]
+  [DecidableEq V]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq V] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:76:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.normalized_subgraph`:
+  [Fintype I]
+  [DecidableEq V]
+  [Fintype W]
+  [DecidableEq W]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq V] [Fintype W] [DecidableEq W] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:117:8: warning: automatically included section variable(s) unused in theorem `Problem14.H3.allocationEquiv_color`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:157:0: warning: automatically included section variable(s) unused in theorem `Problem14.H3.blowup_degree`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:749:4: warning: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+/home/runner/work/unsolvedmath/unsolvedmath/experiments/middle-base-edges/H3MiddleBaseEdgesAudit.lean:773:0: warning: automatically included section variable(s) unused in theorem `DeletionOrbit.preservingAction_preserves`:
+  [DecidableEq Edge]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Edge] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+'Problem14.H3.A03305_middle_baseEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.A03305_middle_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.A03405_middle_baseEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Problem14.H3.A03405_middle_depth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:33:47.902505+00:00",
+  "updated_utc": "2026-11-28T00:40:01.729202+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -143,7 +143,7 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "8/10 verified components. Remaining candidates: middle11 density46 and middle12 density52\u201354; complete native orbit/containment data prepared, symmetry-pruned search certificates being formalized.",
+  "root_current_target": "8/10 verified components. All middle11/12 coverage, containment, target-host and structural obligations verified. Complete normalized search proof bodies are being combined into the two final exact candidates; new search core and two numeric generator shapes passed bounded pilots.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [],
   "submitted_reductions": [
@@ -160,27 +160,36 @@
   "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
   "twin_symmetry_helper": "Both source-only and source+target normalized witness proofs passed with standard3axioms. Source-sorted backend also passed; target-prefix backend in development. Helpers are uncounted.",
   "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof.",
-  "development_checks_active": [
-    {
-      "run": 46088233507,
-      "target": "middle11 repaired complete containment"
-    },
-    {
-      "run": 46088002177,
-      "target": "middle12 complete orbit"
-    }
-  ],
+  "development_checks_active": [],
   "development_checks_note": "Parallel larger-runner checks use the same pinned Lean/Mathlib. They are intermediate obligations only and explicitly do not count; final full targets must pass the unchanged official checker.",
   "development_checks_completed": [
     {
       "run": 46087893657,
-      "target": "middle11 orbit",
+      "target": "middle11 completeorbit",
+      "status": "kernel_verified_experiment",
+      "counted": false
+    },
+    {
+      "run": 46088233507,
+      "target": "middle11 all690containmentmaps",
+      "status": "kernel_verified_experiment",
+      "counted": false
+    },
+    {
+      "run": 46088002177,
+      "target": "middle12 completeorbit",
       "status": "kernel_verified_experiment",
       "counted": false
     },
     {
       "run": 46088019546,
-      "target": "middle12 containment",
+      "target": "middle12 all766containmentmaps",
+      "status": "kernel_verified_experiment",
+      "counted": false
+    },
+    {
+      "run": 46088557154,
+      "target": "bothcanonicalbaseidentities/depths",
       "status": "kernel_verified_experiment",
       "counted": false
     }

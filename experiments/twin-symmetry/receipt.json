@@ -1,0 +1,17 @@
+{
+  "status": "kernel-verified generic helper; not a completed target",
+  "source_sha256": "96d77fa7a0df02fd89d8582597b5211e143f2c1331be4911de9d64fcb9e6e802",
+  "bytes": 3169,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declarations": [
+    "TwinSorted.score_swap",
+    "TwinSorted.exists_ordered_embedding"
+  ],
+  "counted": false
+}

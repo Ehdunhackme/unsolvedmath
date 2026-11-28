@@ -1,0 +1,3 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+'TwinSorted.score_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinSorted.exists_ordered_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]

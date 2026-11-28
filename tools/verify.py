@@ -21,7 +21,16 @@ parser.add_argument('--checker', type=Path, required=True)
 parser.add_argument('--fc', type=Path, required=True)
 parser.add_argument('--stage', type=Path, required=True)
 parser.add_argument('--output', type=Path, required=True)
+parser.add_argument('--lean-threads', type=int, default=0)
+parser.add_argument('--lean-memory-mb', type=int, default=0)
 args = parser.parse_args()
+if not 0 <= args.lean_threads <= 32 or not 0 <= args.lean_memory_mb <= 16384:
+    raise SystemExit('Invalid compiler resource limit')
+resource_flags = []
+if args.lean_threads:
+    resource_flags.append(f'-j{args.lean_threads}')
+if args.lean_memory_mb:
+    resource_flags.append(f'-M{args.lean_memory_mb}')
 if not re.fullmatch(r"[A-Za-z0-9_.'-]+", args.problem):
     raise SystemExit('Invalid problem ID')
 repo, stage, out = args.checker.resolve(), args.stage.resolve(), args.output.resolve()
@@ -88,6 +97,7 @@ manifest = {
     'submission_sha256': digest(submission),
     'repository_commit': os.environ.get('GITHUB_SHA'),
     'external_source_url': os.environ.get('AUDIT_SOURCE_URL') or None,
+    'compiler_resource_flags': resource_flags,
     'run_url': 'https://github.com/' + os.environ.get('GITHUB_REPOSITORY', '') + '/actions/runs/' + os.environ.get('GITHUB_RUN_ID', ''),
 }
 (out / 'inputs.json').write_text(json.dumps(manifest, indent=2) + '\n')
@@ -104,8 +114,16 @@ wrapper = diagnostic_bin / 'lake'
 wrapper.write_text(
     '#!/usr/bin/env bash\n'
     'set -o pipefail\n'
-    + shlex.quote(real_lake) + ' "$@" 2>&1 | tee -a "$OMA_FULL_COMPILER_LOG"\n'
-    'exit "${PIPESTATUS[0]}"\n'
+    'if [[ "${1:-}" == env && "${2:-}" == lean ]]; then\n'
+    '  shift 2\n'
+    + '  ' + shlex.quote(real_lake) + ' env lean ' + shlex.join(resource_flags)
+    + ' "$@" 2>&1 | tee -a "$OMA_FULL_COMPILER_LOG"\n'
+    '  rc=${PIPESTATUS[0]}\n'
+    'else\n'
+    + '  ' + shlex.quote(real_lake) + ' "$@" 2>&1 | tee -a "$OMA_FULL_COMPILER_LOG"\n'
+    '  rc=${PIPESTATUS[0]}\n'
+    'fi\n'
+    'exit "$rc"\n'
 )
 wrapper.chmod(0o755)
 env['PATH'] = str(diagnostic_bin) + os.pathsep + env['PATH']
@@ -114,7 +132,9 @@ env['OMA_FULL_COMPILER_LOG'] = str(out / 'compiler-full.log')
     'executable': real_lake,
     'wrapper_sha256': digest(wrapper),
     'checker_modified': False,
-    'compiler_arguments_modified': False,
+    'compiler_arguments_modified': bool(resource_flags),
+    'compiler_resource_flags': resource_flags,
+    'resource_flags_scope': 'Worker count and memory limit only; target, proof, kernel, axiom rules and checker timeout are unchanged.',
     'purpose': 'Retain complete stdout/stderr in addition to the official truncated verdict log',
 }, indent=2) + '\n')
 result = subprocess.Popen(['bash', 'tools/check.sh', f'{folder}/{args.problem}.lean', str(out / 'verdict.json')], cwd=stage, env=env)
@@ -124,6 +144,25 @@ result = subprocess.Popen(['bash', 'tools/check.sh', f'{folder}/{args.problem}.l
 offset = 0
 started = time.monotonic()
 last_heartbeat = started
+
+def resource_snapshot():
+    snapshot = {'elapsed_seconds': int(time.monotonic() - started)}
+    for name in ['memory.current', 'memory.peak', 'memory.max', 'memory.events']:
+        path = Path('/sys/fs/cgroup') / name
+        if path.exists():
+            snapshot[name] = path.read_text().strip()
+    try:
+        snapshot['processes'] = subprocess.check_output(
+            ['ps', '-eo', 'pid,ppid,comm,rss,pcpu,etimes', '--sort=-rss'],
+            text=True).splitlines()[:9]
+    except (OSError, subprocess.CalledProcessError):
+        snapshot['processes'] = 'unavailable'
+    line = json.dumps(snapshot)
+    with (out / 'resource-health.jsonl').open('a') as stream:
+        stream.write(line + '\n')
+    print('Resource snapshot: ' + line, flush=True)
+
+resource_snapshot()
 while True:
     try:
         result.wait(timeout=15)
@@ -141,6 +180,7 @@ while True:
     if result.returncode is None and now - last_heartbeat >= 60:
         print(f'Exact checker still running ({int(now - started)} seconds); '
               'no proof verdict yet.', flush=True)
+        resource_snapshot()
         last_heartbeat = now
     if result.returncode is not None:
         break

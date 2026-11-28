@@ -17,6 +17,16 @@ on:
         required: false
         default: ''
         type: string
+      lean_threads:
+        description: Optional Lean worker limit; zero keeps the compiler default
+        required: false
+        default: '0'
+        type: string
+      lean_memory_mb:
+        description: Optional Lean memory limit in MB; zero keeps the compiler default
+        required: false
+        default: '0'
+        type: string
 permissions:
   contents: read
 concurrency:
@@ -30,6 +40,8 @@ jobs:
       PROBLEM: ${{ inputs.problem }}
       CHECKER_COMMIT: ${{ inputs.checker_commit }}
       AUDIT_SOURCE_URL: ${{ inputs.source_url }}
+      LEAN_THREADS: ${{ inputs.lean_threads }}
+      LEAN_MEMORY_MB: ${{ inputs.lean_memory_mb }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
@@ -68,7 +80,8 @@ jobs:
         run: |
           python3 tools/verify.py --problem "$PROBLEM" --source "candidates/$PROBLEM.lean" \
             --checker "$RUNNER_TEMP/checker" --fc "$RUNNER_TEMP/fc" \
-            --stage "$RUNNER_TEMP/stage" --output "$RUNNER_TEMP/receipt"
+            --stage "$RUNNER_TEMP/stage" --output "$RUNNER_TEMP/receipt" \
+            --lean-threads "$LEAN_THREADS" --lean-memory-mb "$LEAN_MEMORY_MB"
       - name: Preserve compact verification receipt
         if: ${{ always() }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

@@ -55,3 +55,5 @@ Only source files, concise mathematical notes, and verification receipts belong 
 Proofs are credited to their actual authors. Reused results and prior contributions will be cited; a pending proof by another contributor is not a new solve by this project.
 
 The manually dispatched [exact-target workflow](.github/workflows/verify-lean.yml) runs the unmodified site checker against pinned sources on a GitHub runner. It publishes compact verdicts and input hashes for seven days, without storing toolchains or build caches in this repository. Files in [candidates](candidates) remain uncounted until the exact audit succeeds.
+
+The exact-target workflow also accepts optional compiler worker-count and memory limits. These resource-only flags are recorded in every input manifest and diagnostic receipt. They do not change the proof, kernel, axiom rules, or official checker timeout. Live compiler logs, heartbeat messages, and resource telemetry help diagnose interrupted hosted runners.

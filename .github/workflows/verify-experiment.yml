@@ -1,0 +1,45 @@
+name: Verify standalone Lean experiment
+run-name: "Lean development audit: ${{ inputs.source }}"
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Standalone Lean source under experiments/
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    env:
+      EXPERIMENT_SOURCE: ${{ inputs.source }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Obtain the same pinned Lean and Mathlib runtime
+        run: |
+          set -euo pipefail
+          FC_COMMIT=9097e2f90e66d2f6244209cb1c07f7120d17ec53
+          git init -q "$RUNNER_TEMP/fc"
+          git -C "$RUNNER_TEMP/fc" remote add origin https://github.com/google-deepmind/formal-conjectures
+          git -C "$RUNNER_TEMP/fc" fetch -q --depth 1 origin "$FC_COMMIT"
+          git -C "$RUNNER_TEMP/fc" checkout -q FETCH_HEAD
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/3cc76985a1becb3c03cd65c1c5007e6f186ae474/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          cd "$RUNNER_TEMP/fc"
+          "$HOME/.elan/bin/lake" exe cache get
+          test "$(git -C .lake/packages/mathlib rev-parse HEAD)" = '0df444a360eaa60ab8c11dca51a86af692955474'
+      - name: Check the complete file and printed axiom audits
+        run: python3 tools/verify_experiment.py
+      - name: Preserve development verification receipt
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: experiment-verdict
+          path: ${{ runner.temp }}/experiment-receipt
+          retention-days: 7
+          if-no-files-found: warn

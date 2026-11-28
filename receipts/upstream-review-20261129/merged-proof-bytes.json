@@ -1,0 +1,14 @@
+[
+  {
+    "id": "opg-forcing-a-2-regular-minor.R1.H1",
+    "upstream_current_blob": "b997356e394883b07d0ea2c01514877301c9fd57",
+    "upstream_sha256": "96f7edd3fb39ba7bd48e6bafd38b2e3f2f2f4647d38298dc34ff368e1a1bebf0",
+    "matches_accepted_source": true
+  },
+  {
+    "id": "riemannZeta.distinct_prop_lt.R1.H2",
+    "upstream_current_blob": "32aaf0f456a034879ffd887f6538cdce75e22349",
+    "upstream_sha256": "15702881427a07c86d02e7ebdd7a808509ec98291fb7bdd492e6a2f83457fd01",
+    "matches_accepted_source": true
+  }
+]

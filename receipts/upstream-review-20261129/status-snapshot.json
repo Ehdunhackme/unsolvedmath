@@ -1,0 +1,63 @@
+{
+  "checked_utc": "2026-11-28T16:56:54.907648+00:00",
+  "canonical_repository": "lefttosolve2/open-math-agents",
+  "new_pull_requests": [
+    {
+      "label": "order10",
+      "number": 36314,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36314",
+      "state": "OPEN",
+      "check_state": "IN_PROGRESS",
+      "commit": "63cd91afc77e9a6599c62d9556b80d3e24ab7401",
+      "sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca"
+    },
+    {
+      "label": "density11",
+      "number": 36317,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36317",
+      "state": "OPEN",
+      "check_state": "IN_PROGRESS",
+      "commit": "7618cd76253122bd198b13121234f16469a2819d",
+      "sha256": "7bd09de72fab05fea71c93fe1acdb6ca312986136a07db852ef72613b06b1d67"
+    },
+    {
+      "label": "density12",
+      "number": 36322,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36322",
+      "state": "OPEN",
+      "check_state": "IN_PROGRESS",
+      "commit": "ebc93eca6e8ecc9c25980f3184ad88097c6c42cd",
+      "sha256": "fdf74cbdbdfb4ebe466931a121f82062e22cd7e007f8fce512f04fd4b75ef10e"
+    }
+  ],
+  "known_merged": [
+    {
+      "number": 12832,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/12832",
+      "merged_at": "2026-11-28T01:06:30Z"
+    },
+    {
+      "number": 17260,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/17260",
+      "merged_at": "2026-11-28T14:02:05Z"
+    },
+    {
+      "number": 12872,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/12872",
+      "merged_at": "2026-11-28T12:45:23Z"
+    },
+    {
+      "number": 14217,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/14217",
+      "merged_at": "2026-11-28T15:55:19Z"
+    }
+  ],
+  "remaining": {
+    "low11": "Requires PR36317 merge and H1 child registration",
+    "low12": "Requires PR36322 merge and H1 child registration"
+  },
+  "desk_access": "HTTP 403 browser_signature_banned; no bypass attempted",
+  "missing_lease_submission_rule": "Current tools/oma.sh submit explicitly permits checked submissions with Lease: none",
+  "site_shorter_credit": "unconfirmed; original first-solver solution records retained",
+  "research_goal": "paused"
+}

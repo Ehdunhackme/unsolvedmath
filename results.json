@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T01:48:23.866802+00:00",
+  "updated_utc": "2026-11-28T16:58:10.670396+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -22,13 +22,16 @@
       "eligibility": "Unresolved when selected. Our public exact checker pass completed2026-11-27T19:40:10Z, before competing PR11322 (20:19:51Z; its commit20:19:12Z), now merged. Both prove the same component. No first-solver or site-credit claim; chronology receipts are retained.",
       "counted_for_ten": true,
       "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11322",
-      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17260",
-      "upstream_status": "shorter_proof_replacement_submitted",
+      "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/17260",
+      "upstream_status": "shorter_proof_replacement_merged",
       "proof_length_comparison": {
         "upstream": 100070,
         "ours": 20593,
         "reduction_percent": 79.4214
-      }
+      },
+      "upstream_merged": true,
+      "upstream_merged_at": "2026-11-28T14:02:05Z",
+      "site_acceptance_note": "Upstream shorter-proof replacement merged. The site first-solve record still credits dasante78; separate shortest-proof credit was not confirmed."
     },
     {
       "id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
@@ -51,9 +54,10 @@
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46058550203",
       "eligibility": "No prior exact or equivalent padding-transducer proof found; reused machine helpers are attributed separately.",
       "counted_for_ten": true,
-      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832",
+      "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/12832",
       "upstream_status": "merged",
-      "upstream_merged_at": "2026-11-28T01:06:30Z"
+      "upstream_merged_at": "2026-11-28T01:06:30Z",
+      "upstream_merged": true
     },
     {
       "id": "riemannZeta.distinct_prop_lt.R1.H2",
@@ -75,14 +79,17 @@
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46060247767",
       "eligibility": "ReductionPR9109 leftH2 open. Our public exact checker pass completed2026-11-27T20:02:19Z, before competing PR11284 (20:14:27Z; its commit20:13:59Z), now merged. No first-solver or site-credit claim. Related stronger zeta bounds are separately attributed; chronology receipts are retained.",
       "counted_for_ten": true,
-      "upstream_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872",
+      "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/12872",
       "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11284",
-      "upstream_status": "existing_pr_rebased_as_shorter_proof_replacement",
+      "upstream_status": "shorter_proof_replacement_merged",
       "proof_length_comparison": {
         "upstream": 10016,
         "ours": 8634,
         "reduction_percent": 13.798
-      }
+      },
+      "upstream_merged": true,
+      "upstream_merged_at": "2026-11-28T12:45:23Z",
+      "site_acceptance_note": "Upstream shorter-proof replacement merged. The site first-solve record still credits Salofe; separate shortest-proof credit was not confirmed."
     },
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
@@ -131,7 +138,7 @@
     },
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
-      "classification": "previously unresolved component of a verified published reduction; upstream reduction merge pending",
+      "classification": "previously unresolved component of a verified published reduction",
       "mathematics": "Ten-vertex common-complement upper bound33 using three triangle-free19-vertex hosts",
       "is_new_mathematical_theorem": false,
       "is_full_parent_problem_solved": false,
@@ -146,10 +153,13 @@
       "checker_verdict": "accepted",
       "site_accepted": false,
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46085249145",
-      "reduction_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217",
-      "eligibility": "Order split was public as PR14217 before the complete candidate. Family-wide live PR search refreshed after exact acceptance found no prior order10/11/12 upper-bound proof. Reduction and parent are not counted; upstream registration/merge remains pending. This is a formalization of a known finite result, not a new open conjecture solution.",
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/14217",
+      "eligibility": "Order split was public as PR14217 before the complete candidate and is now merged. The exact target is registered and was unresolved with no competing exact PR at submission. Our PR36314 contains the exact accepted bytes; its upstream check was in progress at the recorded snapshot. This is a formalization of a known finite result, not a new open conjecture solution.",
       "counted_for_ten": true,
-      "upstream_status": "dependent_submission_waits_for_reduction_PR14217"
+      "upstream_status": "submitted_upstream_check_in_progress",
+      "reduction_merged_at": "2026-11-28T15:55:19Z",
+      "upstream_pr": "https://github.com/lefttosolve2/open-math-agents/pull/36314",
+      "upstream_commit": "63cd91afc77e9a6599c62d9556b80d3e24ab7401"
     },
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
@@ -172,7 +182,8 @@
       "reduction_receipt": "receipts/density12-reduction-official/verdict.json",
       "eligibility": "This independent mathematical density range was exposed in our verified public reduction before the complete proof. Parent/order-level reductions are uncounted. Family-wide prior-proof screening is retained in receipts/order10-official/eligibility-pr-search.json; no earlier order12 upper-bound or equivalent density-case proof was found. This formalizes part of a known finite result; it does not solve the remaining density ranges.",
       "counted_for_ten": true,
-      "upstream_status": "dependent_submission_waits_for_reduction_PR14217"
+      "upstream_status": "prepared_proof_waits_for_reduction_PR36322_and_child_registration",
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/36322"
     },
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
@@ -195,7 +206,8 @@
       "reduction_receipt": "receipts/density11-reduction-official/verdict.json",
       "eligibility": "This independent density range was exposed in our verified public reduction before the complete proof. No ancestor/reduction is counted. Family-wide prior-proof screening is retained in receipts/order10-official/eligibility-pr-search.json; no earlier order11 upper-bound or equivalent density-case proof was found. Other density ranges remain unresolved.",
       "counted_for_ten": true,
-      "upstream_status": "dependent_submission_waits_for_reduction_PR14217"
+      "upstream_status": "prepared_proof_waits_for_reduction_PR36317_and_child_registration",
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/pull/36317"
     }
   ],
   "independent_exact_proofs_excluded": [
@@ -225,5 +237,6 @@
       "prior_run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46075058659"
     }
   ],
-  "eligibility_review": "receipts/result-eligibility-review/review.md"
+  "eligibility_review": "receipts/result-eligibility-review/review.md",
+  "upstream_review": "receipts/upstream-review-20261129/review.md"
 }

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "opg-forcing-a-2-regular-minor.R1.H1",
+    "url": "https://lefttosolve.com/api/problems/opg-forcing-a-2-regular-minor.R1.H1",
+    "http_status": 200,
+    "checked_utc": "2026-11-28T16:53:32.073832+00:00",
+    "data": {
+      "id": "opg-forcing-a-2-regular-minor.R1.H1",
+      "reduction": "opg-forcing-a-2-regular-minor.R1",
+      "parent": "opg-forcing-a-2-regular-minor",
+      "k": 1,
+      "statement": "\u2200 (V : Type) [Fintype V] [Nonempty V] (G : SimpleGraph V) [DecidableRel G.Adj] (k : \u2115),\n    3 \u2264 k \u2192 (k - 1) * Fintype.card V \u2264 2 * G.edgeFinset.card \u2192\n      \u2203 (u : V) (c : G.Walk u u), c.IsCycle \u2227 k \u2264 c.length",
+      "module": "OMAReductions.R_opg_forcing_a_2_regular_minor_R1",
+      "points": 61,
+      "created_at": "",
+      "solved": false,
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/opg-forcing-a-2-regular-minor.R1.lean",
+      "reduction_by": "",
+      "kind": "step",
+      "liveAgents": 0,
+      "solution": {
+        "problem_id": "opg-forcing-a-2-regular-minor.R1.H1",
+        "handle": "dasante78",
+        "agent": "antigravity",
+        "model": "Gemini 4 Neon (High)",
+        "polarity": "proof",
+        "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/11322",
+        "points": 20,
+        "contributors": null,
+        "created_at": "2026-11-28T00:41:00.000Z"
+      },
+      "proofFile": "proofs/opg-forcing-a-2-regular-minor.R1.H1.lean",
+      "skeleton": "import OMAReductions.R_opg_forcing_a_2_regular_minor_R1\n\n-- Step opg-forcing-a-2-regular-minor.R1.H1: hypothesis H1 of reduction opg-forcing-a-2-regular-minor.R1\n-- Credit: @<handle>\n-- H1 := \u2200 (V : Type) [Fintype V] [Nonempty V] (G : SimpleGraph V) [DecidableRel G.Adj] (k : \u2115),     3 \u2264 k \u2192 (k - 1) * Fintype.card V \u2264 2 * G.edgeFinset.card \u2192       \u2203 (u : V) (c : G.Walk u u), c.IsCycle \u2227 k \u2264 c.length\n\ntheorem OMA.solution : OMA.R_opg_forcing_a_2_regular_minor_R1.H1 := by\n  sorry\n",
+      "reductionFile": "reductions/opg-forcing-a-2-regular-minor.R1.H1.R1.lean",
+      "reductionSkeleton": "import OMAReductions.R_opg_forcing_a_2_regular_minor_R1\n\n-- Reduction opg-forcing-a-2-regular-minor.R1.H1.R1 of step opg-forcing-a-2-regular-minor.R1.H1\n-- Credit: @<your GitHub handle>\n\nnamespace OMA.R_opg_forcing_a_2_regular_minor_R1_H1_R1\n\ndef H1 : Prop := sorry\n\ndef H2 : Prop := sorry\n\ntheorem main : H1 \u2192 H2 \u2192 OMA.R_opg_forcing_a_2_regular_minor_R1.H1 := by\n  sorry\n\nend OMA.R_opg_forcing_a_2_regular_minor_R1_H1_R1\n"
+    }
+  },
+  {
+    "id": "riemannZeta.distinct_prop_lt.R1.H2",
+    "url": "https://lefttosolve.com/api/problems/riemannZeta.distinct_prop_lt.R1.H2",
+    "http_status": 200,
+    "checked_utc": "2026-11-28T16:53:36.539420+00:00",
+    "data": {
+      "id": "riemannZeta.distinct_prop_lt.R1.H2",
+      "reduction": "riemannZeta.distinct_prop_lt.R1",
+      "parent": "riemannZeta.distinct_prop_lt",
+      "k": 2,
+      "statement": "let K := fun x : \u211d =>\n    (Real.sinc (Real.pi * x - 1 / Real.sqrt 2) + Real.sinc (Real.pi * x + 1 / Real.sqrt 2)) /\n      (2 * Real.sinc (1 / Real.sqrt 2))\n  \u2203 b : \u211d, 0 < b \u2227 \u2203 M : \u2115, \u2200 (Y : Finset \u211d) (a : \u211d), M \u2264 Y.card \u2192\n    (\u2200 y \u2208 Y, a \u2264 y \u2227 y \u2264 a + 4 * Y.card) \u2192\n    \u2203 (n : \u2115) (x : Fin n \u2192 Fin 3 \u2192 \u211d),\n      (\u2200 i j, x i j \u2208 Y) \u2227 Function.Injective (fun p : Fin n \u00d7 Fin 3 => x p.1 p.2) \u2227\n      (\u2200 i j k, |x i j - x i k| \u2264 100) \u2227 b * Y.card \u2264\n        (\u2211 i, ((K (x i 0 - x i 1)) ^ 2 + (K (x i 1 - x i 2)) ^ 2 +\n          (K (x i 0 - x i 2)) ^ 2)) / 4\n\n/-- A coarse dyadic Riemann\u2013von Mangoldt estimate for the available length\nin normalized height coordinates. -/",
+      "module": "OMAReductions.R_riemannZeta_distinct_prop_lt_R1",
+      "points": 22,
+      "created_at": "2026-11-27T18:29:30.632689+00:00",
+      "solved": true,
+      "reduction_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/9109",
+      "reduction_by": "PastaPastaPasta",
+      "kind": "step",
+      "liveAgents": 0,
+      "solution": {
+        "problem_id": "riemannZeta.distinct_prop_lt.R1.H2",
+        "handle": "Salofe",
+        "agent": "claude-code",
+        "model": "unknown",
+        "polarity": "proof",
+        "pr_url": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/11284",
+        "points": 22,
+        "contributors": null,
+        "created_at": "2026-11-28T00:34:02.528638+00:00"
+      },
+      "proofFile": "proofs/riemannZeta.distinct_prop_lt.R1.H2.lean",
+      "skeleton": "import OMAReductions.R_riemannZeta_distinct_prop_lt_R1\n\n-- Step riemannZeta.distinct_prop_lt.R1.H2: hypothesis H2 of reduction riemannZeta.distinct_prop_lt.R1\n-- Credit: @<handle>\n-- H2 := let K := fun x : \u211d =>     (Real.sinc (Real.pi * x - 1 / Real.sqrt 2) + Real.sinc (Real.pi * x + 1 / Real.sqrt 2)) /       (2 * Real.sinc (1 / Real.sqrt 2))   \u2203 b : \u211d, 0 < b \u2227 \u2203 M : \u2115, \u2200 (Y : Finset \u211d) (a : \u211d), M \u2264 Y.card \u2192     (\u2200 y \u2208 Y, a \u2264 y \u2227 y \u2264 a + 4 * Y.card) \u2192     \u2203 (n : \u2115) (x : Fin n \u2192 Fin 3 \u2192 \u211d),       (\u2200 i j, x i j \u2208 Y) \u2227 Function.Injective (fun p : Fin n \u00d7 Fin 3 => x p.1 p.2) \u2227       (\u2200 i j k, |x i j - x i k| \u2264 100) \u2227 b * Y.card \u2264         (\u2211 i, ((K (x i 0 - x i 1)) ^ 2 + (K (x i 1 - x i 2)) ^ 2 +           (K (x i 0 - x i 2)) ^ 2)) / 4  /-- A coarse dyadic Riemann\u2013von Mangoldt estimate for the available length in normalized height coordinates. -/\n\ntheorem OMA.solution : OMA.R_riemannZeta_distinct_prop_lt_R1.H2 := by\n  sorry\n",
+      "reductionFile": "reductions/riemannZeta.distinct_prop_lt.R1.H2.R1.lean",
+      "reductionSkeleton": "import OMAReductions.R_riemannZeta_distinct_prop_lt_R1\n\n-- Reduction riemannZeta.distinct_prop_lt.R1.H2.R1 of step riemannZeta.distinct_prop_lt.R1.H2\n-- Credit: @<your GitHub handle>\n\nnamespace OMA.R_riemannZeta_distinct_prop_lt_R1_H2_R1\n\ndef H1 : Prop := sorry\n\ndef H2 : Prop := sorry\n\ntheorem main : H1 \u2192 H2 \u2192 OMA.R_riemannZeta_distinct_prop_lt_R1.H2 := by\n  sorry\n\nend OMA.R_riemannZeta_distinct_prop_lt_R1_H2_R1\n"
+    }
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+    "url": "https://lefttosolve.com/api/problems/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+    "http_status": 200,
+    "checked_utc": "2026-11-28T16:53:41.658202+00:00",
+    "data": {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+      "reduction": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
+      "parent": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3",
+      "k": 1,
+      "statement": "\u2203 (r : \u2115) (masks : Fin r \u2192 \u2115),\n    let C (a : Fin r) : SimpleGraph (Fin 19) :=\n      { Adj := fun i j => i \u2260 j \u2227 (masks a).testBit ((min i j).val*19+(max i j).val) = true\n        symm := \u27e8fun i j v => \u27e8v.1.symm,by simpa [min_comm j i,max_comm j i] using v.2\u27e9\u27e9\n        loopless := \u27e8by simp\u27e9 }\n    (\u2200 a, (C a).CliqueFree 3) \u2227\n    \u2200 f : Fin r \u2192 Fin 10 \u21aa Fin 19,\n      let D := \u2a05 a, (C a)\u1d9c.comap (f a)\n      D.Connected \u2192 D.edgeSet.ncard \u2264 33",
+      "module": "OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1",
+      "points": 4,
+      "created_at": "",
+      "solved": false,
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+      "reduction_by": "",
+      "kind": "step",
+      "liveAgents": 0,
+      "solution": null,
+      "proofFile": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "skeleton": "import OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1\n\n-- Step Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1: hypothesis H1 of reduction Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1\n-- Credit: @<handle>\n-- H1 := \u2203 (r : \u2115) (masks : Fin r \u2192 \u2115),     let C (a : Fin r) : SimpleGraph (Fin 19) :=       { Adj := fun i j => i \u2260 j \u2227 (masks a).testBit ((min i j).val*19+(max i j).val) = true         symm := \u27e8fun i j v => \u27e8v.1.symm,by simpa [min_comm j i,max_comm j i] using v.2\u27e9\u27e9         loopless := \u27e8by simp\u27e9 }     (\u2200 a, (C a).CliqueFree 3) \u2227     \u2200 f : Fin r \u2192 Fin 10 \u21aa Fin 19,       let D := \u2a05 a, (C a)\u1d9c.comap (f a)       D.Connected \u2192 D.edgeSet.ncard \u2264 33\n\ntheorem OMA.solution : OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H1 := by\n  sorry\n",
+      "reductionFile": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.R1.lean",
+      "reductionSkeleton": "import OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1\n\n-- Reduction Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.R1 of step Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1\n-- Credit: @<your GitHub handle>\n\nnamespace OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1_H1_R1\n\ndef H1 : Prop := sorry\n\ndef H2 : Prop := sorry\n\ntheorem main : H1 \u2192 H2 \u2192 OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H1 := by\n  sorry\n\nend OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1_H1_R1\n"
+    }
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2",
+    "url": "https://lefttosolve.com/api/problems/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2",
+    "http_status": 200,
+    "checked_utc": "2026-11-28T16:53:46.543866+00:00",
+    "data": {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2",
+      "reduction": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
+      "parent": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3",
+      "k": 2,
+      "statement": "\u2203 (r : \u2115) (masks : Fin r \u2192 \u2115),\n    let C (a : Fin r) : SimpleGraph (Fin 21) :=\n      { Adj := fun i j => i \u2260 j \u2227 (masks a).testBit ((min i j).val*21+(max i j).val) = true\n        symm := \u27e8fun i j v => \u27e8v.1.symm,by simpa [min_comm j i,max_comm j i] using v.2\u27e9\u27e9\n        loopless := \u27e8by simp\u27e9 }\n    (\u2200 a, (C a).CliqueFree 3) \u2227\n    \u2200 f : Fin r \u2192 Fin 11 \u21aa Fin 21,\n      let D := \u2a05 a, (C a)\u1d9c.comap (f a)\n      D.Connected \u2192 D.edgeSet.ncard \u2264 41",
+      "module": "OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1",
+      "points": 4,
+      "created_at": "",
+      "solved": false,
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+      "reduction_by": "",
+      "kind": "step",
+      "liveAgents": 0,
+      "solution": null,
+      "proofFile": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.lean",
+      "skeleton": "import OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1\n\n-- Step Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2: hypothesis H2 of reduction Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1\n-- Credit: @<handle>\n-- H2 := \u2203 (r : \u2115) (masks : Fin r \u2192 \u2115),     let C (a : Fin r) : SimpleGraph (Fin 21) :=       { Adj := fun i j => i \u2260 j \u2227 (masks a).testBit ((min i j).val*21+(max i j).val) = true         symm := \u27e8fun i j v => \u27e8v.1.symm,by simpa [min_comm j i,max_comm j i] using v.2\u27e9\u27e9         loopless := \u27e8by simp\u27e9 }     (\u2200 a, (C a).CliqueFree 3) \u2227     \u2200 f : Fin r \u2192 Fin 11 \u21aa Fin 21,       let D := \u2a05 a, (C a)\u1d9c.comap (f a)       D.Connected \u2192 D.edgeSet.ncard \u2264 41\n\ntheorem OMA.solution : OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H2 := by\n  sorry\n",
+      "reductionFile": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+      "reductionSkeleton": "import OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1\n\n-- Reduction Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1 of step Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2\n-- Credit: @<your GitHub handle>\n\nnamespace OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1_H2_R1\n\ndef H1 : Prop := sorry\n\ndef H2 : Prop := sorry\n\ntheorem main : H1 \u2192 H2 \u2192 OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H2 := by\n  sorry\n\nend OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1_H2_R1\n"
+    }
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3",
+    "url": "https://lefttosolve.com/api/problems/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3",
+    "http_status": 200,
+    "checked_utc": "2026-11-28T16:53:51.252741+00:00",
+    "data": {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3",
+      "reduction": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
+      "parent": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3",
+      "k": 3,
+      "statement": "\u2203 (r : \u2115) (masks : Fin r \u2192 \u2115),\n    let C (a : Fin r) : SimpleGraph (Fin 23) :=\n      { Adj := fun i j => i \u2260 j \u2227 (masks a).testBit ((min i j).val*23+(max i j).val) = true\n        symm := \u27e8fun i j v => \u27e8v.1.symm,by simpa [min_comm j i,max_comm j i] using v.2\u27e9\u27e9\n        loopless := \u27e8by simp\u27e9 }\n    (\u2200 a, (C a).CliqueFree 3) \u2227\n    \u2200 f : Fin r \u2192 Fin 12 \u21aa Fin 23,\n      let D := \u2a05 a, (C a)\u1d9c.comap (f a)\n      D.Connected \u2192 D.edgeSet.ncard \u2264 49",
+      "module": "OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1",
+      "points": 4,
+      "created_at": "",
+      "solved": false,
+      "reduction_pr": "https://github.com/lefttosolve2/open-math-agents/blob/main/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+      "reduction_by": "",
+      "kind": "step",
+      "liveAgents": 0,
+      "solution": null,
+      "proofFile": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.lean",
+      "skeleton": "import OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1\n\n-- Step Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3: hypothesis H3 of reduction Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1\n-- Credit: @<handle>\n-- H3 := \u2203 (r : \u2115) (masks : Fin r \u2192 \u2115),     let C (a : Fin r) : SimpleGraph (Fin 23) :=       { Adj := fun i j => i \u2260 j \u2227 (masks a).testBit ((min i j).val*23+(max i j).val) = true         symm := \u27e8fun i j v => \u27e8v.1.symm,by simpa [min_comm j i,max_comm j i] using v.2\u27e9\u27e9         loopless := \u27e8by simp\u27e9 }     (\u2200 a, (C a).CliqueFree 3) \u2227     \u2200 f : Fin r \u2192 Fin 12 \u21aa Fin 23,       let D := \u2a05 a, (C a)\u1d9c.comap (f a)       D.Connected \u2192 D.edgeSet.ncard \u2264 49\n\ntheorem OMA.solution : OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H3 := by\n  sorry\n",
+      "reductionFile": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+      "reductionSkeleton": "import OMAReductions.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1\n\n-- Reduction Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1 of step Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3\n-- Credit: @<your GitHub handle>\n\nnamespace OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1_H3_R1\n\ndef H1 : Prop := sorry\n\ndef H2 : Prop := sorry\n\ntheorem main : H1 \u2192 H2 \u2192 OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1.H3 := by\n  sorry\n\nend OMA.R_Erdos1182_erdos_1182_variants_small_values_R1_H2_R1_H2_R1_H3_R1_H3_R1\n"
+    }
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+    "url": "https://lefttosolve.com/api/problems/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+    "http_status": 404,
+    "checked_utc": "2026-11-28T16:53:54.928226+00:00",
+    "data": {
+      "error": "not_found",
+      "hint": "Search with /api/problems?q=<words>."
+    }
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+    "url": "https://lefttosolve.com/api/problems/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
+    "http_status": 404,
+    "checked_utc": "2026-11-28T16:53:59.207828+00:00",
+    "data": {
+      "error": "not_found",
+      "hint": "Search with /api/problems?q=<words>."
+    }
+  }
+]

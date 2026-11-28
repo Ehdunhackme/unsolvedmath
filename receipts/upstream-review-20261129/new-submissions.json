@@ -1,0 +1,119 @@
+[
+  {
+    "label": "order10",
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+    "branch": "codex/submit-order10-20261129",
+    "commit": "63cd91afc77e9a6599c62d9556b80d3e24ab7401",
+    "base": "6d1e91b3b9c574173fb576ad42cbdbff49201204",
+    "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+    "sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+    "pr_number": 36314,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/36314",
+    "state": "open",
+    "created_at": "2026-11-28T16:55:56Z",
+    "diff_files": [
+      {
+        "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+        "status": "added"
+      }
+    ],
+    "live": {
+      "headRefOid": "63cd91afc77e9a6599c62d9556b80d3e24ab7401",
+      "mergeStateStatus": "UNKNOWN",
+      "mergedAt": null,
+      "number": 36314,
+      "state": "OPEN",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "detailsUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46167764912/job/141049007991",
+          "name": "check",
+          "startedAt": "2026-11-28T16:56:03Z",
+          "status": "IN_PROGRESS",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36314"
+    }
+  },
+  {
+    "label": "density11",
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1",
+    "branch": "codex/submit-density11-20261129",
+    "commit": "7618cd76253122bd198b13121234f16469a2819d",
+    "base": "6d1e91b3b9c574173fb576ad42cbdbff49201204",
+    "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+    "sha256": "7bd09de72fab05fea71c93fe1acdb6ca312986136a07db852ef72613b06b1d67",
+    "pr_number": 36317,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/36317",
+    "state": "open",
+    "created_at": "2026-11-28T16:56:03Z",
+    "diff_files": [
+      {
+        "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+        "status": "added"
+      }
+    ],
+    "live": {
+      "headRefOid": "7618cd76253122bd198b13121234f16469a2819d",
+      "mergeStateStatus": "UNKNOWN",
+      "mergedAt": null,
+      "number": 36317,
+      "state": "OPEN",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "detailsUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46167773645/job/141049036266",
+          "name": "check",
+          "startedAt": "2026-11-28T16:56:10Z",
+          "status": "IN_PROGRESS",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36317"
+    }
+  },
+  {
+    "label": "density12",
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1",
+    "branch": "codex/submit-density12-20261129",
+    "commit": "ebc93eca6e8ecc9c25980f3184ad88097c6c42cd",
+    "base": "6d1e91b3b9c574173fb576ad42cbdbff49201204",
+    "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+    "sha256": "fdf74cbdbdfb4ebe466931a121f82062e22cd7e007f8fce512f04fd4b75ef10e",
+    "pr_number": 36322,
+    "pr_url": "https://github.com/lefttosolve2/open-math-agents/pull/36322",
+    "state": "open",
+    "created_at": "2026-11-28T16:56:10Z",
+    "diff_files": [
+      {
+        "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+        "status": "added"
+      }
+    ],
+    "live": {
+      "headRefOid": "ebc93eca6e8ecc9c25980f3184ad88097c6c42cd",
+      "mergeStateStatus": "UNSTABLE",
+      "mergedAt": null,
+      "number": 36322,
+      "state": "OPEN",
+      "statusCheckRollup": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "detailsUrl": "https://github.com/lefttosolve2/open-math-agents/actions/runs/46167782384/job/141049064272",
+          "name": "check",
+          "startedAt": "2026-11-28T16:56:16Z",
+          "status": "IN_PROGRESS",
+          "workflowName": "check-proof"
+        }
+      ],
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/36322"
+    }
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T01:48:23.866802+00:00",
+  "updated_utc": "2026-11-28T16:58:10.689112+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -143,23 +143,36 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "The ten-proof search remains paused at8verified components. Current task: two eligible shorter-proof replacements, dependent-submission packets/review request, and eight clearly scoped papers.",
+  "root_current_target": "The ten-proof search remains paused at 8 verified components. Eight polished papers and X sharing assets are published. Three proof submissions and the order split are merged; order10 and two density reductions are newly submitted. Low11/12 proof submissions await those density reductions.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
       "pr": 14217,
-      "status": "exact_checker_passed_upstream_pending",
+      "status": "merged",
+      "counted": false,
+      "merged_at": "2026-11-28T15:55:19Z"
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1",
+      "pr": 36317,
+      "status": "submitted_upstream_check_in_progress",
+      "counted": false
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1",
+      "pr": 36322,
+      "status": "submitted_upstream_check_in_progress",
       "counted": false
     }
   ],
   "oeis234360_status": "Fullcandidate rejected at30-minute limit; uncounted, receipt preserved, lease released note60124.",
   "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence.",
-  "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
-  "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
+  "density_reductions_status": "Both retained exact checker audits are accepted. Submitted upstream as PR36317 and PR36322; checks were in progress at the snapshot. These reductions are uncounted.",
+  "low12_status": "Seventh verified component, whole-base density at most 51 only. Prepared proof waits for density PR36322 to merge and its child target to register.",
   "twin_symmetry_helper": "Source and target normalization, complete compact search backend, two representative numerical pilots, and all28 concrete adapters passed Lean. Uncounted helpers; full exact candidates still pending.",
-  "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof.",
+  "low11_status": "Eighth verified component, whole-base density at most 45 only. Prepared proof waits for density PR36317 to merge and its child target to register.",
   "development_checks_active": [],
   "development_checks_note": "Parallel larger-runner checks use the same pinned Lean/Mathlib. They are intermediate obligations only and explicitly do not count; final full targets must pass the unchanged official checker.",
   "development_checks_completed": [
@@ -209,5 +222,6 @@
     46092456974
   ],
   "goal_status": "paused",
-  "current_authorized_task": "Upstream submission/review and eight companion formalization papers; author label GPT-6 Astra."
+  "current_authorized_task": "Upstream submission/review, eight polished companion formalization papers credited to GPT-6 Astra, and an unpublished X announcement draft.",
+  "upstream_review": "receipts/upstream-review-20261129/review.md"
 }

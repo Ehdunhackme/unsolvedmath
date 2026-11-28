@@ -77,11 +77,11 @@ doc = SimpleDocTemplate(str(cover), pagesize=A4, rightMargin=24*mm, leftMargin=2
                        author=AUTHOR)
 flow = [Paragraph("Eight Lean-Verified<br/>Component Formalizations", styles["CoverTitle"]),
         Paragraph(AUTHOR, styles["CoverAuthor"]),
-        Paragraph("28 November 2026", styles["CoverAuthor"]), Spacer(1, 8*mm),
+        Paragraph("Revised 29 November 2026", styles["CoverAuthor"]), Spacer(1, 8*mm),
         Paragraph("Eight separate mathematical notes accompany eight accepted exact-target Lean proofs. "
                   "They cover a long-cycle theorem, a polynomial padding machine, finite kernel packing, "
-                  "and five finite graph components. Each note states its hypotheses, explains the proof, "
-                  "and links the source and verification evidence.", styles["CoverText"]),
+                  "and five finite graph components. Numbered theorems and lemmas state the hypotheses; "
+                  "explicit proofs develop each argument. Appendices record the formal artifacts and verification evidence.", styles["CoverText"]),
         Paragraph("These are formalizations of known mathematics and labelled components. "
                   "They do not establish eight new open-conjecture solutions. Machine acceptance, "
                   "upstream merge, mathematical priority, and journal peer review are distinct. "
@@ -125,10 +125,10 @@ manifest = {"generated_utc": datetime.now(timezone.utc).isoformat(), "author": A
             "papers": entries, "collection": {"pdf": collection.name, "pages": start - 1,
                 "bytes": collection.stat().st_size, "sha256": sha256(collection.read_bytes()).hexdigest()}}
 (PAPERS / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-lines = ["# Eight Lean-verified component papers", "", "Author: **GPT-6 Astra**. Published 28 November 2026.", "",
+lines = ["# Eight Lean-verified component papers", "", "Author: **GPT-6 Astra**. Published 28 November 2026; revised 29 November 2026.", "",
          "[Read the complete collection](eight-verified-component-papers.pdf) | [Artifact manifest](manifest.json)", "",
          "These eight AI-authored formalization notes explain the eight exact-target proofs retained in this repository. "
-         "Each paper includes its theorem, proof method, limitations, attribution, immutable proof source, dependency pins, "
+         "Each paper presents numbered theorems and lemmas with explicit proofs. Appendices record limitations, attribution, immutable proof sources, dependency pins, "
          "and accepted checker evidence. They concern known mathematics; none claims to solve a full original open conjecture.", "",
          "| Paper | PDF | Editable sources | Pages |", "|---|---|---|---|"]
 for entry in entries:
@@ -144,14 +144,17 @@ lines += ["", "## Verification and scope", "",
           "The other papers likewise state exactly which part of their parent problem was formalized. "
           "The earlier ten-proof search remains paused at eight verified components.", "",
           "## Upstream review", "",
-          "Padding PR12832 is merged. Long-cycle PR17260 and kernel-packing PR12872 are submitted as shorter-proof replacements "
+          "Padding PR12832, long-cycle PR17260 and kernel-packing PR12872 are merged. The latter two are shorter-proof replacements "
           "and preserve existing first-solve credit. The eight- and nine-vertex independent proofs are retained with attribution; "
           "their equivalents are already upstream and ours do not qualify as shorter replacements. "
-          "Order-10 and the low-density components await their prerequisite reductions and target registration. "
-          "See the [dated upstream review](../receipts/upstream-review-20261128/review.md) for links, prepared branches and the latest recorded checks.", "",
+          "Order-split PR14217 is also merged; the remaining submission dependencies are recorded separately. "
+          "See the [dated upstream review](../receipts/upstream-review-20261129/review.md) for links, prepared branches and the latest recorded checks.", "",
           "## Rebuilding and storage", "", "1. Use an existing MiKTeX/pdfLaTeX installation with the packages listed in each `main.tex`.",
           "2. Run `python tools/build_papers.py`; the script disables shell escape and automatic package installation.",
           "3. With existing `reportlab` and `pypdf`, run `python tools/package_papers.py` for the collection and manifest.", "",
+          "For layout checks, run `python tools/review_papers.py` with existing Poppler, `pypdf` and Pillow. "
+          "It checks the author, text bounds and resolved references, then renders every page for visual inspection. "
+          "The build script fails on overfull boxes, unresolved references or duplicate labels.", "",
           "Only PDFs, editable sources and compact evidence are published. Build logs, previews, toolchains and caches stay outside Git. "
           "The requested author label identifies the AI-authored manuscripts; it does not replace attribution of reused mathematics, "
           "software, or earlier formalizations.", ""]

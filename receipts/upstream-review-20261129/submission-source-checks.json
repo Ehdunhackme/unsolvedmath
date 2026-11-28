@@ -1,0 +1,48 @@
+{
+  "checked_utc": "2026-11-28T16:55:53.069185+00:00",
+  "base": "6d1e91b3b9c574173fb576ad42cbdbff49201204",
+  "checks": [
+    {
+      "label": "order10",
+      "path": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "prepared_commit": "a840c092a9c195ff155f0341eb44005e858c848a",
+      "sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+      "blob": "808748b54c43d71cd2d17fdb6c09f500a6c387be",
+      "dependencies": [
+        {
+          "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+          "sha256": "229497c3911a738dc5690ca43a84c2c32ab5b15568a872f563fc572a86e8fe1b",
+          "matches_audited_dependency": true
+        }
+      ]
+    },
+    {
+      "label": "density11",
+      "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean",
+      "prepared_commit": "8824e48ba6d0764f807c08a0ee7207461fc2bdc2",
+      "sha256": "7bd09de72fab05fea71c93fe1acdb6ca312986136a07db852ef72613b06b1d67",
+      "blob": "e9649b847cc924069227403053ea3f341e4a1b70",
+      "dependencies": [
+        {
+          "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+          "sha256": "229497c3911a738dc5690ca43a84c2c32ab5b15568a872f563fc572a86e8fe1b",
+          "matches_audited_dependency": true
+        }
+      ]
+    },
+    {
+      "label": "density12",
+      "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean",
+      "prepared_commit": "d25d8649c155932ea84b069dce9869da76e03f21",
+      "sha256": "fdf74cbdbdfb4ebe466931a121f82062e22cd7e007f8fce512f04fd4b75ef10e",
+      "blob": "8d302ec73e29005e73fc97636a8bc819924792ad",
+      "dependencies": [
+        {
+          "path": "reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.lean",
+          "sha256": "229497c3911a738dc5690ca43a84c2c32ab5b15568a872f563fc572a86e8fe1b",
+          "matches_audited_dependency": true
+        }
+      ]
+    }
+  ]
+}

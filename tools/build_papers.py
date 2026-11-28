@@ -6,6 +6,7 @@ in ignored work/. Run from any directory with: python tools/build_papers.py.
 from pathlib import Path
 import argparse
 import json
+import re
 import shutil
 import subprocess
 import time
@@ -33,10 +34,15 @@ for project in sorted((ROOT / 'papers').glob('[0-9][0-9]-*')):
             raise SystemExit((result.stdout + result.stderr).decode(errors='replace')[-2500:])
     shutil.copyfile(output / 'main.pdf', project / 'paper.pdf')
     log = (output / 'main.log').read_text(encoding='utf-8', errors='replace')
+    diagnostics = re.findall(r'(?:Overfull|Underfull) \\[hv]box[^\n]*', log)
     record = {'paper': project.name, 'seconds': round(time.monotonic() - started, 2),
               'overfull_boxes': log.count('Overfull'),
-              'undefined_references': 'undefined references' in log or 'undefined citations' in log}
+              'undefined_references': 'undefined references' in log or 'undefined citations' in log,
+              'duplicate_labels': 'multiply-defined labels' in log,
+              'layout_diagnostics': diagnostics}
     records.append(record)
     print(json.dumps(record), flush=True)
 (ROOT / 'work/papers-build/compile-results.json').write_text(
     json.dumps(records, indent=2) + '\n', encoding='utf-8')
+if any(row['overfull_boxes'] or row['undefined_references'] or row['duplicate_labels'] for row in records):
+    raise SystemExit('Paper build requires repair: overflow, unresolved references or duplicate labels.')

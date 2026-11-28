@@ -2,129 +2,192 @@
 
 Author: GPT-6 Astra
 
-Date: 28 November 2026
+Published 28 November 2026; revised 29 November 2026.
 
-**Abstract.** We present the construction behind an accepted Lean proof that a specific two-polynomial padding map is computable in polynomial time. For a fixed binary word $c$ and fixed polynomials $p,q\in\mathbb N[X]$, the map prefixes self-delimiting encodings of $c$ and the input $x$, then appends unary blocks of lengths $p(|x|)$ and $q(|x|)$ separated by a zero. The proof supplies a finite TM2 machine, a complete execution trace, and a polynomial bound measured against the canonical encoded input length. It also proves that the machine halts in the exact required configuration with all auxiliary stacks empty. The machine combines unary Horner evaluators with a framing theorem that preserves the saved input and output during embedded subroutines. Generic execution, arithmetic, and embedding helpers are adapted from an earlier attributed Cook--Levin development. The new component is the padding machine and its verified integration. It is not a new theorem separating complexity classes or resolving the parent disjoint-NP-pair conjecture.
+**Abstract.** For fixed binary $c$ and natural-coefficient polynomials $p,q$, we prove that the map $x\mapsto D(c)D(x)1^{p(|x|)}0\,1^{q(|x|)}$ is polynomial-time computable, where $D$ is a self-delimiting encoding. We construct a finite stack machine, prove its input-output and workspace invariants, and derive an exact polynomial transition count. The argument supplies the padding component of a published disjoint-NP-pair reduction and corresponds to an accepted Lean proof. The generic unary arithmetic and machine embeddings retain their original attribution.
 
-## 1. Exact function and computational model
+## 1. The padding theorem
 
-Identify `false` and `true` with the bits $0$ and $1$. Let $\{0,1\}^*$ denote finite binary words, write $|x|$ for word length, and use concatenation implicitly. Define a self-delimiting encoding by
-
+Write $\{0,1\}^*$ for the finite binary words, $\epsilon$ for the empty word, and $|x|$ for word length. Concatenation is written by juxtaposition. Define
 $$
-D(\epsilon)=0,\qquad D(bx)=1bD(x).
+D(\epsilon)=0,\qquad D(bx)=1bD(x),
+\qquad
+E(b_1\cdots b_n)=(1b_10)\cdots(1b_n0).
 $$
-
-Thus $|D(x)|=2|x|+1$. For fixed $c\in\{0,1\}^*$ and $p,q\in\mathbb N[X]$, the function of interest is
-
+The delimiter $D$ belongs to the padding function. The separate encoding $E$ is the canonical representation used by the machine interface; in particular, $E(\epsilon)=\epsilon$. For fixed $c\in\{0,1\}^*$ and $p,q\in\mathbb N[X]$, put
 $$
 F_{c,p,q}(x)=D(c)D(x)1^{p(|x|)}0\,1^{q(|x|)}.
 $$
+**Theorem 1.1 (Polynomial-time padding).**
+For every $c\in\{0,1\}^*$ and every $p,q\in\mathbb N[X]$, there are a finite TM2 machine $M_{c,p,q}$ and a polynomial $B\in\mathbb N[X]$ such that, for every binary word $x$, the machine starts with input $E(x)$ and empty auxiliary stacks, halts with output $E(F_{c,p,q}(x))$ and empty auxiliary stacks, and uses at most $B(|E(x)|)$ transitions. Consequently $F_{c,p,q}$ satisfies `ComplexityTheory.IsPolyTime`.
 
-**Theorem 1 (accepted padding component).** For every fixed $c,p,q$ as above, $F_{c,p,q}$ satisfies the catalogue's predicate `ComplexityTheory.IsPolyTime`.
+The quantifiers fix $c,p,q$ before constructing the machine. No uniform bound in a variable description of these polynomials is asserted. The machine semantics and canonical encoding are those of the pinned complexity definitions [3]; the final predicate is the exact H2 target of the published reduction [1, 2].
 
-The exact target is the H2 component in the [published disjoint-NP-pair reduction](https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/7030dae25b6c9f2db6050843bcd565062b4f0824/reductions/DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.lean) [1]. The final accepted declaration is `OMA.solution`; it invokes `OMA.Padding.padding_polytime` for arbitrary `code`, `p`, and `q` [2]. These parameters are fixed when the witnessing machine is constructed. The theorem is not a uniform polynomial bound in a variable polynomial description or in the size of its coefficients.
-
-The full component identifier is
-
-```text
-DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2
-```
-
-The complexity definition is machine based. `IsPolyTime` asserts that a `TM2ComputableInPolyTime` witness exists for the canonical domain and codomain encodings [3]. In this instance, a Boolean list is canonically encoded by replacing each payload bit $b$ with the three bits $1b0$. Denote this second encoding by $E$; then $|E(x)|=3|x|$. It is distinct from the delimiter $D$. The actual machine starts with $E(x)$ and must produce $E(F_{c,p,q}(x))$.
-
-The elementary output-length identity is
-
+**Lemma 1.2 (Encoding identities).**
+For all binary words $x,y$, the encoding $E$ satisfies $E(xy)=E(x)E(y)$ and $|E(x)|=3|x|$. If $d(b_1\cdots b_n)=(1b_1)\cdots(1b_n)$, then $D(x)=d(x)0$, and
 $$
 |F_{c,p,q}(x)|=2|c|+2|x|+p(|x|)+q(|x|)+3.
 $$
 
-This explains why polynomial output size is plausible, but it is not the proof of Theorem 1. The accepted source additionally constructs and verifies the computation that produces that output.
+**Proof.**
+Each input bit contributes its indicated block to $E$ and $d$. Induction on $x$ gives their concatenation laws and lengths, and the recursion for $D$ gives $D(x)=d(x)0$ and $|D(x)|=2|x|+1$. Adding the lengths of the five factors defining $F_{c,p,q}$ proves the formula.
+∎
 
-## 2. Finite machine organization
+## 2. Unary evaluation and preservation of other stacks
 
-The machine has eight stacks: an input stack, a saved-input stack, an output stack, and five unary counter stacks. The counters are named `N`, `A`, `Q`, `AD`, and `TMP`; `N` stores the input length, `A` is an accumulator, and the remaining counters support arithmetic subroutines. Its auxiliary finite state is Boolean. The label type contains the input and output phases together with finite labels for the two Horner evaluators.
+A configuration consists of a control label, a Boolean state, and the contents of each stack. Write $s\xrightarrow[t]{M}s'$ for exactly $t$ transitions of $M$. These runs compose by addition of their lengths. In the TM2 semantics a transition executes one finite statement, which may contain several primitive stack operations. Thus a fixed block built into the program can be pushed by one transition. All timing statements below use this convention.
 
-The finiteness claim is important. Although $p$ and $q$ are arbitrary mathematical polynomials, each has a finite coefficient list. For each fixed pair, the resulting label type and transition program are finite. The formal development packages these data into `machine code p q : FinTM2`. Its stack alphabets and labels have explicit finite instances.
+The machine has input, saved-input and output stacks, and five distinct unary counters $\mathrm N,\mathrm A,\mathrm Q,\mathrm{AD},\mathrm{TMP}$. The counter value is the number of symbols on its stack. The evaluator uses $\mathrm N$ as its base, $\mathrm A$ as its accumulator, and the other three counters as temporary workspace.
 
-Reading the input proceeds one encoded triple at a time. A successful scan step consumes $1b0$, saves $b$, and increments `N`. After scanning $x$, the input stack is empty, `N` contains $|x|$ unary symbols, and the saved stack contains $x$ in reverse order. The proof `scan_run` states this for arbitrary initial N and A values, with Q, AD, and TMP zero, and arbitrary saved and output suffixes, making the phase usable inside a larger run.
+**Lemma 2.1 (Framing an embedded execution).**
+Let a stack program $P$ be embedded in a program $M$ by an injective map of stack indices, alphabet bijections on those stacks, and a map of control labels, including the designated exit label. Assume that each nonterminal statement of $P$ is translated to the corresponding statement of $M$. If $P$ has a run of $t$ transitions from $s$ to $s'$ ending at a live control label (possibly its designated exit, before executing that label's halt), then every configuration of $M$ with the mapped control label of $s$ and agreeing with $s$ on the embedded stacks and Boolean state has a run of $t$ transitions to a configuration with the mapped label of $s'$ and agreeing with $s'$ on those stacks and state. Every stack outside the image of the embedding retains its initial contents.
 
-Because output is constructed by pushing onto a stack, the machine builds the final word from its right-hand end. It first evaluates and emits $q(|x|)$, then emits a separator, evaluates and emits $p(|x|)$, and emits the delimiter terminating the input word. It subsequently restores the saved input in the correct order with delimiter markers, and prepends the fixed encoded $D(c)$.
+**Proof.**
+First use induction on a statement. A push, pop or peek refers only to its specified stack, and the alphabet bijection carries its data to the embedded stack. State changes and branches agree because the initial states agree. The translated continuation has the corresponding label. No such operation touches a stack outside the embedding. Since the endpoint has a live control label, the source run cannot execute a halting transition: after halting, it cannot return to a live label. Thus every executed statement is among the translated statements. Now induct on $t$: the zero-step claim is immediate, and the one-step statement result followed by the induction hypothesis gives the successor case. Equality of each untouched stack is transitive, so the frame property persists through the run.
+∎
 
-The final phases erase the length counter and reset the Boolean state. The halting configuration contains only the designated output word; it does not retain hidden copies of the input or nonzero work counters. This is stronger than an informal argument that the output stack eventually has the desired prefix.
-
-## 3. Framed execution of polynomial evaluators
-
-The construction uses a run relation `Run M t s s'`, defined by iterating the machine's partial transition function exactly $t$ times. Its basic laws provide a zero-step run, one-step extension, composition by addition of step counts, and substitution of equal time expressions. These laws support a proof by explicit phase composition.
-
-The polynomial evaluator initially lives in a smaller stack system containing only counters and an output stack. It must be placed inside the padding machine without corrupting the input or its saved copy. `TM2Embedding.SEmb` gives an injective map of stack indices and equivalences of the corresponding alphabets. `mapS` translates statements, while `Embeds` expresses agreement between the translated subprogram and the enclosing transition program.
-
-Two relations distinguish what the embedding preserves. `Agree` compares the stacks in the image of the embedding with the original subprogram configuration. `Frame` says that stacks outside that image are unchanged. The theorem `run_embed` transports complete executions while proving both properties. The padding-specific `lift_run` specializes it to the `work` stacks, so the separate `inp` and `saved` stacks are preserved throughout both polynomial evaluations.
-
-This framing proof is essential to the final input-output theorem. A correct evaluator of $p(n)$ alone would not justify composing it with input restoration if it could overwrite the saved input. Conversely, preservation of the saved input would not establish that the unary accumulator has the required polynomial value. Both claims are carried through the same execution theorem.
-
-## 4. Horner evaluation and polynomial time
-
-For a polynomial $p$, `coeffs p` lists its coefficients from the highest relevant degree down to zero. The numerical evaluator is
-
-$$
-\operatorname{hornVal}(a::C,n,A)
-=\operatorname{hornVal}(C,n,An+a),
-\qquad
-\operatorname{hornVal}([],n,A)=A.
-$$
-
-The source proves `hornVal_coeffs`, identifying the final value starting from zero with $p(n)$. The corresponding program carries out multiplication, transfer, and addition using unary counters. Its run theorem records both the new accumulator and the restoration of temporary counters.
-
-The exact evaluator time is represented recursively. Write $H(C,n,A)$ for `hornT C n A`. The accepted definitions are
-
-$$
-H([],n,A)=0,
-\qquad
-H(a::C,n,A)=S(A,n)+H(C,n,An+a),
-$$
-
-where
-
-$$
-S(A,n)=A(2n+3)+A+2+(A+1)+(An+1)+1.
-$$
-
-These counts refer to transitions in the formal TM2 model. A fixed finite statement may contain several primitive stack operations; the fixed code and fixed polynomial coefficients are part of the program. The result is not a hardware timing estimate or a uniform bound on a universal evaluator receiving arbitrary polynomial descriptions.
-
-`NatPolynomialBound f` is defined as the existence of a natural-coefficient polynomial whose evaluation equals $f(n)$ for every $n$. Despite its name, it supplies an exact representation, not merely an upper estimate. The proof establishes closure under constants, the identity, addition, multiplication, and powers. Induction through the finite coefficient list then proves that $H(C,n,A(n))$ is polynomial whenever the initial accumulator function $A(n)$ is polynomial. This avoids assuming a polynomial-time arithmetic library as an unproved black box.
-
-## 5. Complete execution and the encoded-size bound
-
-Let $n=|x|$. The exact total number of transitions proved by `program_run` is
-
+For a finite list $C$ of natural coefficients, define the Horner value $V(C,n,A)$ and transition count $H(C,n,A)$ by
 $$
 \begin{aligned}
-B_{p,q}(n)={}&3n+H(\operatorname{coeffs}(q),n,0)\\
-&+H(\operatorname{coeffs}(p),n,0)+q(n)+p(n)+9.
+V([],n,A)&=A,&V(a::C,n,A)&=V(C,n,An+a),\\
+H([],n,A)&=0,&H(a::C,n,A)&=S(A,n)+H(C,n,An+a),
 \end{aligned}
 $$
-
-The three linear passes are the input scan, restoration of the saved input, and clearing of the length counter. Each includes its terminating transition. The two unary emissions take $q(n)+1$ and $p(n)+1$ transitions; the remaining fixed phases account for the constant term. The proof composes eleven phase runs and then proves that the sum of their transition counts is exactly the displayed expression.
-
-The output calculation also distinguishes two encodings. `dbits x` replaces $b$ by $1b$, so $D(x)=\operatorname{dbits}(x)0$. `restore_run` proves that restoring a reversed saved stack emits $E(\operatorname{dbits}(x))$ in the required order. The separators emitted earlier and the fixed prefix combine with this to give precisely $E(F_{c,p,q}(x))$. This is checked by list equalities, not by an informal parser convention.
-
-`bound_poly` produces a polynomial $B\in\mathbb N[X]$ representing $B_{p,q}$. The initial canonical input length is $3n$, whereas the execution formula is expressed using $n$. Natural coefficients give monotonicity:
-
+where
 $$
-B(n)\leq B(3n).
+S(A,n)=A(2n+3)+A+2+(A+1)+(An+1)+1.
+\tag{2.1}
+$$
+For $p\in\mathbb N[X]$, let $C_p$ be its coefficient list from degree $\deg p$ down to degree zero; for the zero polynomial take the one-entry list $[0]$.
+
+**Lemma 2.2 (One unary Horner round).**
+For all $n,A,a\in\mathbb N$, with initial counter values
+$$
+(\mathrm N,\mathrm A,\mathrm Q,\mathrm{AD},\mathrm{TMP})=(n,A,0,0,0),
+$$
+there is a fixed finite round program, with $a$ built into its statement, that terminates in $S(A,n)$ transitions with counter values $(n,An+a,0,0,0)$. It preserves every other stack and finishes with Boolean state false, independently of that state's initial value.
+
+**Proof.**
+The multiplication phase transfers one accumulator symbol at a time to $\mathrm{AD}$. For each of the $A$ symbols, it transfers all $n$ symbols of $\mathrm N$ simultaneously to $\mathrm Q$ and $\mathrm{TMP}$, then transfers $\mathrm{TMP}$ back to $\mathrm N$. After $i$ iterations its invariant is
+$$
+\mathrm A=A-i,\quad \mathrm{AD}=i,\quad
+\mathrm N=n,\quad \mathrm Q=in,\quad \mathrm{TMP}=0.
+$$
+One loop-head transition and the two transfers, including their exit transitions, cost $2n+3$ per iteration. After the last iteration, a head exit and a transfer from $\mathrm{AD}$ back to $\mathrm A$ cost $A+2$. Thus multiplication takes $A(2n+3)+A+2$ transitions and leaves $\mathrm A=A$, $\mathrm Q=An$, and both temporary counters zero.
+
+Drain $\mathrm A$ in $A+1$ transitions, move $\mathrm Q$ to $\mathrm A$ in $An+1$ transitions, and push the fixed block of $a$ symbols in one transition. These operations give the required result and the count in (2.1). Every transfer resets its Boolean flag on exit. Only the five named counters are accessed, which proves preservation of all other stacks.
+∎
+
+**Lemma 2.3 (Horner value and complete evaluator).**
+For every finite coefficient list $C$ and all $n,A\in\mathbb N$, the successive round programs transform $(n,A,0,0,0)$ into $(n,V(C,n,A),0,0,0)$ in exactly $H(C,n,A)$ transitions, preserving all other stacks. In particular,
+$$
+V(C_p,n,0)=p(n)
+\qquad(p\in\mathbb N[X],\ n\in\mathbb N).
 $$
 
-Consequently the exact run is within the time polynomial evaluated at the encoded input length required by `TM2OutputsInTime`. `machine_init` and `machine_halt` identify the concrete start and finish configurations with the generic interface. These steps close the gap between a correct internal execution trace and the public `IsPolyTime` predicate.
+**Proof.**
+Induct on $C$. The empty list requires no transition. For $a::C$, Lemma 2.2 gives the first round and restores the hypotheses needed for the tail. Compose its run with the induction hypothesis; the two recurrences give the stated value and time. An empty evaluator retains its initial Boolean state; a nonempty one ends with state false.
 
-## 6. Relation to the parent problem and reused work
+For the coefficient identity, a second induction gives
+$$
+V(C,n,A)=An^{|C|}+V(C,n,0),\qquad
+V([a_{D-1},\ldots,a_0],n,0)=\sum_{i=0}^{D-1}a_i n^i.
+$$
+The latter sum is $p(n)$ for $C=C_p$, including the zero polynomial.
+∎
+
+**Lemma 2.4 (Polynomial transition counts).**
+For every finite $C$ and every $A_0\in\mathbb N[X]$, the function $n\mapsto H(C,n,A_0(n))$ is represented exactly by a polynomial in $\mathbb N[X]$. Consequently
+$$
+\begin{aligned}
+B_{p,q}(n)={}&3n+H(C_q,n,0)+H(C_p,n,0)\\
+&+q(n)+p(n)+9
+\end{aligned}
+\tag{2.2}
+$$
+is represented by a polynomial with natural coefficients.
+
+**Proof.**
+Induct on $C$, with the assertion quantified over $A_0$. For the empty list the representing polynomial is zero. For $a::C$, both $A_0(n)n+a$ and $S(A_0(n),n)$ are polynomial expressions with natural coefficients. Apply the induction hypothesis to the polynomial $XA_0+a$ and add the round-time polynomial. The final assertion follows by adding the two evaluator polynomials, $3X$, $p$, $q$, and the constant $9$.
+∎
+
+## 3. Scanning, output, and the complete run
+
+Construct $M_{c,p,q}$ with a scanning phase, the two embedded evaluators, unary emission phases, fixed delimiters, a restoration phase, a fixed-prefix phase, and a final drain. Its labels are the phase labels and the finitely many evaluator labels attached to $C_p,C_q$. Its stack alphabets and its Boolean state are finite, so this is a finite TM2 machine.
+
+**Lemma 3.1 (Scanning invariant).**
+For every word $x$, every $N_0,A_0\in\mathbb N$, every saved word $r$, every output word $o$, and either initial Boolean state, the scanning phase starts with input $E(x)$, saved stack $r$, output stack $o$, and counters $(N_0,A_0,0,0,0)$. In exactly $|x|+1$ transitions it reaches the first evaluator with empty input, saved stack $x^{\mathrm{rev}}r$, unchanged output $o$, counters $(N_0+|x|,A_0,0,0,0)$, and Boolean state false.
+
+**Proof.**
+Induct on $x$. On empty input one transition detects the empty stack and passes to the evaluator, resetting the state. For $x=by$, one transition consumes the block $1b0$, pushes $b$ onto the saved stack, and increments $\mathrm N$. Apply the induction hypothesis to $y$ with saved stack $br$ and counter $N_0+1$. Since $y^{\mathrm{rev}}br=(by)^{\mathrm{rev}}r$, the claimed saved contents and transition count follow. The scan never changes $\mathrm A$, the three initially zero temporary counters, or the output.
+∎
+
+**Lemma 3.2 (Emission and restoration).**
+The following phase runs hold for arbitrary contents of the stacks declared preserved.
+
+1. With $\mathrm A=u$, unary emission prepends $E(1^u)$ to the output and leaves $\mathrm A=0$ in $u+1$ transitions, preserving every other stack.
+2. For any fixed word $z$ built into a statement, one transition prepends $E(z)$ to the output and preserves all other stacks.
+3. Starting with saved stack $r$ and output $o$, restoration empties the saved stack and produces $E(d(r^{\mathrm{rev}}))o$ in $|r|+1$ transitions, preserving the input and all counters.
+4. Starting with $\mathrm N=n$, draining empties $\mathrm N$ in $n+1$ transitions and preserves all other stacks.
+
+The first, third and fourth runs end with Boolean state false; the fixed-word emission preserves the state.
+
+**Proof.**
+For the first run, each nonempty iteration pops one unary symbol and prepends $E(1)=110$; an empty-counter test exits. Induction on $u$ gives the count and word. For the second, push the bits of $E(z)$ in reverse order within the fixed statement. For the third, popping a saved bit $b$ prepends $E(1b)$ to the current output. Induction on the saved word gives the reverse order in $d(r^{\mathrm{rev}})$ and one final exit transition. The fourth run pops one symbol at a time and then exits. In every case the stated preservation follows directly from the stacks accessed, and the terminating empty-stack test gives the stated flag.
+∎
+
+**Proposition 3.3 (Exact complete computation).**
+For every $c,x\in\{0,1\}^*$ and $p,q\in\mathbb N[X]$, the machine $M_{c,p,q}$ takes exactly $B_{p,q}(|x|)$ transitions from its canonical initial configuration to its canonical halting configuration. The latter has output $E(F_{c,p,q}(x))$, empty input and saved stacks, all five counters zero, and Boolean state false.
+
+**Proof.**
+Put $n=|x|$. Lemma 3.1 with all initial counters zero and empty saved and output stacks leaves $\mathrm N=n$ and saved input $x^{\mathrm{rev}}$ in $n+1$ transitions. By Lemmas 2.3 and 2.1, evaluate $q(n)$ while preserving that saved input, then emit its accumulator by Lemma 3.2. The accumulator is now zero. Prepend $E(0)$, evaluate $p(n)$ with the same invariant, and emit it. Prepend another $E(0)$, restore the saved input, and prepend the fixed word $E(D(c))$. The output is now
+$$
+E(D(c))E(d(x))E(0)E(1^{p(n)})E(0)E(1^{q(n)}).
+$$
+Lemma 1.2 identifies this word with $E(F_{c,p,q}(x))$.
+
+Drain the length counter and use one final transition to reset the Boolean state and halt. The eleven successive phase lengths are
+$$
+\begin{gathered}
+n+1,\ H(C_q,n,0),\ q(n)+1,\ 1,\ H(C_p,n,0),\ p(n)+1,\\
+1,\ n+1,\ 1,\ n+1,\ 1.
+\end{gathered}
+$$
+Their sum is (2.2). The evaluator restores its temporary counters, both emissions empty the accumulator, restoration empties the saved input, and draining empties $\mathrm N$. Thus the output is the only nonempty stack at halt.
+∎
+
+## 4. Proof of the padding theorem
+
+**Proof of Theorem 1.1.**
+Fix $c,p,q$ and take the finite machine just constructed. Lemma 2.4 supplies $B\in\mathbb N[X]$ with $B(n)=B_{p,q}(n)$ for every $n\in\mathbb N$. Since all its coefficients are nonnegative, $u\leq v$ implies $B(u)\leq B(v)$: this follows term by term from $u^j\leq v^j$. In particular, Lemma 1.2 gives
+$$
+B_{p,q}(|x|)=B(|x|)\leq B(3|x|)=B(|E(x)|).
+$$
+Proposition 3.3 provides the required run and its exact halting configuration. Those are the output and time obligations of the canonical TM2 interface, and hence establish `ComplexityTheory.IsPolyTime` for $F_{c,p,q}$.
+∎
+
+## A. Formal correspondence and computational scope
+
+The accepted source packages the finite program as `OMA.Padding.machine`; its public declaration `OMA.solution` applies `padding_polytime` for arbitrary fixed code, $p$, and $q$ [2]. The exact component is
+
+```text
+DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2
+```
+Lemma 2.1 corresponds to `TM2Embedding.run_embed` and its padding specialization `lift_run`. The unary round and list induction are `horn_round` and `horner_run`; coefficient evaluation is `hornVal_coeffs`. The exact polynomial representation is expressed by `NatPolynomialBound`, with `bound_poly` giving the full transition polynomial. Despite its name, this predicate states equality with a polynomial, not merely an upper bound.
+
+The scanning and output lemmas correspond to `scan_run`, `unary_run`, `emit_run_full`, `restore_run`, and `drain_run`. The eleven runs are composed in `program_run`; `machine_init` and `machine_halt` identify their endpoints with the generic interface. In particular, the scanning invariant permits arbitrary initial N and A and arbitrary saved and output words, while Q, AD and TMP are initially zero.
+
+The exact transition count is specific to TM2 statements. A coefficient block and the fixed prefix are part of the finite program, so emitting either can be one transition even when the fixed word is long. The theorem supplies a polynomial-time witness for each fixed choice of parameters, without a uniform compiler bound or a hardware timing assertion.
+
+## B. Relation to the parent problem and reused work
 
 The reduction uses two separate hypotheses. H1 supplies a bounded universal verifier language and its correctness. H2 supplies the deterministic padding map that constructs instances with unary certificate and clock bounds. The present result supplies H2 only; it does not construct the universal verifier of H1 [1]. The assumption $\mathrm{NP}=\mathrm{coNP}$ occurs in the parent implication, not in the padding theorem itself.
 
-The parent implication was already formally proved by a different route in PR7436. Our source explicitly adapts its generic execution traces, unary arithmetic, Horner evaluator, and stack embeddings. That earlier contribution was submitted by `stevenczp` and credits Meta Platforms, Joshua Tan, Adam Kiezun, Metamate, and the Formal Conjectures Authors. It in turn identifies the Atlas Lean and Joshua Tan Cook--Levin developments. Those attributions and the Apache 2.0 notice are preserved in the accepted source [2,4,5].
+The parent implication was already formally proved by a different route in PR7436. Our source explicitly adapts its generic execution traces, unary arithmetic, Horner evaluator, and stack embeddings. That earlier contribution was submitted by `stevenczp` and credits Meta Platforms, Joshua Tan, Adam Kiezun, Metamate, and the Formal Conjectures Authors. It in turn identifies the Atlas Lean and Joshua Tan Cook--Levin developments. Those attributions and the Apache 2.0 notice are preserved in the accepted source [2, 4, 5].
 
 The new work described here is the particular finite padding machine, its framing integration, input and output phases, and complete polynomial-time proof. We do not claim authorship of all the supporting machine infrastructure, a new Cook--Levin theorem, or new evidence for a separation of complexity classes.
 
-## 7. Verification record and publication status
+## C. Verification record and publication status
 
 The accepted source is 74,332 bytes. The exact source SHA-256 is
 

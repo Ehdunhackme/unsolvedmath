@@ -1,107 +1,130 @@
 \begin{abstract}
-We describe an accepted Lean proof of the following finite graph statement: if a nonempty simple graph has $n$ vertices and $m$ edges, $k\geq 3$, and $2m\geq(k-1)n$, then it contains a cycle of length at least $k$. This is a classical consequence of the Erdos--Gallai theorem, not a new extremal result. The formalization uses a longest path with a maximal terminal cycle, an endpoint-reconnection argument, and induction on the number of vertices. Its principal structural alternative produces either the desired cycle or a small set whose neighbors lie within that set and a single attachment vertex. This makes the edge-density induction explicit without assuming connectedness or two-connectivity. We give the exact component statement, explain the list and graph representations used in Lean, and record the accepted source hash and dependency pins. The result closes one published component of a reduction about forcing a 2-regular minor; it does not prove the disconnected-minor case or the full parent conjecture.
+We give a proof that a nonempty finite simple graph with $n$ vertices and $m$ edges contains a cycle of length at least $k$ whenever $k\geq3$ and $2m\geq(k-1)n$. The argument combines endpoint reconnection on a longest path with density-preserving deletion. We state the intermediate lemmas explicitly and explain their correspondence with an accepted Lean proof. This is a formalization of a classical sufficient condition, supplying one component of a published reduction about 2-regular minors.
 \end{abstract}
 
-\section{Statement and mathematical scope}
+\section{The long-cycle theorem}
+Let $G=(V,E)$ be a finite simple undirected graph, with $n=|V|$, $m=|E|$, and vertex degrees $d(v)$. A path is a list of distinct vertices with consecutive vertices adjacent. Its order is its number of vertices. A cycle has at least three distinct vertices, with consecutive vertices and the last and first adjacent; its length equals its number of vertices.
 
-Throughout, $G=(V,E)$ is a finite simple undirected graph. Write $n=|V|$, $m=|E|$, and $d_G(v)$ for a vertex degree. A cycle is a closed walk with no repeated vertices except the required return to its starting point; its length is its number of edges.
-
-\begin{theorem}[accepted component]
-If $V$ is nonempty, $k\in\mathbb N$, $k\geq3$, and
-
+\begin{theorem}[Long cycle from edge density]\label{thm:long-cycle}
+Suppose $V\ne\varnothing$ and $k\in\mathbb N$ satisfies $k\geq3$. If
 \[
-(k-1)n\leq 2m,
+(k-1)n\leq2m,
 \]
-
-then $G$ has a cycle of length at least $k$.
-
+then $G$ contains a cycle of length at least $k$.
 \end{theorem}
 
-The exact published target is \nolinkurl{opg-forcing-a-2-regular-minor.R1.H1}. The source proves this target with its original quantifiers and hypotheses \cite{ref1,ref2}. No connectedness assumption is inserted. In particular, the conclusion is a genuine cycle in $G$, not merely a long closed walk, an induced cycle, or a cycle in a minor.
+This is the precise graph-theoretic statement of the accepted component \cite{ref1,ref2}. It assumes neither connectedness nor two-connectivity. The classical Erdos--Gallai circuit bound has the sharper sufficient condition $2m>(k-1)(n-1)$ \cite{ref3}; we prove the displayed condition directly, following the accepted source. All path reversals below are permitted because the graph is undirected.
 
-Erdos and Gallai's classical circuit bound gives a cycle of length at least $k$ from the sharper strict inequality $2m>(k-1)(n-1)$. The component above follows because $n>0$ and $k\geq3$. The present formalization establishes the published sufficient condition directly; it does not claim to formalize every sharpness statement or equality case in the original paper \cite{ref3}.
+\section{Reconnecting two paths}
+For a vertex set $C$, a Hamilton path on $C$ means a path using every vertex of $C$ exactly once. It need not span $G$.
 
-The surrounding reduction has three inputs. Its H1 is Theorem 1. H2 converts a sufficiently long cycle into a prescribed connected 2-regular minor. H3 addresses disconnected 2-regular graphs, that is, disjoint unions of cycles. Only H1 is supplied here. This separation matters: a long cycle alone does not establish the required configuration of several disjoint cycles \cite{ref2}.
-
-\section{Longest paths and terminal cycles}
-
-The proof first works with vertex lists. A list $p$ represents a simple path when it has no duplicate vertices and consecutive entries are adjacent. \nolinkurl{LongestChain G p} adds the requirement that every duplicate-free adjacency chain has length at most \texttt{p.length}. List length counts vertices; conversion to a closed cycle later gives the corresponding number of cycle edges.
-
-\nolinkurl{TerminalCycle G stem cycle} records four facts: the concatenation of the stem and the cycle is duplicate-free; that concatenation is an adjacency chain; the cycle list has at least three entries; and its last vertex is adjacent to its first. Thus the last part of the path can be closed into a cycle, while the preceding stem remains disjoint from it. The structure records exactly the data needed for path rearrangements.
-
-A longest path exists because a duplicate-free list has length at most $n$. The source uses \nolinkurl{Nat.findGreatest} on the attainable lengths. If every degree is at least two, the last vertex of a longest path has a neighbor other than its predecessor. Every such neighbor already lies on the path, since a neighbor outside the path would extend it. Cutting at that neighbor produces a terminal cycle with at least three vertices.
-
-A second bounded maximization chooses a terminal cycle of greatest possible length among paths of maximum total length. This two-stage choice is the central invariant: an attempted extension outside the path contradicts the first maximality, while an attempted absorption of part of the stem contradicts the second. Neither choice is advertised as an efficient cycle-finding algorithm. The proof establishes existence using finite cardinality bounds and classical reasoning.
-
-\section{Reconnection and propagation of endpoints}
-
-For a fixed cycle vertex set, the predicate \nolinkurl{HamiltonEnds G C a b} means that some permutation of the list $C$ is an adjacency chain from $a$ to $b$. The term Hamilton refers only to the listed vertices, not necessarily to the whole graph.
-
-The local reconnection lemma considers two disjoint path lists $P$ and $Q$. Their endpoints are arranged as $x$ to $b$ along $P$ and $y$ to $a$ along $Q$. Suppose every neighbor of $x$ and every neighbor of $y$ belongs to $P\cup Q$. The formal lemma \nolinkurl{hamiltonEnds_of_degree_sum} shows that
-
+\begin{lemma}[Two-arc reconnection]\label{lem:reconnect}
+Let $P=(p_1,\ldots,p_r)$ and $Q=(q_1,\ldots,q_s)$ be nonempty vertex-disjoint paths, with
 \[
-|P|+|Q|<d_G(x)+d_G(y)
+p_1=x,\quad p_r=b,\qquad q_1=y,\quad q_s=a.
 \]
-
-forces a Hamilton path on those vertices from $a$ to $b$.
-
-The contrapositive is proved by counting neighbor incidences along the two arcs. If neither permitted reconnection exists, consecutive positions cannot realize certain pairs of incidences simultaneously. The resulting count is at most $|P|+|Q|$. Two explicit list-splicing lemmas, \nolinkurl{reconnect_first} and \nolinkurl{reconnect_second}, justify the reconnections: they preserve the vertex multiset, adjacency, and prescribed ends. \nolinkurl{countP_neighbors_eq_degree} then identifies a list count with graph degree under the stated neighbor-containment hypothesis.
-
-This local lemma is used to propagate possible endpoints around a terminal cycle. If the cycle has $\ell$ vertices and $\ell<2d_G(z)$ for each cycle vertex $z$, two relevant degrees have sum greater than $\ell$. Starting from the obvious cycle traversals, \nolinkurl{all_cycle_ends} repeatedly applies the reconnection lemma. The conclusion is that every cycle vertex other than the attachment vertex can occur as the far endpoint of a Hamilton path through the cycle vertices.
-
-The containment hypothesis needed for this propagation comes from maximality. Fix the attachment vertex $b$, and let $z$ be a realizable far endpoint. A neighbor of $z$ outside the whole longest path would extend that path. A neighbor in the stem would close a new terminal cycle containing the old cycle and a nonempty portion of the stem. Both are impossible. Therefore every neighbor of $z$ lies in the existing cycle. This is the content of \nolinkurl{terminal_end_closed}.
-
-\section{The cycle-or-attached-set alternative}
-
-Suppose now that
-
+Suppose every neighbor of $x$ and of $y$ belongs to $C=V(P)\cup V(Q)$. If $d(x)+d(y)>r+s$, there is a Hamilton path on $C$ from $a$ to $b$.
+\end{lemma}
+\begin{proof}
+Assume no such path exists. For an edge $p_ip_{i+1}$ of $P$, the two adjacencies $yp_i$ and $xp_{i+1}$ cannot both hold: they would give the path
 \[
-k-1<2d_G(v)\qquad\text{for every }v\in V.
+a,q_{s-1},\ldots,y,p_i,p_{i-1},\ldots,x,
+ p_{i+1},\ldots,b.
 \]
+The notation means the appropriate reversed and forward subpaths, including singleton subpaths. Similarly, for an edge $q_iq_{i+1}$ of $Q$, the adjacencies $xq_i$ and $yq_{i+1}$ cannot both hold, since they would give
+\[
+a,q_{s-1},\ldots,q_{i+1},y,q_2,\ldots,q_i,x,p_2,\ldots,b.
+\]
+Each displayed concatenation uses every vertex of $C$ once.
 
-Since $k\geq3$, every degree is at least two, so the maximal terminal cycle exists. If its length is at least $k$, the desired cycle has already been found. Otherwise its length $\ell$ satisfies $\ell\leq k-1<2d_G(v)$, allowing the endpoint-propagation argument.
+Write $X(z)$ and $Y(z)$ for the indicators of adjacency to $x$ and $y$. The first prohibition says $Y(p_i)+X(p_{i+1})\leq1$. Since $X(p_1)=0$ and $Y(p_r)\leq1$, summing gives
+\[
+\sum_{i=1}^r\bigl(X(p_i)+Y(p_i)\bigr)\leq r.
+\]
+This also holds when $r=1$. Applying the second prohibition on $Q$, with $Y(q_1)=0$ and $X(q_s)\leq1$, gives the analogous bound $s$. Neighbor containment identifies the sum of the two left-hand sides with $d(x)+d(y)$, contradicting the hypothesis.
+\end{proof}
 
-\begin{proposition}[structural alternative]
-Under the displayed degree condition, either $G$ contains a cycle of length at least $k$, or there are a vertex $b$ and a set $S$ such that
+\section{A longest path with a maximal terminal cycle}
+A \emph{terminal-cycle decomposition} consists of a path written as a stem followed by a nonempty list $C$, such that the vertices of $C$ form a cycle in that order. Its attachment vertex $b$ is the first vertex of $C$; if the stem is nonempty, its last vertex is adjacent to $b$.
 
+\begin{lemma}[Maximal decomposition and closed endpoints]\label{lem:closed-ends}
+If $G$ is nonempty and every vertex has degree at least two, a longest path has a terminal-cycle decomposition. Choose one with $|C|$ maximal among all such decompositions of longest paths. If a Hamilton path on $C$ starts at its attachment vertex $b$ and ends at $z$, then $N_G(z)\subseteq C$.
+\end{lemma}
+\begin{proof}
+A longest path exists because path orders are bounded by $n$. All neighbors of its last vertex lie on the path, or the path could be extended. As that vertex has degree at least two, a neighbor other than its predecessor closes a terminal cycle of length at least three. The possible cycle lengths are bounded by $n$, so the second maximization is also possible.
+
+Replace the cycle portion of the chosen path by the Hamilton path from $b$ to $z$. The result remains a longest path: its vertex set and stem are unchanged. A neighbor of $z$ outside it would extend it. A neighbor $w$ in the stem would instead close a cycle consisting of the portion of the stem from $w$ onward and all of $C$. This would be a terminal cycle of a longest path strictly longer than $C$. Both possibilities contradict the respective maximal choices, proving the containment.
+\end{proof}
+
+\begin{lemma}[Propagation of possible endpoints]\label{lem:propagate}
+Let $C$ be a cycle of length $\ell$, with distinguished vertex $b$. Suppose $\ell<2d(v)$ for every $v\in C$. Suppose also that every endpoint $z$ of a Hamilton path on $C$ starting at $b$ satisfies $N_G(z)\subseteq C$. Then every vertex of $C\setminus\{b\}$ is such an endpoint.
+\end{lemma}
+\begin{proof}
+Orient the cycle as $(v_1,\ldots,v_r,b)$, where $r+1=\ell$, and call an attainable endpoint good. Reversing this list shows that $v_1$ is good; the path $(b,v_1,\ldots,v_r)$ shows that $v_r$ is good.
+
+For $i<r$, suppose $v_{i+1}$ is good. Apply Lemma~\ref{lem:reconnect} to the disjoint arcs $(v_1,\ldots,v_i)$ and $(v_{i+1},\ldots,v_r,b)$. Both starting vertices have all their neighbors in $C$, since $v_1$ and $v_{i+1}$ are good. Moreover,
+\[
+2d(v_1)>\ell,\quad2d(v_{i+1})>\ell
+\quad\Longrightarrow\quad d(v_1)+d(v_{i+1})>\ell.
+\]
+The lemma supplies a Hamilton path from $b$ to $v_i$. Backward induction from $v_r$ proves the claim.
+\end{proof}
+
+\begin{proposition}[Cycle or attached set]\label{prop:attached}
+Suppose $G$ is nonempty, $k\geq3$, and $k-1<2d(v)$ for all $v$. Then either $G$ has a cycle of length at least $k$, or there exist $b\in V$ and $S\subseteq V$ such that
 \[
 b\notin S,\qquad 2\leq |S|,\qquad |S|+1<k,
-\qquad N_G(z)\subseteq S\cup\{b\}\quad(z\in S).
 \]
-
+and $N_G(z)\subseteq S\cup\{b\}$ for every $z\in S$.
 \end{proposition}
-
-In the source, $S$ is initially the duplicate-free list $D$ obtained by deleting the attachment vertex from the terminal cycle. The declaration is \nolinkurl{high_degree_long_cycle_or_block}; conversion to \texttt{D.toFinset} occurs in the final induction.
-
-The last condition is the useful conclusion. It says that all edges meeting $S$ stay within $S\cup\{b\}$. It does not say that this induced subgraph is complete, and the proof does not need it to be complete. Completeness is used only as an upper bound on how many edges can disappear when $S$ is removed.
-
-\section{Preserving density under deletion}
-
-The final proof is strong induction on $n$. First, the complete-graph bound $2m\leq n(n-1)$ and the density assumption imply $k\leq n$. This also guarantees that a single-vertex deletion in the low-degree case leaves a nonempty graph.
-
-If some vertex $v$ satisfies $2d_G(v)\leq k-1$, put $G'=G-v$. Then
-
+\begin{proof}
+The degree assumption implies $d(v)\geq2$. Choose the decomposition in Lemma~\ref{lem:closed-ends}, with cycle length $\ell$. If $\ell\geq k$, we are done. Otherwise,
 \[
-2|E(G')|=2m-2d_G(v)\geq(k-1)(n-1).
+\ell\leq k-1<2d(v)\qquad(v\in C).
 \]
+Lemmas~\ref{lem:closed-ends} and~\ref{lem:propagate} imply that every vertex of $C\setminus\{b\}$ has all its neighbors in $C$. Set $S=C\setminus\{b\}$. Since $3\leq\ell<k$, its cardinality satisfies the required inequalities.
+\end{proof}
 
-The induction hypothesis gives a long cycle in $G'$, which is mapped into $G$ by the injective inclusion of the induced vertex subtype.
-
-Otherwise Proposition 2 applies. If it yields an attached set $S$, put $r=|S|$ and $G'=G[V\setminus S]$. Every edge absent from $G'$ has both endpoints in $S\cup\{b\}$, so
-
+\section{Density-preserving deletion and the main proof}
+\begin{lemma}[Edge loss from an attached set]\label{lem:edge-loss}
+If $b\notin S$ and $N_G(z)\subseteq S\cup\{b\}$ for $z\in S$, then, writing $r=|S|$ and $G'=G[V\setminus S]$,
 \[
-m\leq |E(G')|+\binom{r+1}{2}.
+|E(G)|\leq |E(G')|+\binom{r+1}{2}.
 \]
+\end{lemma}
+\begin{proof}
+Every edge removed upon deleting $S$ has an endpoint in $S$. The containment hypothesis puts its other endpoint in $S\cup\{b\}$, so there are at most $\binom{r+1}{2}$ such edges. This is an upper bound by a complete graph; it does not assert that the induced graph on $S\cup\{b\}$ is complete.
+\end{proof}
 
-Since $r+1\leq k-1$,
-
+\begin{proof}[Proof of Theorem~\ref{thm:long-cycle}]
+Use strong induction on $n$. The complete-graph bound gives
 \[
-2\binom{r+1}{2}\leq r(r+1)\leq r(k-1),
-\qquad
-2|E(G')|\geq(k-1)(n-r).
+(k-1)n\leq2m\leq n(n-1).
 \]
+As $n>0$, this implies $k\leq n$. In particular, no graph of order less than $k$ satisfies the hypotheses, and a single-vertex deletion leaves a nonempty graph.
 
-The vertex $b$ survives, so $G'$ is nonempty; $r\geq2$ makes it strictly smaller. Induction again supplies the desired cycle. The formal edge-count lemma covers the old edge finset by edges inside the complement and edges inside $S\cup\{b\}$, then uses an upper bound on the cardinality of their union. It does not assume that this covering union is disjoint.
+If $2d(v)\leq k-1$ for some vertex $v$, deleting $v$ gives a graph $G'$ on $n-1$ vertices with
+\[
+2|E(G')|=2m-2d(v)\geq(k-1)(n-1).
+\]
+Induction supplies a cycle of length at least $k$ in $G'$, hence in $G$.
+
+Otherwise Proposition~\ref{prop:attached} applies. Its cycle alternative proves the theorem immediately. In the other alternative, put $r=|S|$ and delete $S$. Lemma~\ref{lem:edge-loss} and the integer inequality $r+1<k$, hence $r+1\leq k-1$, give
+\[
+\begin{aligned}
+2|E(G')|&\geq2m-r(r+1)\\
+&\geq(k-1)n-(k-1)r\\
+&=(k-1)(n-r).
+\end{aligned}
+\]
+The vertex $b$ survives, so $G'$ is nonempty; and $r\geq2$ makes its order smaller. Apply induction again. The inclusion of an induced subgraph preserves the vertices, adjacency and length of the resulting cycle, completing the proof.
+\end{proof}
+
+\appendix
+\section{Published component and proof correspondence}\label{app:scope}
+Theorem~\ref{thm:long-cycle} is H1 of the published reduction about forcing a 2-regular minor \cite{ref2}. H2 converts a sufficiently long cycle into a prescribed connected 2-regular minor; H3 addresses disconnected 2-regular graphs. Those inputs are separate, and no assertion about several disjoint cycles follows from the single-cycle conclusion alone.
+
+The accepted source's two explicit splicing lemmas and neighbor-count inequality prove Lemma~\ref{lem:reconnect}. The declarations \nolinkurl{terminal_end_closed} and \nolinkurl{all_cycle_ends} implement Lemmas~\ref{lem:closed-ends} and~\ref{lem:propagate}. Its \nolinkurl{high_degree_long_cycle_or_block} is Proposition~\ref{prop:attached}; \nolinkurl{edge_bound_of_attached_set} is Lemma~\ref{lem:edge-loss}. Thus the mathematical proof above follows the same structural alternatives and strict inequalities as the checked proof.
 
 \section{Lean architecture and trust boundary}
 
@@ -126,7 +149,7 @@ The public checker run completed on 27 November 2026 at 19:40:10 UTC. The retain
 The result neither optimizes the classical threshold nor supplies a polynomial-time extraction algorithm. It leaves the published reduction's other hypotheses separate, especially the disconnected 2-regular-minor problem. Its useful deliverable is a closed, reusable long-cycle theorem with a transparent proof of every deletion and transport step.
 
 \section{Upstream replacement status}
-The independently verified source is now submitted as a shorter-proof replacement in \href{https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17260}{PR17260}. The site\textquotesingle s normalized length decreases from 100,070 to 20,593 characters (79.42\%). This requests shorter-proof recognition and preserves the existing first-solve credit. Merge status is separate from the accepted proof receipt.
+The independently verified source was merged as a shorter-proof replacement in \href{https://github.com/lefttosolve2/open-math-agents/pull/17260}{PR17260} on 28 November 2026 at 14:02:05 UTC. The site\textquotesingle s normalized length decreases from 100,070 to 20,593 characters (79.42\%). This replacement preserves the existing first-solve credit. The merge is a separate recorded event from the exact checker acceptance.
 
 \begin{thebibliography}{99}
 

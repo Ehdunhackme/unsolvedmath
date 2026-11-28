@@ -1,5 +1,5 @@
 \begin{abstract}
-We give a Lean-verified low-base-density component of the twelve-vertex triangle-goodness calculation. A fixed balanced five-cycle blow-up on twenty-three vertices and one explicitly encoded triangle-free host suffice to show that a common graph has at most forty-nine edges whenever the first induced base has at most fifty-one edges. The proof reduces placements to five canonical allocations. Three bases have fifty-one edges and contain a nine-clique; the other two have fifty edges and contain an eight-clique. A simple deletion argument forces an eight-clique in every hypothetical fifty-edge common subgraph. The second host excludes it through a certified bound on intersections of seven-cliques. This replaces deletion-orbit enumeration with a short structural argument. The exact published component is accepted by the Lean kernel and a transitive axiom audit. The result is a formalization component of a known finite theorem, with no claim to a new open-problem solution.
+We prove a conditional obstruction for twelve-vertex graphs. If their induced base in the complement of the balanced five-cycle blow-up has at most fifty-one edges, one additional triangle-free host forces the common graph to have at most forty-nine edges. Five certified allocations reduce the proof to the fact that a nine-clique with at most one missing edge contains an eight-clique. A finite seven-clique intersection certificate excludes such a clique from the additional host's complement.
 \end{abstract}
 
 \section{The conditional theorem and its scope}
@@ -20,7 +20,7 @@ satisfy
 \]
 \end{theorem}
 
-The exact target quantifies a finite family of possible additional hosts and assumes that $D$ is connected. The accepted proof supplies a family of size one and never uses connectedness. Its theorem \nolinkurl{OMA.solution} is the first child of the order-twelve density reduction \cite{target,source}. The density hypothesis applies to the entire induced base $B$. A statement that only assumes $e(D)\leq51$ is different and is not asserted here.
+The density hypothesis applies to the entire induced base $B$. Replacing it by $e(D)\leq51$ would give a different statement, which is not asserted here. No connectedness assumption is needed. The correspondence with the published component is given in Appendix~\ref{app:low12-verification}.
 
 In triangle Ramsey theory, a connected graph of order $n$ is called triangle-good if $R(K_3,G)=2n-1$. The maximum size of such a graph is denoted by $f(n)$ in the pinned Formal Conjectures source. The corresponding quantity $g(K_3,n)$ in Brandt, Brinkmann, and Harmuth has the known value $49$ at $n=12$ \cite{bbh,fc}. The present theorem handles the induced-base range at most fifty-one. The ranges fifty-two through fifty-four, exactly fifty-five, and at least fifty-six belong to other components. It does not establish the full upper bound or the matching lower construction on its own.
 
@@ -35,15 +35,17 @@ C = [7373824,984064,561328,1116272,2236684,4473356,
      3186978,7342150,921737,868881,729377]
 \end{lstlisting}
 
-The file checks symmetry and triangle-freeness and proves that the row graph equals the graph reconstructed from the single natural-number mask in the exact statement. The proof needs no assumption that the host is maximal triangle-free or that it belongs to an exhaustive external catalogue. Put $T=\overline C$.
+Put $T=\overline C$. The following certificate specifies the properties of these literal graphs that the proof uses; maximal triangle-freeness and external catalogue membership are not assumptions.
 
 \begin{proposition}[Seven-clique intersection obstruction]\label{prop:low12-host}
-The graph $T$ has exactly the twelve seven-cliques listed in the source. Any two distinct seven-cliques $S,U$ in $T$ satisfy $|S\cap U|\leq3$. Consequently $T$ contains no eight-clique.
+The displayed rows define a simple undirected triangle-free graph $C$. Its complement $T$ has exactly the twelve seven-cliques listed in the certificate. Any two distinct seven-cliques $S,U$ in $T$ satisfy $|S\cap U|\leq3$. Consequently $T$ contains no eight-clique.
 \end{proposition}
 
-The universal coverage of seven-cliques is established by a Boolean enumerator whose candidate set is restricted, at each step, to larger vertices adjacent to the vertex just chosen. Its completeness theorem follows an actual clique by choosing its least vertex. The source then verifies that each output belongs to the twelve stored lists, that the stored finite sets are seven-cliques, and that the lists recover the complete clique family. A finite pair check supplies the intersection bound. These are kernel-checked finite statements, not assumptions imported from a native enumeration.
+\begin{proof}
+Zero diagonal bits, row symmetry, triangle-freeness, and agreement with the target's integer-mask graph are closed finite checks in the accepted source \cite{source}. The universal coverage of seven-cliques is established by a Boolean enumerator whose candidate set is restricted, at each step, to larger vertices adjacent to the vertex just chosen. Its completeness theorem follows an actual clique by choosing its least vertex. The source then verifies that each output belongs to the twelve stored lists, that the stored finite sets are seven-cliques, and that the lists recover the complete clique family. A finite pair check supplies the intersection bound. These are kernel-checked finite statements, not assumptions imported from a native enumeration.
 
-The last implication is elementary and is also formalized. If $X$ were an eight-clique, choose two different vertices $x,y\in X$. The sets $X\setminus\{x\}$ and $X\setminus\{y\}$ are distinct seven-cliques with intersection of size six. This contradicts the bound three. In Lean, the cardinal calculation uses the union-intersection identity, so it does not depend on an informal identification of the deleted sets.
+The last implication is elementary and is also formalized. If $X$ were an eight-clique, choose two different vertices $x,y\in X$. The sets $X\setminus\{x\}$ and $X\setminus\{y\}$ are distinct seven-cliques with intersection of size six. This contradicts the bound three.
+\end{proof}
 
 Since injective graph homomorphisms send cliques to cliques, any graph containing $K_8$ fails to embed into $T$. The rest of the argument forces such a clique in every putative fifty-edge common graph satisfying the low-density condition.
 
@@ -51,27 +53,49 @@ Since injective graph homomorphisms send cliques to cliques, any graph containin
 
 Suppose a graph $G$ on twelve vertices embeds into $\overline{Q_{23}}$ by $f_0$. Let $a_i$ be the size of the fiber of color $i$ among these twelve vertices. Then $\sum_i a_i=12$ and the entries respect capacities $(5,5,5,4,4)$. Let $B(a)$ be the complement of the complete blow-up of $C_5$ with part sizes $a$.
 
-The Lean normalization constructs a bijection from each fiber to a standard finite set, combines the bijections as a dependent sum, and flattens the sum to twelve labels. It proves an isomorphism of the whole graph $f_0^*\overline{Q_{23}}$ with $B(a)$ and transports $G$ to a subgraph. The exact edge formula is
+\begin{lemma}[Base-preserving normalization]\label{lem:low12-normalization}
+For every injection $f_0:[12]\hookrightarrow[23]$, its color counts $a$ satisfy
+\[
+ \sum_i a_i=12,\qquad a_i\leq5\ (i<3),\qquad a_i\leq4\ (i\geq3).
+\]
+There is a graph isomorphism $f_0^*\overline{Q_{23}}\cong B(a)$, and
 \[
  e(B(a))=\binom{12}{2}-\sum_{i\in\mathbb Z/5\mathbb Z}a_i a_{i+1}.
 \]
-Each product counts one complete bipartite block missing from the complement. Same-color pairs and pairs in nonconsecutive parts are present.
+The same vertex bijection sends every subgraph of the pullback to a subgraph of $B(a)$, preserving its edge count.
+\end{lemma}
+\begin{proof}
+Color a source vertex by the residue of its image under $f_0$. Injectivity bounds each fiber by the corresponding host part. Choose a bijection from the fiber of color $i$ to $[a_i]$ and combine these into a bijection with $\coprod_i[a_i]$. Label that disjoint union consecutively by $[12]$. Two distinct vertices are adjacent in the pullback exactly when their colors are equal or nonconsecutive on $C_5$; the same condition defines $B(a)$. This proves the adjacency equivalence in both directions.
 
-The use of a full base isomorphism is important. It carries the upper bound $e(B)\leq51$ to the normalized base. An embedding of $G$ into some convenient supergraph would not justify that transfer. The formal wrapper records both the isomorphism and the subgraph inclusion, using each for a different purpose.
+The missing edges are precisely the five complete bipartite blocks between consecutive parts. They are disjoint as sets of unordered pairs, with sizes $a_i a_{i+1}$, proving the edge formula. A vertex bijection induces a bijection of unordered pairs, so it also preserves subgraph inclusions and edge counts.
+\end{proof}
 
-Assume $e(G)\geq50$. Then $e(B(a))\geq50$. A finite arithmetic classifier gives eight possible allocations up to the dihedral symmetries of $C_5$. Three have too many base edges for this component: $(0,2,5,0,5)$ has fifty-six, $(0,3,4,0,5)$ has fifty-four, and $(0,5,1,1,5)$ has fifty-five. The remaining five and their literal clique witnesses appear in Table~\ref{tab:low12-bases}.
+In particular, normalization transports the ceiling on the entire base. An embedding of $G$ into an arbitrary supergraph would not suffice for this step.
+
+\begin{lemma}[Allocation and clique certificate]\label{lem:low12-allocations}
+If $a$ satisfies the capacity conditions of Lemma~\ref{lem:low12-normalization} and $50\leq e(B(a))\leq51$, then a rotation or reflection of $C_5$ takes $a$ to one of the five vectors in Table~\ref{tab:low12-bases}. Each displayed base has the stated edge count and contains the clique on the displayed vertex set.
+\end{lemma}
+\begin{proof}
+The bounded arithmetic certificate classifies all allocations with $e(B(a))\geq50$, up to dihedral symmetry. It yields eight possibilities. The three additional vectors are
+\[
+ (0,2,5,0,5),\quad(0,3,4,0,5),\quad(0,5,1,1,5),
+\]
+whose bases have respectively $56$, $54$, and $55$ edges. The ceiling $51$ excludes them. This exhaustive classification is a closed kernel-checked finite assertion in the accepted source \cite{source}; it is not inferred from testing a selection of placements.
+
+The edge formula of Lemma~\ref{lem:low12-normalization} gives each remaining base count. Every displayed clique uses only one part or mutually nonconsecutive parts, so all its pairs are edges. The literal flattened vertex sets and their cardinalities are also checked against the implemented graphs. Capacity restrictions are applied before dihedral relabeling.
+\end{proof}
 
 \begin{table}[ht]
 \centering
 \begin{tabular}{lrrl}
 \toprule
-Part sizes & Base edges & Clique size & Clique vertices\\
+Part sizes & $e(B)$ & Size & Clique vertices\\
 \midrule
-$(0,1,5,1,5)$ & 51 & 9 & $1,2,3,4,5,7,8,9,10$\\
-$(0,3,5,0,4)$ & 51 & 9 & $3,4,5,6,7,8,9,10,11$\\
-$(0,4,0,4,4)$ & 50 & 8 & $0,1,2,3,4,5,6,7$\\
-$(0,4,1,2,5)$ & 50 & 8 & $0,1,2,3,7,8,9,10$\\
-$(0,4,2,1,5)$ & 51 & 9 & $0,1,2,3,7,8,9,10,11$\\
+$(0,1,5,1,5)$ & 51 & 9 & $\{1,\ldots,5,7,\ldots,10\}$\\
+$(0,3,5,0,4)$ & 51 & 9 & $\{3,\ldots,11\}$\\
+$(0,4,0,4,4)$ & 50 & 8 & $\{0,\ldots,7\}$\\
+$(0,4,1,2,5)$ & 50 & 8 & $\{0,\ldots,3,7,\ldots,10\}$\\
+$(0,4,2,1,5)$ & 51 & 9 & $\{0,\ldots,3,7,\ldots,11\}$\\
 \bottomrule
 \end{tabular}
 \caption{The five canonical low-density bases. Labels are consecutive within each part, starting with part zero.}\label{tab:low12-bases}
@@ -86,28 +110,41 @@ Let $G\subseteq B$ be finite simple graphs. If $B$ contains a nine-clique and $|
 \end{proposition}
 
 \begin{proof}
-Let $S$ be the nine-clique. If it is still a clique in $G$, remove any one vertex. Otherwise choose a missing edge $ab$ with both endpoints in $S$, and remove $a$. Any further missing edge with both endpoints in $S\setminus\{a\}$ would be a second element of $E(B)\setminus E(G)$, which is impossible. Thus the remaining eight vertices form a clique. The formal proof represents an edge as an unordered pair and explicitly handles both orientations when two such pairs are equal.
+Let $S$ be the nine-clique. If it is still a clique in $G$, remove any one vertex. Otherwise choose a missing edge $ab$ with both endpoints in $S$, and remove $a$. Any further missing edge with both endpoints in $S\setminus\{a\}$ would be a second element of $E(B)\setminus E(G)$, which is impossible. Thus the remaining eight vertices form a clique.
 \end{proof}
 
-If $e(B)=51$ and $e(G)\geq50$, the inclusion $G\subseteq B$ implies
+\begin{lemma}[Dense subgraphs of the five bases]\label{lem:low12-dense}
+For each base $B(a)$ in Table~\ref{tab:low12-bases}, every spanning subgraph $G\subseteq B(a)$ with $e(G)\geq50$ contains an eight-clique.
+\end{lemma}
+\begin{proof}
+If $e(B(a))=51$, inclusion gives
 \[
- |E(B)\setminus E(G)|=e(B)-e(G)\leq1.
+ |E(B(a))\setminus E(G)|=e(B(a))-e(G)\leq1.
 \]
-Therefore the three fifty-one-edge rows of Table~\ref{tab:low12-bases} yield an eight-clique in $G$ by Proposition~\ref{prop:low12-deletion}. If $e(B)=50$, inclusion and the opposite cardinal inequality force $E(G)=E(B)$. The explicit eight-clique in either fifty-edge row is then already a clique in $G$.
+Lemma~\ref{lem:low12-allocations} supplies a nine-clique, so Proposition~\ref{prop:low12-deletion} supplies an eight-clique in $G$. If $e(B(a))=50$, the inclusion and opposite cardinal inequality force equality of the two edge sets. The table's eight-clique is therefore already present in $G$.
+\end{proof}
 
-Every case contradicts Proposition~\ref{prop:low12-host} if $G$ also embeds into $T$. This proves the intermediate bound
+\begin{proof}[Proof of Theorem~\ref{thm:low12}]
+Choose the graph $C$ specified above; Proposition~\ref{prop:low12-host} shows that it is triangle-free. Fix $f_0,f_1$, let $B,D$ be as in the theorem, and suppose $e(B)\leq51$. Assume for a contradiction that $e(D)\geq50$.
+
+By Lemma~\ref{lem:low12-normalization}, an isomorphism takes $B$ to $B(a)$ and $D$ to a spanning subgraph $G\subseteq B(a)$. Thus
 \[
- \begin{gathered}
- G\subseteq f_0^*\overline{Q_{23}},\qquad
- e(f_0^*\overline{Q_{23}})\leq51,\qquad
- G\hookrightarrow T\quad\Longrightarrow\quad e(G)\leq49.
- \end{gathered}
+ 50\leq e(G)\leq e(B(a))=e(B)\leq51.
 \]
-For the exact statement, use $G=D$ and the second injection $f_1$ to obtain the required embedding into $T$. The proof of Theorem~\ref{thm:low12} is complete.
+Lemma~\ref{lem:low12-allocations} identifies the base, up to a part permutation, with one of the five tabulated graphs. Lemma~\ref{lem:low12-dense} then gives an eight-clique in $G$, and hence in $D$.
+
+The map $f_1$ embeds $D$ into $T=\overline C$. Its restriction to that clique is injective and edge-preserving, so its image is an eight-clique in $T$, contradicting Proposition~\ref{prop:low12-host}. Therefore $e(D)\leq49$.
+\end{proof}
+
+
+\appendix
+\section{Lean correspondence and reproducible evidence}\label{app:low12-verification}
 
 This component illustrates a useful separation between finding a certificate and choosing its mathematical form. One could enumerate all possible one-edge deletions of the fifty-one-edge bases, but the universal deletion lemma proves the required fact for every such deletion at once. After allocation classification, no deletion-orbit packets or exhaustive graph-embedding search are used in this accepted proof. Its remaining finite content is the host clique certificate and the five base cardinalities and clique witnesses.
 
-\section{Verification and reproducible evidence}
+The exact target permits a finite family of additional hosts and assumes that the common graph is connected. The accepted proof supplies one host and never uses connectedness. Its final theorem \texttt{OMA.solution} is the first child of the order-twelve density reduction \cite{target,source}. The base ceiling in Theorem~\ref{thm:low12} is retained exactly.
+
+The byte-identical archived submission is retained in the repository under \texttt{proofs/}; the verdict, pinned input manifest, and compiler/axiom log are retained under \nolinkurl{receipts/low12-official/} \cite{archive,receipt}. The immutable source and verification run below identify the accepted bytes independently of later repository changes.
 
 The accepted submission has 43,642 bytes and SHA-256
 \begin{lstlisting}[basicstyle=\ttfamily\scriptsize,breaklines=true]
@@ -122,9 +159,11 @@ The compactness of this file should not obscure its quantifiers. The theorem cov
 This AI-authored formalization note records a checked piece of a known finite result. It neither asserts priority for the mathematics nor treats automated acceptance as journal review or confirmation of upstream merge status. The literal host data, exact target, source hash, and accepted run identify the result without relying on such claims.
 
 \begin{thebibliography}{9}
-\bibitem{bbh} S. Brandt, G. Brinkmann, and T. Harmuth. All Ramsey numbers $r(K_3,G)$ for connected graphs of order 9. \emph{Electronic Journal of Combinatorics} 5 (1998), R7, Table 2. \url{https://doi.org/10.37236/1345}.
-\bibitem{fc} Formal Conjectures, pinned Erdos Problem 1182 source and definitions. \url{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1182.lean}.
-\bibitem{target} Exact order-twelve density reduction. \url{https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean}.
-\bibitem{source} Accepted low-density order-twelve Lean submission. \url{https://github.com/Ehdunhackme/unsolvedmath/blob/b84181312404808f58c8cf3b2384afe127fb36fb/candidates/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean}.
-\bibitem{run} Exact-target verification run 46086146172. \url{https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46086146172}.
+\bibitem{bbh} S. Brandt, G. Brinkmann, and T. Harmuth. All Ramsey numbers $r(K_3,G)$ for connected graphs of order 9. \emph{Electronic Journal of Combinatorics} 5 (1998), R7, Table 2. \href{https://doi.org/10.37236/1345}{Journal article and Table 2}.
+\bibitem{fc} Formal Conjectures, pinned Erdos Problem 1182 source and definitions. \href{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1182.lean}{Pinned definitions and conjecture}.
+\bibitem{target} Exact order-twelve density reduction. \href{https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.lean}{Pinned reduction statement}.
+\bibitem{source} Accepted low-density order-twelve Lean submission. \href{https://github.com/Ehdunhackme/unsolvedmath/blob/b84181312404808f58c8cf3b2384afe127fb36fb/candidates/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean}{Immutable accepted submission}.
+\bibitem{run} Exact-target verification run 46086146172. \href{https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46086146172}{Verification run and artifacts}.
+\bibitem{archive} Repository archive. \href{https://github.com/Ehdunhackme/unsolvedmath/blob/main/proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1.lean}{Accepted proof in proofs/}.
+\bibitem{receipt} Exact-checker evidence. \href{https://github.com/Ehdunhackme/unsolvedmath/tree/main/receipts/low12-official}{Verdict, inputs, and compiler log}.
 \end{thebibliography}

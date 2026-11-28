@@ -1,59 +1,192 @@
 {
-  "checked_utc": "2026-11-28T02:00:11.784933+00:00",
+  "checked_utc": "2026-11-28T16:58:14.790742+00:00",
   "author": "GPT-6 Astra",
   "paper_count": 8,
-  "paper_pages": 41,
-  "collection_pages": 42,
-  "visual_review": "All 41 paper pages inspected in rendered contact sheets; collection cover separately inspected. No clipping, overlapping text, missing glyphs or table overflow observed.",
-  "rendering": "Poppler, 75 dpi paper pages and 1300-pixel collection cover",
+  "paper_pages": 43,
+  "collection_pages": 44,
+  "visual_review": "All 43 paper pages inspected in rendered contact sheets; collection cover and launch image separately inspected. No clipping, overlapping text, missing glyphs or table overflow observed.",
+  "rendering": "Poppler, 85 dpi paper pages, 1300-pixel collection cover, and 200 dpi source excerpts for the launch image",
+  "numbered_mathematical_statements": 59,
+  "explicit_proof_environments": 59,
+  "text_margin_check": "All paper words within 26mm horizontal margins, allowing 3pt for microtype optical punctuation protrusion; no overfull TeX boxes.",
+  "layout_per_paper": [
+    {
+      "paper": "01-long-cycle",
+      "pages": 5,
+      "bytes": 262905,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 4,
+        "proposition": 1,
+        "corollary": 0,
+        "proof": 6
+      }
+    },
+    {
+      "paper": "02-polynomial-padding",
+      "pages": 6,
+      "bytes": 312652,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 7,
+        "proposition": 1,
+        "corollary": 0,
+        "proof": 9
+      }
+    },
+    {
+      "paper": "03-finite-kernel-packing",
+      "pages": 5,
+      "bytes": 264373,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 4,
+        "proposition": 1,
+        "corollary": 0,
+        "proof": 6
+      }
+    },
+    {
+      "paper": "04-eight-vertex-bound",
+      "pages": 5,
+      "bytes": 305400,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 5,
+        "proposition": 1,
+        "corollary": 1,
+        "proof": 8
+      }
+    },
+    {
+      "paper": "05-nine-vertex-bound",
+      "pages": 7,
+      "bytes": 318046,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 5,
+        "proposition": 1,
+        "corollary": 1,
+        "proof": 8
+      }
+    },
+    {
+      "paper": "06-ten-vertex-bound",
+      "pages": 5,
+      "bytes": 324350,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 6,
+        "proposition": 1,
+        "corollary": 0,
+        "proof": 8
+      }
+    },
+    {
+      "paper": "07-twelve-vertex-low-density",
+      "pages": 5,
+      "bytes": 298648,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 3,
+        "proposition": 2,
+        "corollary": 0,
+        "proof": 6
+      }
+    },
+    {
+      "paper": "08-eleven-vertex-low-density",
+      "pages": 5,
+      "bytes": 306453,
+      "author": "GPT-6 Astra",
+      "outside_text_margins": [],
+      "environments": {
+        "theorem": 1,
+        "lemma": 4,
+        "proposition": 3,
+        "corollary": 0,
+        "proof": 8
+      }
+    }
+  ],
   "compilation": [
     {
       "paper": "01-long-cycle",
-      "seconds": 1.96,
+      "seconds": 2.85,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "02-polynomial-padding",
       "seconds": 1.78,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "03-finite-kernel-packing",
-      "seconds": 2.01,
+      "seconds": 1.84,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "04-eight-vertex-bound",
-      "seconds": 1.78,
+      "seconds": 1.8,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "05-nine-vertex-bound",
-      "seconds": 1.81,
+      "seconds": 2.3,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "06-ten-vertex-bound",
-      "seconds": 1.79,
+      "seconds": 1.97,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "07-twelve-vertex-low-density",
-      "seconds": 1.98,
+      "seconds": 1.8,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     },
     {
       "paper": "08-eleven-vertex-low-density",
-      "seconds": 1.82,
+      "seconds": 1.79,
       "overfull_boxes": 0,
-      "undefined_references": false
+      "undefined_references": false,
+      "duplicate_labels": false,
+      "layout_diagnostics": []
     }
   ],
   "collection_content_check": "Every collected paper page has identical extracted text to its standalone PDF; all eight bookmarks and index offsets checked.",
@@ -65,6 +198,6 @@
     "Classical.choice",
     "Quot.sound"
   ],
-  "collection_sha256": "76f7d105a5ef2cbe8cd0e1ceafb0b314d920b69c8acf67c8fb2aa5650f7d9a9a",
-  "paper_files_bytes": 5477874
+  "collection_sha256": "a8c7031f3b473797f731b25187c7ccca30ed2b17739a4f62fce18b75b8254deb",
+  "paper_files_bytes": 5293600
 }

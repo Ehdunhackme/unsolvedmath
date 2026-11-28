@@ -1,12 +1,12 @@
 \begin{abstract}
-We present a Lean-verified conditional upper bound for eleven-vertex graphs occurring in complements of triangle-free hosts. Fix the balanced five-cycle blow-up on twenty-one vertices. If the pullback of its complement along a placement of eleven vertices has at most forty-five edges, then intersecting it with a suitably placed complement of one explicit additional triangle-free host leaves at most forty-one edges. The proof preserves the entire normalized base graph, classifies five relevant part allocations, and covers every possible small deletion set by 298 certified representatives. Each representative is excluded by a clique or a two-clique cross-edge obstruction in the same host. The result is a fully checked component of the known finite triangle-goodness calculation, not the complete eleven-vertex extremal theorem or a new solution of an open conjecture.
+We prove a conditional obstruction for eleven-vertex graphs. If the induced base in the complement of the balanced five-cycle blow-up on twenty-one vertices has at most forty-five edges, one additional triangle-free host forces the common graph to have at most forty-one edges. Five allocations and 298 certified deletion representatives suffice. Every representative is excluded by a seven-clique or a pair of six-cliques with too many cross edges. The finite certificates are checked in Lean's kernel.
 \end{abstract}
 
 \section{Definitions and exact quantified result}
 
 Write $[n]=\{0,\ldots,n-1\}$, and let all graphs be finite simple undirected graphs. The complement is denoted by a bar, and $e(G)$ is the number of unordered edges. For an injection $f:[n]\hookrightarrow[m]$ and a graph $H$ on $[m]$, the pullback $f^*H$ has edge $uv$ exactly when $f(u)f(v)$ is an edge of $H$. An embedding in this note preserves edges and is injective; it is not required to preserve nonedges.
 
-Let $Q_{21}$ be the graph on $[21]$ in which $uv$ is an edge if and only if $u\bmod5$ and $v\bmod5$ are adjacent in $C_5$. Its five independent parts have sizes $(5,4,4,4,4)$. This is a triangle-free graph.
+Let $Q_{21}$ be the graph on $[21]$ in which $uv$ is an edge if and only if $u\bmod5$ and $v\bmod5$ are adjacent in $C_5$. Its five independent parts have sizes $(5,4,4,4,4)$. A triangle would project to three distinct pairwise adjacent colors in $C_5$, so $Q_{21}$ is triangle-free.
 
 \begin{theorem}[Low-base-density order-eleven component]\label{thm:low11}
 There exists a triangle-free graph $C$ on $[21]$ such that, for every two injections $f_0,f_1:[11]\hookrightarrow[21]$, if
@@ -20,7 +20,7 @@ then
 \]
 \end{theorem}
 
-The published target permits a finite family of additional triangle-free hosts and requires the edge conclusion only when $D$ is connected. The accepted proof chooses one additional host and proves the bound without using connectedness. Crucially, the hypothesis is a bound on the entire induced base $B$, not merely on $D$ or on an arbitrary graph contained in $B$. The final declaration is \nolinkurl{OMA.solution} for the low-density child of the order-eleven reduction \cite{target,source}.
+The hypothesis bounds the entire induced base $B$, not merely $D$ or an arbitrary graph contained in $B$. No connectedness assumption is needed. The correspondence with the accepted component is given in Appendix~\ref{app:low11-verification}.
 
 For historical context, a connected graph of order $n$ is triangle-good when $R(K_3,G)=2n-1$. The largest possible number of edges is called $f(n)$ in the pinned Formal Conjectures source and $g(K_3,n)$ in Brandt, Brinkmann, and Harmuth. Their Table 2 gives the known value $g(K_3,11)=41$ \cite{bbh,fc}. The present theorem discharges only the base-density-at-most-forty-five portion of an upper-bound argument. The separate density-forty-six and density-at-least-forty-seven cases, and a construction attaining forty-one edges, are outside its statement. No equality $f(11)=41$ is inferred from this component alone.
 
@@ -35,33 +35,40 @@ T = [2097024,2095228,898042,945654,1367790,1777502,
      1767583,1554735,1039987]
 \end{lstlisting}
 
-The Lean file proves symmetry, looplessness, triangle-freeness of $C$, and equality of $C$ with the target's bit-mask encoding. The graph is therefore fully specified independently of the correctness of any external catalogue label. Development terminology refers to a McKay host, but that attribution is not needed for the theorem and is not independently established by this note.
-
-Two properties of $T$ provide all the required obstructions. For $S\subseteq V(T)$, write $N_T(S)$ for its common neighborhood. For disjoint vertex sets $A,B$, let
+Two properties of $T$ provide all the required obstructions. For $S\subseteq V(T)$, write $N_T(S)=\bigcap_{v\in S}N_T(v)$ for its common neighborhood. For disjoint vertex sets $A,B$, let
 \[
  c_T(A,B)=|\{(a,b)\in A\times B:ab\in E(T)\}|.
 \]
 Since the two sides are specified and disjoint, this counts each edge between them once.
 
 \begin{proposition}[Certified properties of the host]\label{prop:low11-host}
-The graph $T$ contains no $K_7$. If $S$ and $U$ are six-vertex cliques in $T$ and $|S\cap U|=3$, then
+The displayed rows define a simple undirected graph $T$, and $C=\overline T$ is triangle-free. The graph $T$ contains no $K_7$. If $S$ and $U$ are six-vertex cliques in $T$ and $|S\cap U|=3$, then
 \[
  c_T(S\setminus U,U\setminus S)\leq5.
 \]
 \end{proposition}
 
-The first assertion follows from a checked statement that every six-clique has empty common neighborhood. A seven-clique would contradict that statement by removing one of its vertices. For the second assertion, the source gives a 97-entry list of masks covering every six-clique. It proves this coverage by a recursive increasing-vertex clique enumeration, then checks the cross-edge inequality for all pairs of listed masks with intersection size three. The proof needs the list to cover all cliques; a separate minimality claim about the list is unnecessary.
+\begin{proof}
+The accepted source verifies row symmetry, zero diagonal entries, and triangle-freeness of $C$ by closed kernel computations \cite{source}. It also checks that every six-clique in $T$ has empty common neighborhood. A seven-clique would contradict the latter statement: deleting one vertex leaves a six-clique for which the deleted vertex is a common neighbor.
 
-The enumerator's completeness proof repeatedly chooses the least vertex of an actual clique. All its remaining vertices are larger and adjacent to the chosen vertex, so they remain in the recursive candidate list. At depth zero the acceptance predicate checks membership in the supplied list. Thus a successful Boolean coverage certificate yields a universal statement about actual cliques, not just a claim that a list produced by an external program looks complete.
+For the cross-edge assertion, the source gives a 97-entry list of masks covering every six-clique. A recursive increasing-vertex clique enumerator proves coverage, and a closed kernel check verifies the inequality for every pair of listed masks with intersection size three \cite{source}. The proof requires coverage of all cliques; minimality of the list is unnecessary.
 
-Both obstructions are monotone under injective edge-preserving maps. A $K_7$ maps to a $K_7$. A pair of six-cliques maps to another such pair, injectivity preserves their intersection size, and distinct cross edges map to distinct cross edges. In particular, a graph containing a pair with intersection three and at least six cross edges cannot embed into $T$.
+For completeness, follow an actual clique by repeatedly choosing its least remaining vertex. All remaining vertices are larger and adjacent to the chosen vertex, so they stay in the recursive candidate list. At the final depth the acceptance predicate checks membership in the supplied list. The soundness theorem for the enumerator therefore turns the closed finite checks into universal statements about cliques of $T$.
+\end{proof}
+
+\begin{lemma}[Transfer of the host obstructions]\label{lem:low11-obstructions}
+A graph containing a seven-clique, or containing six-cliques $S,U$ with $|S\cap U|=3$ and $c_G(S\setminus U,U\setminus S)\geq6$, has no embedding into $T$.
+\end{lemma}
+\begin{proof}
+An injective edge-preserving map sends a seven-clique to a seven-clique. It also sends six-cliques to six-cliques, preserves their intersection size, and maps distinct cross edges to distinct cross edges. Either witness would therefore contradict Proposition~\ref{prop:low11-host}.
+\end{proof}
 
 \section{Normalization must retain the whole base}
 
 Suppose $G$ is a graph on eleven vertices contained in $f_0^*\overline{Q_{21}}$. Color each vertex through $f_0$ and let $a_i$ count the vertices of color $i$. Then $\sum_i a_i=11$, one capacity is five, and the other four capacities are four. Define $B(a)$ to be the complement of the complete $C_5$ blow-up with these part sizes.
 
 \begin{proposition}[Base-preserving normalization]\label{prop:low11-normalization}
-There is a graph isomorphism
+The color counts satisfy $\sum_i a_i=11$, $a_0\leq5$, and $a_i\leq4$ for $i>0$. There is a graph isomorphism
 \[
  f_0^*\overline{Q_{21}}\cong B(a),
  \qquad
@@ -70,9 +77,18 @@ There is a graph isomorphism
 and the same vertex bijection transports $G$ to a subgraph of $B(a)$.
 \end{proposition}
 
-The formal construction first identifies each color fiber with a standard finite set and then flattens their dependent sum to eleven labels. It proves the adjacency equivalence in both directions. This stronger construction is essential: a mere embedding of $G$ into a canonical supergraph would not transfer the hypothesis $e(f_0^*\overline{Q_{21}})\leq45$. The isomorphism transfers that hypothesis exactly.
+\begin{proof}
+Injectivity of $f_0$ bounds the color fibers by the corresponding host parts. Choose a bijection between the fiber of color $i$ and $[a_i]$, combine these bijections into one with $\coprod_i[a_i]$, and label the resulting set consecutively by $[11]$. Distinct vertices are adjacent in the pullback precisely when their colors are equal or nonconsecutive in $C_5$, which is also the adjacency rule for $B(a)$. This proves the graph isomorphism and the subgraph assertion.
 
-Assume towards contradiction that $e(G)\geq42$. The canonical base has at least forty-two edges. The arithmetic classifier finds seven possible allocations up to dihedral symmetry of the five-cycle. Two, $(0,2,4,0,5)$ and $(0,3,3,0,5)$, have respectively forty-seven and forty-six edges, so the low-density hypothesis excludes them. The remaining five are listed in Table~\ref{tab:low11-bases}. The classifier is a finite theorem evaluated in Lean's kernel; it does not enumerate the much larger collection of injections into the host.
+Among the $\binom{11}{2}$ unordered vertex pairs, the missing edges are exactly those between consecutive parts. These five disjoint sets have sizes $a_i a_{i+1}$, giving the formula. In particular, the isomorphism preserves the number of edges in the entire base and transfers its forty-five-edge ceiling exactly.
+\end{proof}
+
+\begin{lemma}[Allocation certificate]\label{lem:low11-allocations}
+Let $a$ satisfy the capacity conditions of Proposition~\ref{prop:low11-normalization}. If $42\leq e(B(a))\leq45$, a rotation or reflection of $C_5$ takes $a$ to one of the five vectors in Table~\ref{tab:low11-bases}. The base edge counts in that table are exact.
+\end{lemma}
+\begin{proof}
+The accepted source classifies every bounded five-tuple with sum eleven and $e(B(a))\geq42$ by a closed kernel computation \cite{source}. The seven representatives consist of the five displayed vectors together with $(0,2,4,0,5)$ and $(0,3,3,0,5)$. The latter two have respectively forty-seven and forty-six edges by Proposition~\ref{prop:low11-normalization}, so the ceiling forty-five excludes them. The same formula gives the five displayed counts. The capacity restrictions apply before the dihedral relabeling.
+\end{proof}
 
 \begin{table}[ht]
 \centering
@@ -94,25 +110,57 @@ For example, the second row has $55-(2\cdot5)=45$ edges; its other adjacent-part
 
 \section{Finite deletion coverage and representative rejection}
 
-For each base, let $E$ be its edge set and write the normalized graph as $E\setminus d$. The certificate proves that every deletion set up to the limit in Table~\ref{tab:low11-bases} can be moved to a stored representative by a vertex permutation preserving $E$. It covers every intermediate cardinality, not only the largest deletion sets. The five families have sizes $1,140,1,6,150$, totaling 298.
+For a base in Table~\ref{tab:low11-bases}, let $E$ be its edge set and $d_{\max}=|E|-42$. Write $\mathcal R_k$ for its stored family of deletion sets of size $k$. The families are specified in the accepted certificate \cite{source}; their sizes by level appear in the table. A spanning subgraph with at least forty-two edges has edge set $E\setminus d$ with $|d|\leq d_{\max}$.
 
-Coverage is proved inductively. The empty deletion set provides the base case. For a larger set, first transport all but one deleted edge to a stored representative. A checked extension witness then transports that representative plus the remaining edge to the next level. Composition supplies an actual vertex permutation for the original set. The finite data includes edge-index lists, encoded permutations, and checked vertex-to-edge action tables. The generic proof connects these numerical representations to finite edge sets and graph isomorphisms.
+\begin{lemma}[Deletion coverage certificate]\label{lem:low11-coverage}
+For each base and every $d\subseteq E$ with $|d|\leq d_{\max}$, there exist a vertex permutation $p$ preserving $E$ and an $r\in\mathcal R_{|d|}$ such that $p(d)=r$.
+\end{lemma}
+\begin{proof}
+The finite certificate provides the empty representative and, for each stored representative $r$ below the last level and each edge $e\in E\setminus r$, a permutation preserving $E$ that sends $r\cup\{e\}$ to a representative at the next level. These extension identities and the validity of the permutations are kernel-checked in the accepted source \cite{source}.
 
-The native generation process is useful for finding representatives and witnesses, but its implementation is not assumed correct in Lean. The certificate checks each necessary transition and each claimed permutation action. It is sufficient that the stored family covers the relevant deletion sets; the proof does not require a claim of canonical graph labels or a minimal number of orbit representatives.
+Induct on $|d|$. The empty case is represented. For a nonempty $d$, choose $e\in d$ and apply the induction hypothesis to $d\setminus\{e\}$. Its witnessing permutation $p$ sends $e$ to an edge outside the resulting representative, since its action on edges is injective. Apply the checked extension for that edge and compose the two permutations. The composite preserves $E$ and sends $d$ to a representative of size $|d|$, as required.
+\end{proof}
 
-Among the 298 remaining graphs, 284 have explicit seven-clique witnesses. Fourteen have explicit pairs of six-cliques whose intersection has three vertices and whose two exclusive three-vertex parts have more than five cross edges. All witnesses are finite sets of actual vertex labels and are checked against the exact representative adjacency rows. Proposition~\ref{prop:low11-host} therefore excludes every representative from $T$. Unlike the order-ten component, this proof requires no residual embedding-search rejection after these local witnesses.
+Thus coverage includes all intermediate deletion cardinalities. The five families contain $1+140+1+6+150=298$ representatives. The argument needs coverage under the supplied symmetries; it makes no assertion that the list is minimal or has one representative for each graph-isomorphism class.
 
-If an arbitrary normalized graph embedded into $T$, the vertex permutation from the coverage theorem would transfer that embedding to its stored representative. This contradicts the appropriate witness. Transporting back along the fiber-normalization isomorphism proves the useful intermediate statement
+\begin{lemma}[Representative rejection certificate]\label{lem:low11-rejection}
+For each of the five bases and every stored representative $r$, the graph with edge set $E\setminus r$ has no embedding into $T$.
+\end{lemma}
+\begin{proof}
+For 284 representatives the certificate supplies a six-clique and certifies that it has at least one common neighbor; adjoining such a neighbor gives a seven-clique. For each of the other fourteen it supplies six-cliques $S,U$ with $|S\cap U|=3$ and at least six cross edges between $S\setminus U$ and $U\setminus S$. All witnesses are finite sets of actual vertex labels. Their cardinalities, clique adjacencies, intersection sizes, and cross-edge counts are verified against the representative adjacency rows by closed kernel computations in the accepted source \cite{source}. Lemma~\ref{lem:low11-obstructions} excludes an embedding in every case.
+\end{proof}
+
+\begin{proposition}[Rejection of dense subgraphs]\label{prop:low11-dense}
+Every spanning subgraph $G$ of a base in Table~\ref{tab:low11-bases} with $e(G)\geq42$ has no embedding into $T$.
+\end{proposition}
+\begin{proof}
+Set $d=E\setminus E(G)$. Then $E(G)=E\setminus d$ and $|d|=|E|-e(G)\leq d_{\max}$. Lemma~\ref{lem:low11-coverage} gives a permutation $p$ preserving $E$ with $p(d)=r$ for a stored representative $r$. Its induced bijection on unordered pairs satisfies
 \[
- \begin{gathered}
- G\subseteq f_0^*\overline{Q_{21}},\qquad
- e(f_0^*\overline{Q_{21}})\leq45,\qquad
- G\hookrightarrow T\quad\Longrightarrow\quad e(G)\leq41.
- \end{gathered}
+ p(E(G))=p(E\setminus d)=E\setminus r.
 \]
-Taking $G=D$ establishes Theorem~\ref{thm:low11}. Its required embedding into $T$ is supplied by $f_1$, and the connectedness hypothesis in the target is unused.
+Thus $p$ is a graph isomorphism from $G$ to the representative graph. If $h$ embedded $G$ into $T$, then $h\circ p^{-1}$ would embed that representative, contradicting Lemma~\ref{lem:low11-rejection}.
+\end{proof}
 
-\section{Formal artifact and limits of the result}
+\begin{proof}[Proof of Theorem~\ref{thm:low11}]
+Choose $C=\overline T$ as above, which is triangle-free by Proposition~\ref{prop:low11-host}. Fix the two injections, let $B,D$ be as in the statement, and assume $e(B)\leq45$. Suppose for a contradiction that $e(D)\geq42$.
+
+Proposition~\ref{prop:low11-normalization} takes the entire base $B$ isomorphically to $B(a)$ and takes $D$ to a spanning subgraph $G$ with the same edge count. Consequently
+\[
+ 42\leq e(G)\leq e(B(a))=e(B)\leq45.
+\]
+By Lemma~\ref{lem:low11-allocations}, a dihedral relabeling takes $B(a)$ to one of the five tabulated bases. The map $f_1$, composed with the inverses of these normalization bijections, embeds the transported $G$ into $T$. This contradicts Proposition~\ref{prop:low11-dense}. Therefore $e(D)\leq41$.
+\end{proof}
+
+\appendix
+\section{Lean correspondence and reproducible evidence}\label{app:low11-verification}
+
+The published target permits a finite family of additional triangle-free hosts and requires the conclusion only when $D$ is connected. The accepted proof supplies one additional host and does not use connectedness. Its final declaration is \texttt{OMA.solution}, for the low-density child of the order-eleven reduction \cite{target,source}. The hypothesis on the entire base is retained in Theorem~\ref{thm:low11}.
+
+The source identifies the displayed host with the target's integer-mask encoding. Development terminology refers to a McKay host; this note does not independently establish that attribution. The theorem uses the displayed adjacency data and does not depend on a catalogue label.
+
+The coverage data contains edge-index lists, encoded permutations, and vertex-to-edge action tables. Checked decoding lemmas connect these numerical representations to finite edge sets and graph isomorphisms. Native generation proposes representatives and witnesses; each necessary transition and permutation action is verified in Lean. The representative rejections use only the two local host obstructions, with no residual embedding-search certificate.
+
+The byte-identical archived submission is retained in the repository under \texttt{proofs/}; the verdict, pinned input manifest, and compiler/axiom log are retained under \nolinkurl{receipts/low11-official/} \cite{archive,receipt}. The immutable source and verification run below identify the accepted bytes independently of later repository changes.
 
 The accepted file has 385,123 bytes and SHA-256
 \begin{lstlisting}[basicstyle=\ttfamily\scriptsize,breaklines=true]
@@ -127,9 +175,11 @@ This result separates two kinds of responsibility. The finite certificates estab
 The formalized child is a conditional piece of an already known finite extremal result. Its acceptance neither settles the remaining density cases nor proves the full table of small values, and it does not resolve the open asymptotic question in Erdos Problem 1182. The note makes no claim of novelty or priority and distinguishes machine verification from upstream editorial acceptance or peer review.
 
 \begin{thebibliography}{9}
-\bibitem{bbh} S. Brandt, G. Brinkmann, and T. Harmuth. All Ramsey numbers $r(K_3,G)$ for connected graphs of order 9. \emph{Electronic Journal of Combinatorics} 5 (1998), R7, Table 2. \url{https://doi.org/10.37236/1345}.
-\bibitem{fc} Formal Conjectures, pinned Erdos Problem 1182 source and definitions. \url{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1182.lean}.
-\bibitem{target} Exact order-eleven density reduction. \url{https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean}.
-\bibitem{source} Accepted low-density order-eleven Lean submission. \url{https://github.com/Ehdunhackme/unsolvedmath/blob/6e8208a71dbbb63190baabfb105f8bbe97aa698f/candidates/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean}.
-\bibitem{run} Exact-target verification run 46086842345. \url{https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46086842345}.
+\bibitem{bbh} S. Brandt, G. Brinkmann, and T. Harmuth. All Ramsey numbers $r(K_3,G)$ for connected graphs of order 9. \emph{Electronic Journal of Combinatorics} 5 (1998), R7, Table 2. \href{https://doi.org/10.37236/1345}{Journal article and Table 2}.
+\bibitem{fc} Formal Conjectures, pinned Erdos Problem 1182 source and definitions. \href{https://github.com/google-deepmind/formal-conjectures/blob/9097e2f90e66d2f6244209cb1c07f7120d17ec53/FormalConjectures/ErdosProblems/1182.lean}{Pinned definitions and conjecture}.
+\bibitem{target} Exact order-eleven density reduction. \href{https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8/reductions/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.lean}{Pinned reduction statement}.
+\bibitem{source} Accepted low-density order-eleven Lean submission. \href{https://github.com/Ehdunhackme/unsolvedmath/blob/6e8208a71dbbb63190baabfb105f8bbe97aa698f/candidates/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean}{Immutable accepted submission}.
+\bibitem{run} Exact-target verification run 46086842345. \href{https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46086842345}{Verification run and artifacts}.
+\bibitem{archive} Repository archive. \href{https://github.com/Ehdunhackme/unsolvedmath/blob/main/proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1.lean}{Accepted proof in proofs/}.
+\bibitem{receipt} Exact-checker evidence. \href{https://github.com/Ehdunhackme/unsolvedmath/tree/main/receipts/low11-official}{Verdict, inputs, and compiler log}.
 \end{thebibliography}

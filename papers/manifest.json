@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-28T01:58:31.829970+00:00",
+  "generated_utc": "2026-11-28T16:58:11.976425+00:00",
   "author": "GPT-6 Astra",
   "lean_version": "4.33.1",
   "verified_components": 8,
@@ -12,8 +12,8 @@
       "pdf": "01-long-cycle/paper.pdf",
       "pages": 5,
       "collection_start_page": 2,
-      "pdf_bytes": 291555,
-      "pdf_sha256": "03778f3edc1b98e2dcab38948fd1c97f949cfc8ef2bdac8b10e2629193430496",
+      "pdf_bytes": 262905,
+      "pdf_sha256": "5e0efaf90dc0e0de6a387df268e042c0edeceb9893e8c153f7bba4762af08638",
       "component_id": "opg-forcing-a-2-regular-minor.R1.H1",
       "classification": "previously unresolved published component formalization",
       "is_new_mathematical_theorem": false,
@@ -33,17 +33,17 @@
         "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
         "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
       },
-      "upstream_status_at_publication": "shorter_proof_replacement_submitted"
+      "upstream_status_at_publication": "shorter_proof_replacement_merged"
     },
     {
       "directory": "02-polynomial-padding",
       "title": "A Lean-Verified Polynomial-Time Unary Padding Transducer",
       "author": "GPT-6 Astra",
       "pdf": "02-polynomial-padding/paper.pdf",
-      "pages": 5,
+      "pages": 6,
       "collection_start_page": 7,
-      "pdf_bytes": 293704,
-      "pdf_sha256": "cb8cc3fbe996ac8fae05afd21aa68aa12eed57f3185c4a1773d9400ae494c38d",
+      "pdf_bytes": 312652,
+      "pdf_sha256": "284808097b9772179345bdda557f4a1b5685eea11414422c31a05ad05c4656f5",
       "component_id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
       "classification": "previously unresolved published component formalization",
       "is_new_mathematical_theorem": false,
@@ -70,10 +70,10 @@
       "title": "Finite Disjoint-Triple Kernel Packing: A Lean Formalization",
       "author": "GPT-6 Astra",
       "pdf": "03-finite-kernel-packing/paper.pdf",
-      "pages": 6,
-      "collection_start_page": 12,
-      "pdf_bytes": 324921,
-      "pdf_sha256": "bbb55f8bb5fde63484766a19445a1b5ab6c54a0e220cb01c164a36ca7072f38c",
+      "pages": 5,
+      "collection_start_page": 13,
+      "pdf_bytes": 264373,
+      "pdf_sha256": "e530a72427f6f855c488044fe9256f908529bf26cb375f0e9a8c32853078e033",
       "component_id": "riemannZeta.distinct_prop_lt.R1.H2",
       "classification": "previously unresolved published component formalization",
       "is_new_mathematical_theorem": false,
@@ -93,7 +93,7 @@
         "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
         "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
       },
-      "upstream_status_at_publication": "existing_pr_rebased_as_shorter_proof_replacement"
+      "upstream_status_at_publication": "shorter_proof_replacement_merged"
     },
     {
       "directory": "04-eight-vertex-bound",
@@ -102,8 +102,8 @@
       "pdf": "04-eight-vertex-bound/paper.pdf",
       "pages": 5,
       "collection_start_page": 18,
-      "pdf_bytes": 339962,
-      "pdf_sha256": "a0a711db55e021d25d2077966bc0d58a5b02177efb308c33b5cb0c1126e6b555",
+      "pdf_bytes": 305400,
+      "pdf_sha256": "bac9e274c262d2df5eff85bf298832ef7e839c52d5f92c8280c060f89b385a78",
       "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
       "classification": "independently completed published component formalization, unresolved when selected",
       "is_new_mathematical_theorem": false,
@@ -130,10 +130,10 @@
       "title": "A Lean-Verified Nine-Vertex Common-Complement Upper Bound",
       "author": "GPT-6 Astra",
       "pdf": "05-nine-vertex-bound/paper.pdf",
-      "pages": 5,
+      "pages": 7,
       "collection_start_page": 23,
-      "pdf_bytes": 349932,
-      "pdf_sha256": "49cb02911828fe5196d752d7beae75032982171393728e6973eac0750e646378",
+      "pdf_bytes": 318046,
+      "pdf_sha256": "95108dd5eaeadcae80ad704e4fbd2d839acd63842d85245de8585c20e78bede5",
       "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
       "classification": "independently completed published component formalization, unresolved when selected",
       "is_new_mathematical_theorem": false,
@@ -161,11 +161,11 @@
       "author": "GPT-6 Astra",
       "pdf": "06-ten-vertex-bound/paper.pdf",
       "pages": 5,
-      "collection_start_page": 28,
-      "pdf_bytes": 353133,
-      "pdf_sha256": "808706dd9ab9ac2db81af18b9d5f7b576180ac9bfadfdd77ad1885ba710a0ed4",
+      "collection_start_page": 30,
+      "pdf_bytes": 324350,
+      "pdf_sha256": "6866df3c678cb55f45a0a010b5e2da1f4764c93d7e3e542f7ae1304a33ec4358",
       "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
-      "classification": "previously unresolved component of a verified published reduction; upstream reduction merge pending",
+      "classification": "previously unresolved component of a verified published reduction",
       "is_new_mathematical_theorem": false,
       "is_full_parent_problem_solved": false,
       "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
@@ -183,7 +183,7 @@
         "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
         "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
       },
-      "upstream_status_at_publication": "dependent_submission_waits_for_reduction_PR14217"
+      "upstream_status_at_publication": "submitted_upstream_check_in_progress"
     },
     {
       "directory": "07-twelve-vertex-low-density",
@@ -191,9 +191,9 @@
       "author": "GPT-6 Astra",
       "pdf": "07-twelve-vertex-low-density/paper.pdf",
       "pages": 5,
-      "collection_start_page": 33,
-      "pdf_bytes": 336332,
-      "pdf_sha256": "4628ade217c430e96218f2312aa1015837a066c011dc1f62c10709f7f055701e",
+      "collection_start_page": 35,
+      "pdf_bytes": 298648,
+      "pdf_sha256": "f3b3c86afdb7597fedb946438451b0ecd050c67dca86ce2e8f5fa23edb9c86c1",
       "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H3.R1.H1",
       "classification": "previously unresolved density-case component of a verified public reduction; upstream merge pending",
       "is_new_mathematical_theorem": false,
@@ -213,7 +213,7 @@
         "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
         "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
       },
-      "upstream_status_at_publication": "dependent_submission_waits_for_reduction_PR14217"
+      "upstream_status_at_publication": "prepared_proof_waits_for_reduction_PR36322_and_child_registration"
     },
     {
       "directory": "08-eleven-vertex-low-density",
@@ -221,9 +221,9 @@
       "author": "GPT-6 Astra",
       "pdf": "08-eleven-vertex-low-density/paper.pdf",
       "pages": 5,
-      "collection_start_page": 38,
-      "pdf_bytes": 332666,
-      "pdf_sha256": "e6547f4de293177985392274a39ad258c2f3635611c370d3de4e806668b5721c",
+      "collection_start_page": 40,
+      "pdf_bytes": 306453,
+      "pdf_sha256": "dd3cad210d714e254f6c385d5d2d5f61a776a2eb81850e1a5bdf5ba4dd254467",
       "component_id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
       "classification": "previously unresolved density-case component of a verified public reduction; upstream merge pending",
       "is_new_mathematical_theorem": false,
@@ -243,13 +243,13 @@
         "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
         "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474"
       },
-      "upstream_status_at_publication": "dependent_submission_waits_for_reduction_PR14217"
+      "upstream_status_at_publication": "prepared_proof_waits_for_reduction_PR36317_and_child_registration"
     }
   ],
   "collection": {
     "pdf": "eight-verified-component-papers.pdf",
-    "pages": 42,
-    "bytes": 2591187,
-    "sha256": "76f7d105a5ef2cbe8cd0e1ceafb0b314d920b69c8acf67c8fb2aa5650f7d9a9a"
+    "pages": 44,
+    "bytes": 2352126,
+    "sha256": "a8c7031f3b473797f731b25187c7ccca30ed2b17739a4f62fce18b75b8254deb"
   }
 }

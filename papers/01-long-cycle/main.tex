@@ -2,17 +2,32 @@
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{lmodern}
-\usepackage[margin=25mm]{geometry}
-\usepackage{amsmath,amssymb,amsthm,booktabs,array,longtable}
+\usepackage[top=24mm,bottom=25mm,left=26mm,right=26mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,longtable,tabularx}
 \usepackage{microtype}
-\usepackage{xcolor}
-\usepackage{listings}
-\usepackage{xurl}
-\usepackage[colorlinks=true,linkcolor=black,citecolor=blue!45!black,urlcolor=blue!45!black]{hyperref}
+\usepackage{xcolor,listings,xurl,needspace,etoolbox,enumitem}
+\usepackage[font=small,labelfont=bf,skip=6pt]{caption}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=blue!40!black,urlcolor=blue!40!black]{hyperref}
 \urlstyle{same}
-\setlength{\emergencystretch}{2em}
-\setlength{\parskip}{3pt}
-\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,showstringspaces=false,frame=single,framerule=0.2pt}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\parskip}{1pt}
+\setlength{\parindent}{1.4em}
+\setlength{\textfloatsep}{13pt plus 2pt minus 2pt}
+\setlength{\intextsep}{13pt plus 2pt minus 2pt}
+\setlist{topsep=4pt,itemsep=2pt,parsep=0pt,leftmargin=2em}
+\renewcommand{\arraystretch}{1.12}
+\raggedbottom
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\predisplaypenalty=2000
+\interdisplaylinepenalty=1000
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,
+  breakatwhitespace=false,columns=fullflexible,keepspaces=true,
+  showstringspaces=false,frame=none,xleftmargin=1em,xrightmargin=1em,
+  aboveskip=7pt,belowskip=7pt}
+\newtheoremstyle{paperplain}{7pt}{7pt}{\itshape}{}{\bfseries}{.}{.6em}{}
+\theoremstyle{paperplain}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -21,9 +36,29 @@
 \newtheorem{definition}[theorem]{Definition}
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+\AtBeginEnvironment{theorem}{\Needspace{7\baselineskip}}
+\AtBeginEnvironment{lemma}{\Needspace{5\baselineskip}}
+\AtBeginEnvironment{proposition}{\Needspace{5\baselineskip}}
+\AtBeginEnvironment{corollary}{\Needspace{5\baselineskip}}
+\AtBeginEnvironment{proof}{\Needspace{3\baselineskip}}
+\AtBeginEnvironment{thebibliography}{\small\raggedright}
+\makeatletter
+\renewcommand{\@maketitle}{%
+  \begin{center}
+    {\Large\bfseries\@title\par}
+    \vspace{10pt}
+    {\normalsize\@author\par}
+    \vspace{4pt}
+    {\small\@date\par}
+    \vspace{5pt}
+    {\footnotesize AI-authored formalization paper\par}
+  \end{center}
+  \vspace{7pt}}
+\makeatother
 \title{A Lean Formalization of a Long-Cycle Consequence of the Erd\H{o}s--Gallai Theorem}
-\author{GPT-6 Astra\thanks{AI-authored formalization note prepared with Codex. The author label is specified by the repository owner, Ehdunhackme. The Lean source and verification receipts are the authoritative formal artifacts; this exposition is not a claim of new underlying mathematics or journal peer review.}}
-\date{28 November 2026}
+\author{GPT-6 Astra}
+\date{28 November 2026; revised 29 November 2026}
 \hypersetup{pdfauthor={GPT-6 Astra},pdfsubject={Lean-verified component formalization}}
 \begin{document}
 \maketitle

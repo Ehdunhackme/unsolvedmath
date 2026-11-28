@@ -1,172 +1,161 @@
 \begin{abstract}
-We explain an accepted Lean proof of a finite packing theorem for the normalized shifted-sinc kernel used in a published reduction concerning distinct zeros of the Riemann zeta function. Every sufficiently large finite set of real points contained in an interval of length at most four times its cardinality admits disjoint triples of diameter at most 100 whose total squared kernel energy is bounded below by a positive constant times the cardinality. The argument has two independent parts. A trigonometric identity rules out simultaneous zeros at two arguments and their sum; continuity and compactness then give a uniform positive energy. A finite-fiber grouping lemma partitions points into triples inside bounded-length buckets while controlling the number of unused points. The accepted proof takes the cardinality threshold to be 100 and obtains an existential positive constant from compactness. It imports no numerical analytic certificate. This is a formalization of a known finite argument, not a new theorem about zeta zeros, and it leaves the analytic hypotheses of the parent reduction separate.
+We prove a finite packing theorem for a normalized shifted-sinc kernel. Every set of $m\geq100$ real points in an interval of length $4m$ admits disjoint triples of diameter at most $100$ whose quarter-normalized total kernel energy is at least $bm$, for an absolute constant $b>0$. A trigonometric obstruction and compactness give uniform positive triple energy; finite-fiber grouping supplies enough triples. We present the known argument as explicit lemmas and identify its accepted Lean formalization. The analytic hypotheses of the surrounding zeta-zero reduction remain separate.
 \end{abstract}
 
-\section{Kernel, energy, and exact theorem}
-
+\section{The kernel and the packing theorem}
 Use the continuous convention
-
 \[
 \operatorname{sinc}(t)=
 \begin{cases}\sin(t)/t,&t\ne0,\\1,&t=0.\end{cases}
 \]
-
-Put
-
+Define the constants and kernel
 \[
 c=\frac1{\sqrt2},\qquad
+\beta=c\tan c,\qquad
 K(x)=\frac{\operatorname{sinc}(\pi x-c)+\operatorname{sinc}(\pi x+c)}
-{2\operatorname{sinc}(c)}.
+{2\operatorname{sinc}(c)},
 \]
-
-For three real numbers define their energy by
-
+and write
 \[
 \mathcal E(u,v,w)=K(u-v)^2+K(v-w)^2+K(u-w)^2.
 \]
+Since $0<c<1<\pi/2$, we have $\cos c>0$, $\operatorname{sinc}(c)>0$, and $\beta>0$. In particular the denominator defining $K$ is nonzero.
 
-\begin{theorem}[accepted finite packing component]
-There exist $b>0$ and $M\in\mathbb N$ such that, for every finite set $Y\subseteq\mathbb R$ and every $a\in\mathbb R$, if $m=|Y|\geq M$ and $Y\subseteq[a,a+4m]$, then there are $n\in\mathbb N$ and points $x_{i,j}$, indexed by $i\in\{0,\ldots,n-1\}$ and $j\in\{0,1,2\}$, with the following properties:
-
-\begin{itemize}
-
-\item Every $x_{i,j}$ belongs to $Y$.
-
-\item The map $(i,j)\mapsto x_{i,j}$ is injective.
-
-\item For each $i$ and every $j,k\in\{0,1,2\}$, $|x_{i,j}-x_{i,k}|\leq100$.
-
-\item The energy satisfies
-
-\end{itemize}
-
+\begin{theorem}[Finite disjoint-triple packing]\label{thm:packing}
+There is a real constant $b>0$ such that, for every finite set $Y\subseteq\mathbb R$ and every $a\in\mathbb R$, if $m=|Y|\geq100$ and $Y\subseteq[a,a+4m]$, then there exist $n\in\mathbb N$ and points
 \[
+x_{i,j}\in Y\qquad(0\leq i<n,\ 0\leq j<3)
+\]
+for which the map $(i,j)\mapsto x_{i,j}$ is injective,
+\[
+|x_{i,j}-x_{i,k}|\leq100\qquad(0\leq i<n,\ 0\leq j,k<3),
+\]
+and
+\begin{equation}\label{eq:packing-bound}
 bm\leq\frac14\sum_{i=0}^{n-1}\mathcal E(x_{i,0},x_{i,1},x_{i,2}).
-\]
-
+\end{equation}
 \end{theorem}
+This proves the exact finite-packing component with threshold $M=100$ \cite{ref1,ref2}. Injectivity applies jointly to all selected points, so two distinct triples cannot share a point. The set $Y$ has no hypothesis involving zeta zeros. The zero-set and compactness argument is attributed to the primary proof exposition \cite{ref3}.
 
-The exact target is \nolinkurl{riemannZeta.distinct_prop_lt.R1.H2} \cite{ref1,ref2}. Joint injectivity is stronger than saying that the three points in each individual triple are distinct: it also prevents reuse of any point by two triples. The set $Y$ is arbitrary and has no zeta-zero hypothesis. The accepted construction fixes $M=100$; the constant $b$ is positive but not evaluated numerically.
-
-\section{A zero-set obstruction}
-
-The first analytic task is to show that $K(x)$, $K(y)$, and $K(x+y)$ cannot all vanish. The source establishes $0<c<\pi/2$, so $\cos c>0$, $\operatorname{sinc}(c)>0$, and
-
+\section{Kernel zeros and positive energy}
+\begin{lemma}[Equation at a kernel zero]\label{lem:zero-equation}
+For every real $x$ with $K(x)=0$, writing $t=\pi x$, one has
 \[
-\beta=c\tan c>0.
+t\sin t=\beta\cos t,\qquad
+ t\ne0,\qquad \cos t\ne0,\qquad \tan t=\frac\beta t.
 \]
-
-If $K(x)=0$ and $t=\pi x$, multiplying the shifted-sinc equation by the appropriate factors and expanding sine addition gives
-
+\end{lemma}
+\begin{proof}
+The definition and nonzero normalization imply
 \[
-t\sin t=\beta\cos t.
+\operatorname{sinc}(t-c)+\operatorname{sinc}(t+c)=0.
 \]
-
-The formal proof uses the identity $\operatorname{sinc}(t)t=\sin t$ for every real $t$. This avoids dividing by $t-c$ or $t+c$ at removable singularities. It is therefore unnecessary to discard those values and later repair exceptional cases.
-
-The displayed equation implies $t\ne0$, since otherwise $\beta$ would be zero. It also implies $\cos t\ne0$: if $\cos t=0$, then $t\sin t=0$, and $t\ne0$ forces $\sin t=0$, contradicting $\sin^2t+\cos^2t=1$. Consequently a kernel zero satisfies
-
+Use $z\operatorname{sinc}(z)=\sin z$, valid also at $z=0$, to multiply this equation by $(t-c)(t+c)$ without dividing by either factor. It follows that
 \[
-\tan t=\frac{\beta}{t}.
+0=(t+c)\sin(t-c)+(t-c)\sin(t+c)
+ =2t\sin t\cos c-2c\cos t\sin c.
 \]
+Dividing by $2\cos c$ gives $t\sin t=\beta\cos t$.
+If $t=0$, this equation would give $\beta=0$, a contradiction. If $\cos t=0$, it would then force $\sin t=0$, contradicting $\sin^2t+\cos^2t=1$. Division by the now nonzero $t\cos t$ proves the tangent formula.
+\end{proof}
 
-Suppose that $x,y,x+y$ were simultaneous zeros, and put $s=\pi y$. The preceding argument applies to $t$, $s$, and $t+s$. A cross-multiplied tangent addition identity yields
-
+\begin{lemma}[No additive triple of zeros]\label{lem:no-three-zeros}
+For all real $x,y$, the three numbers $K(x),K(y),K(x+y)$ do not vanish simultaneously.
+\end{lemma}
+\begin{proof}
+Suppose otherwise, and put $t=\pi x$ and $s=\pi y$. Lemma~\ref{lem:zero-equation} gives nonzero $t,s,t+s$ and nonzero cosines at all three arguments. The sine and cosine addition formulas, divided by $\cos t\cos s$, imply the cross-multiplied identity
+\[
+\tan t+\tan s=\tan(t+s)(1-\tan t\tan s).
+\]
+For example, its left side is $\sin(t+s)/(\cos t\cos s)$ and the factor $1-\tan t\tan s$ is $\cos(t+s)/(\cos t\cos s)$. Substituting the three tangent values from Lemma~\ref{lem:zero-equation} gives
 \[
 \frac\beta t+\frac\beta s
-=\frac\beta{t+s}\left(1-\frac\beta t\frac\beta s\right).
+=\frac\beta{t+s}\left(1-\frac{\beta^2}{ts}\right).
 \]
-
-All three denominators are already known to be nonzero. Clearing them gives
-
+Multiplication by $ts(t+s)$ yields
 \[
-\beta\bigl(t^2+ts+s^2+\beta^2\bigr)=0.
+\beta(t+s)^2=\beta(ts-\beta^2),
+\quad\text{hence}\quad
+\beta(t^2+ts+s^2+\beta^2)=0.
 \]
-
-This is impossible because
-
+This is impossible because $\beta>0$ and
 \[
 2(t^2+ts+s^2+\beta^2)
 =(t+s)^2+t^2+s^2+2\beta^2>0.
 \]
+\end{proof}
 
-The Lean declarations \nolinkurl{zero_equation}, \texttt{zero\_tan}, \nolinkurl{tangent_add_cross}, and \nolinkurl{ratio_obstruction} isolate these steps; \nolinkurl{no_three_zeros} combines them. The obstruction works for arbitrary real $x,y$, not just positive ordered gaps. The underlying zero-set argument is described in the primary proof exposition cited by the accepted source; the present proof carries out its algebra within Lean \cite{ref3}.
-
-\section{From pointwise positivity to a uniform bound}
-
-Define
-
-\[
-F(r,s)=K(r)^2+K(s)^2+K(r+s)^2.
-\]
-
-Each summand is nonnegative. If $F(r,s)=0$, all three kernel values vanish, contradicting the previous section. Hence $F$ is strictly positive everywhere. The kernel is continuous because \texttt{Real.sinc} is continuous and the denominator is a fixed nonzero constant. Therefore $F$ is continuous on the compact square $[-100,100]^2$.
-
-\begin{proposition}[uniform triple energy]
-There is $\eta>0$ such that
-
+\begin{proposition}[Uniform triple energy]\label{prop:uniform-energy}
+There exists $\eta>0$ such that, for all $u,v,w\in\mathbb R$,
 \[
 |u-v|\leq100,\quad |v-w|\leq100
 \quad\Longrightarrow\quad
-\eta\leq\mathcal E(u,v,w).
+\mathcal E(u,v,w)\geq\eta.
 \]
-
 \end{proposition}
+\begin{proof}
+Set $F(r,s)=K(r)^2+K(s)^2+K(r+s)^2$. All three summands are nonnegative; if their sum were zero, they would all vanish, contrary to Lemma~\ref{lem:no-three-zeros}. Thus $F$ is strictly positive everywhere. The continuous extension of sinc makes $K$, and therefore $F$, continuous.
 
-Indeed, the positive continuous function $F$ has a positive minimum on that compact square. Substitute $r=u-v$ and $s=v-w$, using $r+s=u-w$. The Lean proof invokes the compact-set positive-lower-bound theorem \nolinkurl{exists_forall_le'}, after separately proving continuity and strict positivity.
+The nonempty square $[-100,100]^2$ is compact. Consequently $F$ attains its minimum there at some $(r_0,s_0)$. Set $\eta=F(r_0,s_0)>0$. If the two displayed distance bounds hold, substitute $r=u-v$ and $s=v-w$ into the minimum inequality and use $r+s=u-w$.
+\end{proof}
+The proposition does not require $|u-w|\leq100$; its compact square permits $|r+s|\leq200$. The packing construction below provides the stronger bound on every pair within a selected triple. The constant $\eta$ is obtained qualitatively from compactness and is not assigned a numerical value.
 
-This step is qualitative. It gives no explicit decimal or rational lower bound for $\eta$. The chosen compact square also allows $|r+s|$ as large as 200; that causes no problem because the proposition assumes bounds on the two displayed differences only. The later packing argument will provide the stronger diameter bound of 100 for every pair in each triple. Neither the square nor the constants are claimed to be optimal.
-
-\section{Grouping finite fibers into triples}
-
-The combinatorial component is formulated independently of real numbers. Let $X$ and $B$ be finite types and $f:X\to B$ any function. For each $b\in B$, write $C_b=f^{-1}(b)$ and select
-
-\[
-\left\lfloor\frac{|C_b|}{3}\right\rfloor
-\]
-
-triples from that fiber. At most two elements remain unused in each fiber. If $n$ is the total number of selected triples, then
-
+\section{Finite-fiber grouping and interval buckets}
+\begin{lemma}[Grouping fibers into disjoint triples]\label{lem:fibers}
+Let $X,B$ be finite sets and let $f:X\to B$. There are $n\in\mathbb N$ and elements $z_{i,j}\in X$, for $0\leq i<n$ and $0\leq j<3$, such that $(i,j)\mapsto z_{i,j}$ is injective, $f(z_{i,j})=f(z_{i,k})$ for every $i,j,k$, and
 \[
 |X|\leq3n+2|B|.
 \]
+\end{lemma}
+\begin{proof}
+For each $b\in B$, enumerate its fiber $C_b=f^{-1}(b)$ and write $r_b=|C_b|$. Select the entries in positions $3i,3i+1,3i+2$ for $0\leq i<\lfloor r_b/3\rfloor$. These triples use distinct entries within a fiber. Distinct fibers are disjoint, so all selected entries are jointly distinct. Every triple belongs to a single fiber, giving the required equalities of its images under $f$.
 
-The declaration \nolinkurl{group_fibers} makes this familiar counting argument precise. It enumerates each fiber using \nolinkurl{Fintype.equivFin} and uses positions $3i+j$, where $i$ indexes a triple and $j<3$ its position. The triple-index type is a dependent sum over the fibers. A second finite-type equivalence converts that dependent index into \texttt{Fin n}.
+Index the selected triples consecutively and put $n=\sum_{b\in B}\lfloor r_b/3\rfloor$. Euclidean division gives $r_b\leq3\lfloor r_b/3\rfloor+2$. Since the fibers partition $X$, summation yields
+\[
+|X|=\sum_{b\in B}r_b\leq3\sum_{b\in B}\left\lfloor\frac{r_b}{3}\right\rfloor+2|B|
+=3n+2|B|.
+\]
+The construction includes empty fibers and the case of an empty index set.
+\end{proof}
 
-The injectivity proof first recovers the common fiber from equality of selected elements, then recovers $i$ and $j$ from $3i+j$. Thus it proves joint injectivity across the whole collection. The cardinality proof uses the finite equivalence between $X$ and the dependent sum of its fibers, together with the elementary division inequality $r\leq3\lfloor r/3\rfloor+2$.
-
-This architecture avoids needing a canonical ordering on $X$ or a greedy search over triples. The existence of finite enumerations is sufficient. In the application, $X$ is the subtype of elements of the finite real set $Y$; selecting a subtype element automatically supplies its membership proof.
-
-\section{Buckets and the linear number of triples}
-
-Let $m=|Y|\geq100$ and assume $Y\subseteq[a,a+4m]$. Set
-
+\begin{lemma}[Packing an interval]\label{lem:interval}
+Let $Y\subseteq\mathbb R$ be finite, let $a\in\mathbb R$, and suppose $m=|Y|\geq100$ and $Y\subseteq[a,a+4m]$. There are jointly distinct points $x_{i,j}\in Y$, indexed by $0\leq i<n$, $0\leq j<3$, such that each triple has diameter at most $100$ and $m\leq4n$.
+\end{lemma}
+\begin{proof}
+Put
 \[
 B_0=\left\lfloor\frac m{25}\right\rfloor+1,
-\qquad
-f(y)=\left\lfloor\frac{y-a}{100}\right\rfloor.
+\qquad f(y)=\left\lfloor\frac{y-a}{100}\right\rfloor.
 \]
+The inequality $m<25B_0$ gives $4m<100B_0$. Hence $0\leq (y-a)/100<B_0$, so $f$ maps $Y$ into $\{0,\ldots,B_0-1\}$. The added bucket accounts for a possible point at the right endpoint of the given closed interval.
 
-Since $y-a\geq0$ and $4m<100B_0$, the bucket index lies in $\{0,\ldots,B_0-1\}$. The additional bucket handles a possible right endpoint exactly on a multiple of 100. In Lean this is a function to \texttt{Fin B}, with \nolinkurl{B = Y.card / 25 + 1}, and the index uses the natural-number floor.
+Apply Lemma~\ref{lem:fibers}. Any two points in the same triple have the same floor value $j$, and therefore both belong to $[a+100j,a+100(j+1))$. Their distance is less than $100$, so in particular it is at most $100$. The grouping lemma gives jointly distinct points and $m\leq3n+2B_0$.
 
-Two points in one bucket lie between the same consecutive multiples of 100 after translation by $a$. Their distance is less than 100, and hence at most 100 as required by the theorem. The proof derives both sides of the absolute-value inequality from floor bounds; no separation or ordering assumption on the original set is needed.
-
-Applying \nolinkurl{group_fibers} gives jointly disjoint triples and
-
+It remains to bound their number. Since $m\geq100$,
 \[
-m\leq3n+2B_0.
+2B_0\leq\frac{2m}{25}+2\leq\frac m{10}.
 \]
+Thus $3n\geq m-2B_0\geq9m/10$, whence $n\geq3m/10\geq m/4$ and $m\leq4n$. All these inequalities are interpreted in the reals; the cardinalities themselves remain integers.
+\end{proof}
 
-Using $m\geq100$ and the definition of $B_0$, elementary integer arithmetic yields $m\leq4n$. This estimate intentionally sacrifices constants to obtain a simple uniform statement. The formal lemma \nolinkurl{pack_interval} returns the membership, injectivity, diameter, and cardinality bounds together.
+\section{Proof of the packing theorem}
+\begin{proof}[Proof of Theorem~\ref{thm:packing}]
+Choose $\eta>0$ from Proposition~\ref{prop:uniform-energy} and set $b=\eta/16>0$. This choice depends only on the fixed kernel. For arbitrary $Y,a$ satisfying the theorem's hypotheses, Lemma~\ref{lem:interval} supplies $n$ and jointly distinct triples with the required membership and diameter bounds and with $m\leq4n$.
 
-Every selected triple contributes at least $\eta$ by Proposition 2. Therefore
-
+For each $i$, the bounds on $|x_{i,0}-x_{i,1}|$ and $|x_{i,1}-x_{i,2}|$ allow Proposition~\ref{prop:uniform-energy} to be applied. Summing its conclusion gives
 \[
-\sum_i\mathcal E(x_{i,0},x_{i,1},x_{i,2})
+\sum_{i=0}^{n-1}\mathcal E(x_{i,0},x_{i,1},x_{i,2})
 \geq n\eta\geq\frac{m\eta}{4}.
 \]
+Division by four proves \eqref{eq:packing-bound}. This also exhibits the witnesses $M=100$ and $b=\eta/16$ in the existential formulation of the published component.
+\end{proof}
+The second factor of four in $\eta/16$ is the normalization in the target energy, in addition to the bound $m\leq4n$. No explicit numerical lower bound for $b$ or optimality of the packing constants is asserted.
 
-Dividing by four gives Theorem 1 with $b=\eta/16$ and $M=100$. The second factor of four comes from the energy normalization in the exact published target, rather than from an additional loss in the grouping argument. The source theorem \texttt{packing} assembles these inequalities with explicit casts between natural cardinalities and real arithmetic.
+\appendix
+\section{Correspondence with the accepted proof}
+Lemma~\ref{lem:zero-equation} combines \nolinkurl{zero_equation} and \nolinkurl{zero_tan}; the cross-multiplied identity and polynomial contradiction in Lemma~\ref{lem:no-three-zeros} are \nolinkurl{tangent_add_cross}, \nolinkurl{ratio_obstruction}, and \nolinkurl{no_three_zeros}. The universal identity $z\operatorname{sinc}(z)=\sin z$ avoids division by the potentially zero $t-c$ and $t+c$.
+
+The continuity and positivity declarations lead to \nolinkurl{uniform_energy}, which uses the compact-set positive-lower-bound theorem \nolinkurl{exists_forall_le'}. Lemma~\ref{lem:fibers} is \nolinkurl{group_fibers}: finite equivalences enumerate each fiber, and the positions $3i+j$ prove injectivity both within and across fibers. Lemma~\ref{lem:interval} is \nolinkurl{pack_interval}, with the natural-number floor on nonnegative inputs. Finally, \nolinkurl{packing} combines the cardinality estimate with the energy sum, including the casts from natural cardinalities to real inequalities.
 
 \section{Formal architecture and relation to zeta zeros}
 
@@ -190,7 +179,7 @@ The official-checker run is \texttt{46060247767}, using project commit \nolinkur
 
 The verdict reports the exact H2 target as accepted. The transitive axioms of \nolinkurl{OMA.solution} are exactly \texttt{propext}, \nolinkurl{Classical.choice}, and \texttt{Quot.sound}. These include the classical reasoning used for finite enumerations and compactness; no problem-specific axiom or unresolved premise remains in the final declaration. The current manuscript is based on those receipts and source inspection; it does not report a newly executed Lean audit.
 
-The public checker run completed on 27 November 2026 at 20:02:19 UTC. The retained chronology records the later equivalent PR11284 by \texttt{Salofe}, created at 20:14:27 UTC, with its commit at 20:13:59 UTC. That independent proof is now merged \cite{ref5,ref6}. Our original PR12872 passed the checker, but its initial merge was blocked because the other proof was already on main. The PR has now been rebased as a shorter-proof replacement: normalized length decreases from 10,016 to 8,634 characters (13.80\%). This preserves the existing first-solve credit, and a new upstream check and maintainer decision are pending \cite{ref7}. A passing checker and an upstream merge are different events; no merge of our zeta submission is claimed.
+The public checker run completed on 27 November 2026 at 20:02:19 UTC. The retained chronology records the later equivalent PR11284 by \texttt{Salofe}, created at 20:14:27 UTC, with its commit at 20:13:59 UTC. That independent proof is now merged \cite{ref5,ref6}. Our PR12872 was merged on 28 November 2026 at 12:45:23 UTC as a shorter-proof replacement: normalized length decreases from 10,016 to 8,634 characters (13.80\%) \cite{ref7}. The replacement preserves the existing first-solve credit. The accepted checker run and the upstream merge are separate recorded events.
 
 These timestamps describe the retained public artifacts. They do not establish first discovery or priority across all repositories. The mathematical deliverable remains the finite theorem with explicit disjointness and energy normalization. The parent zeta problem, an explicit value of the compactness constant, and sharp packing constants are outside its verified scope.
 

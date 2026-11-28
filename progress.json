@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T01:19:28.174103+00:00",
+  "updated_utc": "2026-11-28T01:48:23.866802+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -129,7 +129,7 @@
   "target_verified_results": 10,
   "component_lemmas_count": true,
   "eligible_lean_verified_results": 8,
-  "site_accepted_results": 0,
+  "site_accepted_results": 1,
   "requested_subagents": 20,
   "upstream_submissions": [
     {
@@ -143,23 +143,9 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "8/10 verified. Earlier top-level GitHub statuses were stale: step details show interrupted compile jobs without mathematical verdicts. Three optimized exact audits currently run, two with live diagnostic mirroring, heartbeat, and always-upload. Exact checker and candidate proof bytes are unchanged.",
+  "root_current_target": "The ten-proof search remains paused at8verified components. Current task: two eligible shorter-proof replacements, dependent-submission packets/review request, and eight clearly scoped papers.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [
-    {
-      "run": 46092453118,
-      "target": "middle11 optimized; live diagnostics"
-    },
-    {
-      "run": 46092456974,
-      "target": "middle12 optimized; live diagnostics"
-    },
-    {
-      "run": 46090868239,
-      "attempt": 2,
-      "target": "middle11 optimized unchanged retry"
-    }
-  ],
+  "official_checks_active": [],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
@@ -215,6 +201,13 @@
     {
       "run": 46090868239,
       "attempt": 1
-    }
-  ]
+    },
+    {
+      "run": 46090868239,
+      "attempt": 2
+    },
+    46092456974
+  ],
+  "goal_status": "paused",
+  "current_authorized_task": "Upstream submission/review and eight companion formalization papers; author label GPT-6 Astra."
 }

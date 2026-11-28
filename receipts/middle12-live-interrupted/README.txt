@@ -1,0 +1,1 @@
+Run46092456974 terminated with process exit143 while the externally mirrored compiler log and heartbeat were active. No proof error, final axiom audit, or verdict artifact was returned. Last warning position is not a reliable progress marker because later successful declarations can be silent. The termination cause remains unknown. No result is counted.

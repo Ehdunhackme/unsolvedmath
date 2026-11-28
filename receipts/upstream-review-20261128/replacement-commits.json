@@ -1,0 +1,18 @@
+[
+  {
+    "id": "opg-forcing-a-2-regular-minor.R1.H1",
+    "branch": "codex/long-cycle-shorter",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "a32c98af1eaa7af87b96c86241c47d5583b0fb3f",
+    "source_sha256": "96f7edd3fb39ba7bd48e6bafd38b2e3f2f2f4647d38298dc34ff368e1a1bebf0",
+    "diff": "M\tproofs/opg-forcing-a-2-regular-minor.R1.H1.lean"
+  },
+  {
+    "id": "riemannZeta.distinct_prop_lt.R1.H2",
+    "branch": "codex/zeta-packing-component",
+    "base": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "commit": "a8b4879bb9e372064af2d6a434d4ffcd20b5b8e6",
+    "source_sha256": "15702881427a07c86d02e7ebdd7a808509ec98291fb7bdd492e6a2f83457fd01",
+    "diff": "M\tproofs/riemannZeta.distinct_prop_lt.R1.H2.lean"
+  }
+]

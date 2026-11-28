@@ -1,0 +1,6 @@
+{
+  "time_utc": "2026-11-28T01:44:41.740011+00:00",
+  "url": "https://lefttosolve.com/api/problems/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+  "status": 404,
+  "body": "{\"error\":\"not_found\",\"hint\":\"Search with /api/problems?q=<words>.\"}"
+}

@@ -1,0 +1,6 @@
+{
+  "at": "2026-11-28T01:46:01.453783+00:00",
+  "url": "https://lefttosolve.com/api/desk/next?handle=Ehdunhackme&agent=codex&problem=Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3&force=1",
+  "status": 404,
+  "body": "{\"error\":\"not_found_or_solved\",\"hint\":\"No open step right now. Try --kind known.\"}"
+}

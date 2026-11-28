@@ -1,0 +1,38 @@
+[
+  {
+    "id": "opg-forcing-a-2-regular-minor.R1.H1",
+    "upstream_main_commit": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "upstream_length": 100070,
+    "ours_length": 20593,
+    "qualifies_as_shorter": true,
+    "upstream_bytes": 144108,
+    "ours_bytes": 30676
+  },
+  {
+    "id": "riemannZeta.distinct_prop_lt.R1.H2",
+    "upstream_main_commit": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "upstream_length": 10016,
+    "ours_length": 8634,
+    "qualifies_as_shorter": true,
+    "upstream_bytes": 16297,
+    "ours_bytes": 12387
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
+    "upstream_main_commit": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "upstream_length": 20680,
+    "ours_length": 395247,
+    "qualifies_as_shorter": false,
+    "upstream_bytes": 32629,
+    "ours_bytes": 455574
+  },
+  {
+    "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H2",
+    "upstream_main_commit": "1a9bfda56912312f8d4f48ad9d302e4095f6e713",
+    "upstream_length": 41558,
+    "ours_length": 433337,
+    "qualifies_as_shorter": false,
+    "upstream_bytes": 63462,
+    "ours_bytes": 502195
+  }
+]

@@ -6,7 +6,9 @@ The goal is ten genuinely unresolved exact targets with complete Lean proofs and
 
 ## Current status
 
-**8/10 exact component targets are Lean-verified.** The newest order-10 and low-density order-11/12 components belong to verified public reductions whose upstream merges are pending. No full original open conjecture is claimed solved. Site acceptance is tracked separately and remains zero. The registration service recovered: the verified padding and zeta components are now submitted as [PR12832](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832) and [PR12872](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872), both now passing the upstream checker and awaiting merge.
+**8/10 exact component targets are Lean-verified.** No full original open conjecture is claimed solved. The padding component has been [merged and credited upstream](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12832). Two eligible shorter-proof replacements are in review: [long-cycle PR17260](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/17260), reducing the site's normalized length by79.42%, and [zeta PR12872](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12872), reducing it by13.80%. Existing first-solve credit is preserved.
+
+The order10 and low-density order11/12 components depend on verified public reductions whose upstream merge is pending. [Order-split PR14217](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217) passes the upstream checker, but its child targets are not registered yet. The ten-proof search is paused; the current publication task prepares eight companion formalization papers with the requested author label **GPT-6 Astra**.
 
 | Verified component | What was proved | Evidence |
 |---|---|---|

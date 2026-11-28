@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-27T22:50:48.463751+00:00",
+  "updated_utc": "2026-11-28T00:09:32.521060+00:00",
   "verified_results": [
     {
       "id": "opg-forcing-a-2-regular-minor.R1.H1",
@@ -108,6 +108,27 @@
       "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46076206844",
       "eligibility": "No exact candidate existed when selected. Our full public candidate appeared2026-11-27T20:15:18Z (632eb00), before later independent PR12433 at21:37:19Z. The current source required evaluation optimization and explicit domain unfolding. PR12433 also has a successful upstream checker run. This is an independently completed component, with no first-solver claim.",
       "competing_later_public_claim": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12433",
+      "counted_for_ten": true
+    },
+    {
+      "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
+      "classification": "previously unresolved component of a verified published reduction; upstream reduction merge pending",
+      "mathematics": "Ten-vertex common-complement upper bound33 using three triangle-free19-vertex hosts",
+      "is_new_mathematical_theorem": false,
+      "is_full_parent_problem_solved": false,
+      "proof": "proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean",
+      "receipt": "receipts/order10-official/verdict.json",
+      "source_sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checker_verdict": "accepted",
+      "site_accepted": false,
+      "run_url": "https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46085249145",
+      "reduction_pr": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/14217",
+      "eligibility": "Order split was public as PR14217 before the complete candidate. Family-wide live PR search refreshed after exact acceptance found no prior order10/11/12 upper-bound proof. Reduction and parent are not counted; upstream registration/merge remains pending. This is a formalization of a known finite result, not a new open conjecture solution.",
       "counted_for_ten": true
     }
   ],

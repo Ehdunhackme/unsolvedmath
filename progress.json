@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-11-28T00:08:23.677438+00:00",
+  "updated_utc": "2026-11-28T00:09:32.521060+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 5,
+  "verified_component_steps": 6,
   "agents_created": 20,
   "concurrent_subagent_limit": 3,
   "assignments": [
@@ -128,7 +128,7 @@
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 5,
+  "eligible_lean_verified_results": 6,
   "site_accepted_results": 0,
   "requested_subagents": 20,
   "upstream_submissions": [
@@ -143,13 +143,9 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "Order10 warning-only amendment published for unchanged exact checker rerun. Count5. Low11 single-host certificate and low12 one-edge-clique canonical obstructions progressing.",
+  "root_current_target": "6/10 components verified. Order10 accepted46085249145. Low12 complete exact audit running; low11 closed385KB candidate awaiting clean integration. Middle11/12 compact pattern certificates and sorted-twin search in development.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
   "official_checks_active": [
-    {
-      "run": 46085249145,
-      "target": "order10 warning-only rerun"
-    },
     {
       "run": 46086146172,
       "target": "order12 low-density component"

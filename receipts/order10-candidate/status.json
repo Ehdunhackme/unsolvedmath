@@ -1,7 +1,7 @@
 {
   "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1",
-  "status": "warning-only amendment queued for exact check",
-  "counted": false,
+  "status": "exact official checker accepted",
+  "counted": true,
   "sha256": "32677189d3bae90155417fca559602afb19e4952a100ab9b14b890dc9376259b",
   "bytes": 496751,
   "reduction_pr": 14217,
@@ -12,5 +12,7 @@
   "official_status": "reporting_fault_after_final_axiom_print",
   "submission_sha256": "a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca",
   "independent_edit_review": "607 explicitly typed Prop def keywords replaced by theorem; all other source bytes unchanged",
-  "first_attempt_fault": "../order10-official-attempt1/reporting-fault.json"
+  "first_attempt_fault": "../order10-official-attempt1/reporting-fault.json",
+  "run": 46085249145,
+  "receipt": "../order10-official/verdict.json"
 }

@@ -1,8 +1,6 @@
 # Unsolved mathematics: Lean proof attempts
 
-Work on currently unresolved targets from [Left to Solve](https://lefttosolve.com), requested by Ehdunhackme.
-
-The goal is ten genuinely unresolved exact targets with complete Lean proofs and axiom audits. The owner explicitly allows unresolved published component lemmas to count, provided they are labelled clearly. A problem may already be known mathematically while still awaiting a Lean formalization; that is recorded separately from a genuinely open conjecture.
+Work on currently unresolved targets from [Left to Solve](https://lefttosolve.com)
 
 ## Current status
 

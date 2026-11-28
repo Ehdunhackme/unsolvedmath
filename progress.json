@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:40:01.729202+00:00",
+  "updated_utc": "2026-11-28T00:44:53.592657+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 8,
   "agents_created": 20,
@@ -73,9 +73,9 @@
     },
     {
       "agent": "problem12",
-      "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H1",
-      "status": "exact_component_verified",
-      "note": "Counted order8 earlier; now closes low-density order11 with one21-vertex host, then middle-density11."
+      "target": "middle11 and middle12 exact density components",
+      "status": "full_exact_audits_running",
+      "note": "Frozen complete files dispatched in46089382493 and46089386501; no count before accepted verdicts."
     },
     {
       "agent": "problem13",
@@ -85,9 +85,9 @@
     },
     {
       "agent": "problem14",
-      "target": "Order10 exact bound assembly",
-      "status": "active",
-      "note": "Order10 full local proof passed;607-keyword warning-only amendment. Natural density reductions and exact low-density wrappers."
+      "target": "middle11 and middle12 exact density components",
+      "status": "full_exact_audits_running",
+      "note": "Frozen complete files dispatched in46089382493 and46089386501; no count before accepted verdicts."
     },
     {
       "agent": "problem15",
@@ -103,9 +103,9 @@
     },
     {
       "agent": "problem17",
-      "target": "Erdos1.erdos_1.variants.least_N_9.R2.H1",
-      "status": "graph_certificate_bridge_development",
-      "note": "Order10 orbit passed; low12 five canonical obstructions passed20.08s. Continuing low11 orbit and middle12."
+      "target": "middle11 and middle12 exact density components",
+      "status": "full_exact_audits_running",
+      "note": "Frozen complete files dispatched in46089382493 and46089386501; no count before accepted verdicts."
     },
     {
       "agent": "problem18",
@@ -143,9 +143,20 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "8/10 verified components. All middle11/12 coverage, containment, target-host and structural obligations verified. Complete normalized search proof bodies are being combined into the two final exact candidates; new search core and two numeric generator shapes passed bounded pilots.",
+  "root_current_target": "8/10 exact components verified. Both complete middle-density candidates are frozen, public, and undergoing the unchanged official checker in parallel. All 28 adapters and all orbit/containment obligations passed separate development checks.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [],
+  "official_checks_active": [
+    {
+      "run": 46089382493,
+      "target": "middle11 density46",
+      "candidate_sha256": "dad9d406549318beac63d12a388ddb971df8bdc8bc990e8ef2f615f582f1ea4f"
+    },
+    {
+      "run": 46089386501,
+      "target": "middle12 density52-54",
+      "candidate_sha256": "b852b445285c2062f88de0bc65296b1bc8a39727a4dd261b533ad3843ae0e500"
+    }
+  ],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
@@ -158,7 +169,7 @@
   "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence.",
   "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
   "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
-  "twin_symmetry_helper": "Both source-only and source+target normalized witness proofs passed with standard3axioms. Source-sorted backend also passed; target-prefix backend in development. Helpers are uncounted.",
+  "twin_symmetry_helper": "Source and target normalization, complete compact search backend, two representative numerical pilots, and all28 concrete adapters passed Lean. Uncounted helpers; full exact candidates still pending.",
   "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof.",
   "development_checks_active": [],
   "development_checks_note": "Parallel larger-runner checks use the same pinned Lean/Mathlib. They are intermediate obligations only and explicitly do not count; final full targets must pass the unchanged official checker.",

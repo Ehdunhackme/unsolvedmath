@@ -1,0 +1,8 @@
+{
+  "status": "repair for implicit-transparency mismatch in fixed-size clique wrapper",
+  "previous_run": 46087898098,
+  "change": "Use the already-defined Fin7 graph alias throughout the changed binder and graph-map inequality. No numerical data or map changed.",
+  "sha256": "f45631f424f005bed97b45a10cde0a8e32ee588ce2d14eddfd33a5bb276abc48",
+  "bytes": 170210,
+  "counted": false
+}

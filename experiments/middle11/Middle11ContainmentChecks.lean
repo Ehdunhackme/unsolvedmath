@@ -1127,9 +1127,9 @@ def pattern18_clique : pattern18Graph.IsNClique 7 Finset.univ := by decide +kern
 theorem pattern18_rejected : ¬ ∃ f : Fin (patternSize 18) ↪ Fin 21,
     ∀ u v, (patternGraph 18).Adj u v → (targets (targetId 18)).Adj (f u) (f v) := by
   change ¬ ∃ f : Fin 7 ↪ Fin 21,
-    ∀ u v, (patternGraph 18).Adj u v → (targets 8).Adj (f u) (f v)
+    ∀ u v, pattern18Graph.Adj u v → (targets 8).Adj (f u) (f v)
   rintro ⟨f,hf⟩
-  have hm : (patternGraph 18).map f ≤ targets 8 := by
+  have hm : pattern18Graph.map f ≤ targets 8 := by
     rw [SimpleGraph.map_le_iff_le_comap]
     exact hf
   exact target8_clique_free _ (SimpleGraph.IsNClique.mono hm pattern18_clique.map)

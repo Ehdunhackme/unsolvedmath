@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-28T00:17:59.282618+00:00",
+  "updated_utc": "2026-11-28T00:22:45.398800+00:00",
   "verified_complete_original_problems": 0,
   "verified_component_steps": 7,
   "agents_created": 20,
@@ -163,6 +163,6 @@
   "theta_finite_status": "Independent native scan all9148 primes passed; direct Lean pilot timedout. Uncounted; shared checker evidence.",
   "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
   "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
-  "twin_symmetry_helper": "Finite-max-score sorted witness passed3.08s, standard3axioms; uncounted helper. New sorted-search completeness remains separate.",
-  "low11_status": "Closed385123byte candidate published for exact audit; local integration pending. All host,298literal rejections,and2680orbit routes individually verified; combined wrapper remains under audit."
+  "twin_symmetry_helper": "Both source-only and source+target normalized witness proofs passed with standard3axioms. Source-sorted backend also passed; target-prefix backend in development. Helpers are uncounted.",
+  "low11_status": "Full combined local check timed out at600s under3GB memory limit; no verdict. Frozen hosted exactrun46086842345 remains active; constituent host/leaves/orbits separately passed. Uncounted."
 }

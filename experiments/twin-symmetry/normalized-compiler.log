@@ -1,0 +1,4 @@
+warning: batteries: repository '/var/tmp/lefttosolve-runtime/formal-conjectures/.lake/packages/batteries' has local changes
+'TwinSorted.imageSum_source_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinSorted.imageSum_target_unused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwinSorted.exists_normalized_embedding' depends on axioms: [propext, Classical.choice, Quot.sound]

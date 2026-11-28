@@ -1,0 +1,15 @@
+{
+  "status": "kernel-verified generic helper; not a completed target",
+  "source_sha256": "84adcc332948c9de90f51e2dbe6ac5f6b2c6c3a276d5729a66adecceffe6a3a4",
+  "bytes": 8428,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "declaration": "TwinSorted.exists_normalized_embedding",
+  "source_ordering": true,
+  "target_used_ordering": true,
+  "target_image_prefix_closure": true,
+  "counted": false
+}

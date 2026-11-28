@@ -1,0 +1,77 @@
+{
+  "status": "closed local combined audit reached600s cap without finalverdict; official exact audit pending",
+  "target": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H2.R1.H1",
+  "reduction_commit": "d51e55b7b4b7c9987ee20b81e69d6212a41ca7e8",
+  "source_files": [
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\LowElevenSubmission.lean",
+      "bytes": 385123,
+      "sha256": "68d68e5f15427b000ce4d68b192656a1baf8b4f80070e7197d12714979a76485"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\LowElevenAudit.lean",
+      "bytes": 385915,
+      "sha256": "bc410df62fa93ecbf3e2a72252aac783cae418b11ebb51da010de9471a549d2f"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\H3SingleHostOrbitBody.lean",
+      "bytes": 2063,
+      "sha256": "eed3961dc022a0e98368f283cc8997c7fd2acaad7a2049016d566e3e598c8407"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\H3LowElevenAssemblyBody.lean",
+      "bytes": 12296,
+      "sha256": "2aa90c24766bbf12472b636a138cacc57ba5772888e933cb676be7fd0aac29c4"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem14\\H3DensityNormalizationBody.lean",
+      "bytes": 3140,
+      "sha256": "3ceaf1fca07d89e7e5d9d4d6b778cbf31b00be95696f8d65bb355f7cac1198bd"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\Order11LowOrbitBody.lean",
+      "bytes": 74768,
+      "sha256": "6e6c42bd3c7f9f2926af0f8ef811fe46427910d27fae1b634a5fcebf1aac4335"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem17\\Order10Core.lean",
+      "bytes": 33534,
+      "sha256": "dcf23b95135b65fd11606849372c50232d8f17cd19613c089897018d77aaea4e"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem12\\h3\\order11-low\\HostBody.lean",
+      "bytes": 25585,
+      "sha256": "acc6acc18bd8fff9fd9f4a8dd933cc9b5c2b25b4dcad0082b1420c3ddbc6410b"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem12\\h3\\order11-low\\LeavesBody.lean",
+      "bytes": 110981,
+      "sha256": "83c6b15a2d205b919cb554eaaf9d9823e44deb46ca552c35f003df4d23ed0660"
+    },
+    {
+      "path": "D:\\lefttosolve\\unsolvedmath\\work\\problem12\\h3\\order11-low\\AdaptersBody.lean",
+      "bytes": 93507,
+      "sha256": "e4f514d074fef3f7c3b19734451f23e098f42d6fc00d23fa36e650c25433c4b8"
+    }
+  ],
+  "source": "LowElevenSubmission.lean",
+  "audit": "LowElevenAudit.lean",
+  "log": "LowElevenAudit.log",
+  "metrics": "low11-local-result.json",
+  "extra_hypotheses": 0,
+  "counted": false,
+  "host_provenance": "McKay r37_22.g6 index189, delete vertex8",
+  "scope": "Five inducedC5allocations with atmost45baseedges; all298deletionorbitrepresentatives, one21vertexobstructionhost",
+  "warning_policy": "417 previously warned explicitly typed proof defs become theorems;298 inferred bad adapters stay defs",
+  "publication_commit": "6e8208a",
+  "official_run": 46086842345,
+  "local_result": {
+    "exit_code": 124,
+    "elapsed_seconds": 603.6506903
+  },
+  "local_limit_seconds": 600,
+  "local_diagnostics": "Only existing batteries localchanges warning; no finalLean declaration result was emitted beforetimeout",
+  "source_unchanged": true,
+  "local_resource_observation": "RSS stableabout3GB andCPUabout60percent nearcgroupmemorylimit",
+  "local_log_sha256": "8242b57e1400f9cdf38b750994bd348a56c1c3c0e911406b713221e8919cd843"
+}

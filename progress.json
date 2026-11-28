@@ -1,7 +1,7 @@
 {
-  "updated_utc": "2026-11-28T00:22:45.398800+00:00",
+  "updated_utc": "2026-11-28T00:23:20.519134+00:00",
   "verified_complete_original_problems": 0,
-  "verified_component_steps": 7,
+  "verified_component_steps": 8,
   "agents_created": 20,
   "concurrent_subagent_limit": 3,
   "assignments": [
@@ -128,7 +128,7 @@
   ],
   "target_verified_results": 10,
   "component_lemmas_count": true,
-  "eligible_lean_verified_results": 7,
+  "eligible_lean_verified_results": 8,
   "site_accepted_results": 0,
   "requested_subagents": 20,
   "upstream_submissions": [
@@ -143,14 +143,9 @@
       "status": "upstream_checker_passed_awaiting_merge"
     }
   ],
-  "root_current_target": "7/10 components verified. Low11 exact audit running. Middle11 density46 and middle12 density52\u201354 in development with complete native orbit coverage and compact pattern certificates.",
+  "root_current_target": "8/10 verified components. Remaining candidates: middle11 density46 and middle12 density52\u201354; complete native orbit/containment data prepared, symmetry-pruned search certificates being formalized.",
   "independent_692_status": "Our exact proof and earlier PR12927 both accepted by pinned checker; independent duplicate excluded from the ten.",
-  "official_checks_active": [
-    {
-      "run": 46086842345,
-      "target": "order11 low-density component"
-    }
-  ],
+  "official_checks_active": [],
   "submitted_reductions": [
     {
       "id": "Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1",
@@ -164,5 +159,5 @@
   "density_reductions_status": "Both exact checker audits accepted (46085471831,46085475481). Uncounted; published fork commitd51e55b7b4b7c9987ee20b81e69d6212a41ca7e8. UpstreamPRs pending parent14217.",
   "low12_status": "Exact official checker accepted46086146172; seventh counted component, density\u226451 only. Upstream publication/merge pending.",
   "twin_symmetry_helper": "Both source-only and source+target normalized witness proofs passed with standard3axioms. Source-sorted backend also passed; target-prefix backend in development. Helpers are uncounted.",
-  "low11_status": "Full combined local check timed out at600s under3GB memory limit; no verdict. Frozen hosted exactrun46086842345 remains active; constituent host/leaves/orbits separately passed. Uncounted."
+  "low11_status": "Exact official checker accepted46086842345; eighth counted component, density\u226445 only. Local combined check hit600s; larger runner settled exact proof."
 }

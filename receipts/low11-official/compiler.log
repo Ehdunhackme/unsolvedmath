@@ -1,0 +1,94 @@
+proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4886:0: warning: Definition `bad_A04115_3_89` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4889:0: warning: Definition `bad_A04115_3_90` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4892:0: warning: Definition `bad_A04115_3_91` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4895:0: warning: Definition `bad_A04115_3_92` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4898:0: warning: Definition `bad_A04115_3_93` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4901:0: warning: Definition `bad_A04115_3_94` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4904:0: warning: Definition `bad_A04115_3_95` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4907:0: warning: Definition `bad_A04115_3_96` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4910:0: warning: Definition `bad_A04115_3_97` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4913:0: warning: Definition `bad_A04115_3_98` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4916:0: warning: Definition `bad_A04115_3_99` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4919:0: warning: Definition `bad_A04115_3_100` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4922:0: warning: Definition `bad_A04115_3_101` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4925:0: warning: Definition `bad_A04115_3_102` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4928:0: warning: Definition `bad_A04115_3_103` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4931:0: warning: Definition `bad_A04115_3_104` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4934:0: warning: Definition `bad_A04115_3_105` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4937:0: warning: Definition `bad_A04115_3_106` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4940:0: warning: Definition `bad_A04115_3_107` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4943:0: warning: Definition `bad_A04115_3_108` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4946:0: warning: Definition `bad_A04115_3_109` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4949:0: warning: Definition `bad_A04115_3_110` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4952:0: warning: Definition `bad_A04115_3_111` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4955:0: warning: Definition `bad_A04115_3_112` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4958:0: warning: Definition `bad_A04115_3_113` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4961:0: warning: Definition `bad_A04115_3_114` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4964:0: warning: Definition `bad_A04115_3_115` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4967:0: warning: Definition `bad_A04115_3_116` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4970:0: warning: Definition `bad_A04115_3_117` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+OMASubmission_2995.lean:4973:0: warning: Definition `bad_A04115_3_118` is a proposition; use `theorem` instead of `def`
+
+Note: This linter can be disabled with `set_option linter.defProp false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

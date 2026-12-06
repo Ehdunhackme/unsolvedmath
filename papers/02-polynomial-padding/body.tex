@@ -147,6 +147,7 @@ n+1,\ H(C_q,n,0),\ q(n)+1,\ 1,\ H(C_p,n,0),\ p(n)+1,\\
 Their sum is \eqref{eq:total-time}. The evaluator restores its temporary counters, both emissions empty the accumulator, restoration empties the saved input, and draining empties $\mathrm N$. Thus the output is the only nonempty stack at halt.
 \end{proof}
 
+\Needspace{8\baselineskip}
 \section{Proof of the padding theorem}
 \begin{proof}[Proof of Theorem~\ref{thm:padding}]
 Fix $c,p,q$ and take the finite machine just constructed. Lemma~\ref{lem:polynomial} supplies $B\in\mathbb N[X]$ with $B(n)=B_{p,q}(n)$ for every $n\in\mathbb N$. Since all its coefficients are nonnegative, $u\leq v$ implies $B(u)\leq B(v)$: this follows term by term from $u^j\leq v^j$. In particular, Lemma~\ref{lem:encoding} gives

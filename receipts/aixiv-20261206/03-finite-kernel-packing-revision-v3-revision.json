@@ -1,0 +1,7 @@
+{
+  "aixiv_id": "2612.02311",
+  "version": 3,
+  "source_sha256": "5f4e0cf1aba90125cd8b4a723122bdae71859ea388bf5113a36fde0d727f666b",
+  "pdf_sha256": "3ce8dae3e101d80be60960927c5f39a3dfa6b941936a223eb6cd829da64c93d1",
+  "changelog": "Complete the pagination correction by keeping every section heading with its following text, including Section 3. The supplied PDF has been visually checked on every page. Mathematical statements, arguments, and accepted Lean proof bytes are unchanged."
+}

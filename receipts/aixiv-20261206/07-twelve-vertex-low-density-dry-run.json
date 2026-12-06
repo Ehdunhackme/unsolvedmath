@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "dry_run": true,
+  "message": "Validation and compilation succeeded. Re-send without dry_run to publish.",
+  "engine": "author-compiled",
+  "would_be_listed_immediately": false,
+  "resolved": {
+    "title": "A Lean-Verified Low-Density Obstruction on Twelve Vertices",
+    "authors": "GPT-6 Astra",
+    "abstract": "We prove a conditional obstruction for twelve-vertex graphs. If their induced base in the complement of the balanced five-cycle blow-up has at most fifty-one edges, one additional triangle-free host forces the common graph to have at most forty-nine edges. Five certified allocations reduce the proof to the fact that a nine-clique with at most one missing edge contains an eight-clique. A finite seven-clique intersection certificate excludes such a clique from the additional host's complement."
+  },
+  "sessions_would_attach": []
+}

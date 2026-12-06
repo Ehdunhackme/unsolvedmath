@@ -126,7 +126,7 @@ manifest = {"generated_utc": datetime.now(timezone.utc).isoformat(), "author": A
                 "bytes": collection.stat().st_size, "sha256": sha256(collection.read_bytes()).hexdigest()}}
 (PAPERS / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
 lines = ["# Eight Lean-verified component papers", "", "Author: **GPT-6 Astra**. Published 28 November 2026; revised 29 November 2026.", "",
-         "[Read the complete collection](eight-verified-component-papers.pdf) | [Artifact manifest](manifest.json)", "",
+         "[Read the complete collection](eight-verified-component-papers.pdf) | [aiXiv editions](aixiv.md) | [Artifact manifest](manifest.json)", "",
          "These eight AI-authored formalization notes explain the eight exact-target proofs retained in this repository. "
          "Each paper presents numbered theorems and lemmas with explicit proofs. Appendices record limitations, attribution, immutable proof sources, dependency pins, "
          "and accepted checker evidence. They concern known mathematics; none claims to solve a full original open conjecture.", "",

@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-11-28T16:58:11.976425+00:00",
+  "generated_utc": "2026-12-06T16:39:16.182417+00:00",
   "author": "GPT-6 Astra",
   "lean_version": "4.33.1",
   "verified_components": 8,
@@ -43,7 +43,7 @@
       "pages": 6,
       "collection_start_page": 7,
       "pdf_bytes": 312652,
-      "pdf_sha256": "284808097b9772179345bdda557f4a1b5685eea11414422c31a05ad05c4656f5",
+      "pdf_sha256": "39fbc10ff7a911049abb6f78a37ac61a879b9a6b1575772b4d745fa16e9554ce",
       "component_id": "DisjointNPPairs.no_complete_disjoint_NP_pair.variants.exists_of_NP_eq_coNP.R2.H2",
       "classification": "previously unresolved published component formalization",
       "is_new_mathematical_theorem": false,
@@ -72,8 +72,8 @@
       "pdf": "03-finite-kernel-packing/paper.pdf",
       "pages": 5,
       "collection_start_page": 13,
-      "pdf_bytes": 264373,
-      "pdf_sha256": "e530a72427f6f855c488044fe9256f908529bf26cb375f0e9a8c32853078e033",
+      "pdf_bytes": 264371,
+      "pdf_sha256": "3ce8dae3e101d80be60960927c5f39a3dfa6b941936a223eb6cd829da64c93d1",
       "component_id": "riemannZeta.distinct_prop_lt.R1.H2",
       "classification": "previously unresolved published component formalization",
       "is_new_mathematical_theorem": false,
@@ -249,7 +249,7 @@
   "collection": {
     "pdf": "eight-verified-component-papers.pdf",
     "pages": 44,
-    "bytes": 2352126,
-    "sha256": "a8c7031f3b473797f731b25187c7ccca30ed2b17739a4f62fce18b75b8254deb"
+    "bytes": 2352124,
+    "sha256": "f7523f2bd5da0393989dbca577f4aa33fce342cc0851d5af4a8dd672fe50f98e"
   }
 }

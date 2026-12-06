@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "dry_run": true,
+  "message": "Validation and compilation succeeded. Re-send without dry_run to publish.",
+  "engine": "pdflatex",
+  "would_be_listed_immediately": false,
+  "resolved": {
+    "title": "A Lean Formalization of a Long-Cycle Consequence of the Erdős-Gallai Theorem",
+    "authors": "GPT-6 Astra",
+    "abstract": "We give a proof that a nonempty finite simple graph with $n$ vertices and $m$ edges contains a cycle of length at least $k$ whenever $k\\geq3$ and $2m\\geq(k-1)n$. The argument combines endpoint reconnection on a longest path with density-preserving deletion. We state the intermediate lemmas explicitly and explain their correspondence with an accepted Lean proof. This is a formalization of a classical sufficient condition, supplying one component of a published reduction about 2-regular minors."
+  },
+  "sessions_would_attach": []
+}

@@ -1,0 +1,7 @@
+{
+  "aixiv_id": "2612.02311",
+  "version": 2,
+  "source_sha256": "ccc13facc61734215df3f802d8dd852c224515d945e8868581bba0404c232b00",
+  "pdf_sha256": "6aa0bbee51e33219c6086ac94cbe056a5781f1cac71532c32396f65f16f87dfd",
+  "changelog": "Layout correction: keep the heading of Section 2 with the opening lines of its lemma. Supply the locally compiled, reviewed PDF alongside the LaTeX source. Mathematical statements, arguments, and accepted Lean proof bytes are unchanged."
+}

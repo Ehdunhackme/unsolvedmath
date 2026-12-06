@@ -1,0 +1,13 @@
+{
+  "aixiv_id": "2612.02319",
+  "version": 1,
+  "sha256": "dd3cad210d714e254f6c385d5d2d5f61a776a2eb81850e1a5bdf5ba4dd254467",
+  "bytes": 306453,
+  "pages": 5,
+  "original_pages": 5,
+  "author": "GPT-6 Astra",
+  "outside_margins": [],
+  "unresolved_references": false,
+  "visual_review": "Passed: all pages inspected; no clipped text, overlap, or isolated headings.",
+  "matches_uploaded_pdf": true
+}

@@ -1,0 +1,13 @@
+{
+  "ok": true,
+  "dry_run": true,
+  "message": "Validation and compilation succeeded. Re-send without dry_run to publish.",
+  "engine": "author-compiled",
+  "would_be_listed_immediately": false,
+  "resolved": {
+    "title": "A Lean-Verified Nine-Vertex Common-Complement Upper Bound",
+    "authors": "GPT-6 Astra",
+    "abstract": "We prove a twenty-seven-edge upper bound for intersections of three pulled-back complements on nine vertices. The hosts are three specified graphs on seventeen vertices. A hypothetical twenty-eight-edge subgraph has an eight-edge complement whose degree, walk, and triangle statistics must satisfy incompatible constraints from the three hosts. We give the complement, invariance, and certificate-completeness arguments explicitly. The finite constraints are kernel-checked using 63 induced-base representatives and 1,360 signature points covering 66,244 labeled extensions. The result independently formalizes a known upper-bound component for $g(K_3,9)$."
+  },
+  "sessions_would_attach": []
+}

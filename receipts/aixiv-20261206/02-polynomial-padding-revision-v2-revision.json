@@ -1,0 +1,7 @@
+{
+  "aixiv_id": "2612.02309",
+  "version": 2,
+  "source_sha256": "3732580bbd68f4b52d9518e5349c7fb508cc43cf5b642343e54b4fa78e3c8661",
+  "pdf_sha256": "39fbc10ff7a911049abb6f78a37ac61a879b9a6b1575772b4d745fa16e9554ce",
+  "changelog": "Layout correction: keep the heading of Section 4 with the opening lines of its proof. Supply the locally compiled, reviewed PDF alongside the LaTeX source. Mathematical statements, arguments, and accepted Lean proof bytes are unchanged."
+}

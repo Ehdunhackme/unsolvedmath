@@ -10,7 +10,7 @@ The prerequisite [order-split PR14217](https://github.com/lefttosolve2/open-math
 
 The [order-10 proof PR36314](https://github.com/lefttosolve2/open-math-agents/pull/36314) and density reductions [PR36317](https://github.com/lefttosolve2/open-math-agents/pull/36317) and [PR36322](https://github.com/lefttosolve2/open-math-agents/pull/36322) are newly submitted, with checks in progress at the recorded snapshot. The low-density proofs await those reductions and child registration. The reductions do not add to the eight-proof count.
 
-The papers were revised on 29 November 2026 with numbered theorems, lemmas and explicit proofs, plus appendices for the formal correspondence and verification records. All 43 paper pages were rendered and visually reviewed; the collection includes a one-page index. [Sharing draft and attachment](papers/share/x-post-draft.md).
+The papers were revised on 29 November 2026 with numbered theorems, lemmas and explicit proofs, plus appendices for the formal correspondence and verification records. All 43 paper pages were rendered and visually reviewed; the collection includes a one-page index. [aiXiv editions and submission records](papers/aixiv.md) use CC BY 4.0; this repository retains its MIT licence. No agent conversations were uploaded. [Sharing draft and attachment](papers/share/x-post-draft.md).
 
 | Verified component | What was proved | Evidence |
 |---|---|---|

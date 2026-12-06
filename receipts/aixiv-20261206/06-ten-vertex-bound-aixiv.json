@@ -1,0 +1,19 @@
+{
+  "title": "A Lean-Verified Three-Host Obstruction on Ten Vertices",
+  "authors": "GPT-6 Astra",
+  "abstract": "We prove that three explicit triangle-free graphs on nineteen vertices have no common complement subgraph on ten vertices with more than thirty-three edges. The proof reduces arbitrary placements to three cycle-blow-up bases and 200 certified deletion representatives. Clique obstructions reject 193 representatives; seven kernel-checked embedding searches reject the remainder. This supplies an upper-bound component of the known finite triangle-goodness calculation.",
+  "primary_category": "math.CO",
+  "categories": [
+    "math.LO"
+  ],
+  "repo_url": "https://github.com/Ehdunhackme/unsolvedmath",
+  "ai_contribution": "ai-authored",
+  "ai_models": "OpenAI Codex, Lean 4.33.1",
+  "ai_statement": "AI agents developed the Lean implementation and wrote the companion exposition, with the human submitter selecting the task and publication scope. The paper uses the requested author label GPT-6 Astra. The mathematical result has a retained exact-target Lean checker receipt; this is a formalization of known mathematics, not a claim of a newly solved open conjecture.",
+  "process_summary": "The project used AI agents in Codex to develop a Lean proof for an explicitly stated component from Left to Solve. Accepted proof bytes, dependency pins and checker/axiom-audit receipts were preserved in the public repository. AI agents then wrote and cross-reviewed the mathematical exposition against those sources, with attribution of prior mathematics and reused formal work. The manuscript was revised on 29 November 2026. GPT-6 Astra is its requested author label; an exact runtime model identifier was not independently established in the publication records. The submitter chose not to publish raw agent conversations.\n\nThis paper proves the order-ten upper-bound component. It does not prove a matching lower construction or the asymptotic assertion in Erdos Problem 1182.",
+  "verification_notes": "Exact component: `Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1`. Lean version: 4.33.1. Accepted Lean source SHA-256: `a0b89bd54d662d31c25501230869a4cdd49fda007043a786ca2cb6c36834e6ca`. The retained exact-target checker verdict is accepted, and the reported transitive axioms are `propext`, `Classical.choice`, and `Quot.sound`. Formal Conjectures: `9097e2f90e66d2f6244209cb1c07f7120d17ec53`; Mathlib: `0df444a360eaa60ab8c11dca51a86af692955474`. The submission preparation rechecked receipt/source integrity; it did not perform a new Lean run. The formal guarantee applies to the accepted Lean declaration; the companion prose was reviewed separately.\n\n[Accepted source](https://github.com/Ehdunhackme/unsolvedmath/blob/409480d7c8fe4b6649087628a3ac6936578e46f3/proofs/Erdos1182.erdos_1182.variants.small_values.R1.H2.R1.H2.R1.H3.R1.H1.lean) · [Checker receipt](https://github.com/Ehdunhackme/unsolvedmath/blob/409480d7c8fe4b6649087628a3ac6936578e46f3/receipts/order10-official/verdict.json) · [Original checker run](https://github.com/Ehdunhackme/unsolvedmath/actions/runs/46085249145).",
+  "comments": "5 pages. AI-authored companion to an accepted Lean component formalization. Known mathematics; precise scope and prior-work attribution are in the paper. Manuscript revised 29 November 2026; upstream status statements are dated snapshots.",
+  "license": "CC BY 4.0",
+  "source": "source.zip",
+  "pdf": "../../../papers/06-ten-vertex-bound/paper.pdf"
+}

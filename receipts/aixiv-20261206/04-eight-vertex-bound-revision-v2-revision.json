@@ -1,0 +1,7 @@
+{
+  "aixiv_id": "2612.02313",
+  "version": 2,
+  "source_sha256": "65ad8c96a69b22f82caeb3ada8153d91f6f56fd443a148187440f93255ba362b",
+  "pdf_sha256": "bac9e274c262d2df5eff85bf298832ef7e839c52d5f92c8280c060f89b385a78",
+  "changelog": "Layout correction: keep the bibliography together and remove a nearly empty final page. Supply the locally compiled, reviewed PDF alongside the LaTeX source. Mathematical statements, arguments, and accepted Lean proof bytes are unchanged."
+}
